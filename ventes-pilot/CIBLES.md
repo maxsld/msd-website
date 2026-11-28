@@ -70,11 +70,12 @@ Règles de l'angle :
 
 ## Objets
 
-Idée de Maxens (2026-11-29) : un objet court qui accroche comme une alerte (« facture en retard » pour un logiciel de facturation), ici sur *son* site. Règle absolue : **l'objet doit être vrai pour ce prospect**, tiré d'un constat vérifié de sa fiche. Jamais de faux « Re: », jamais d'objet qui imite l'Ordre, une plainte, une facture ou une relation existante. 2 à 5 mots, minuscules sauf noms propres, pas de point d'exclamation.
+Idée de Maxens (2026-11-29) : un objet court qui accroche comme une alerte (« facture en retard » pour un logiciel de facturation), ici sur *son* site. Objet préféré de Maxens : **« Site cassé »**, quand le constat le justifie. Règle absolue : **l'objet doit être vrai pour ce prospect**, tiré d'un constat vérifié de sa fiche. Jamais d'objet qui imite une alerte de sécurité ou d'hébergeur (« hébergement corrompu », « site piraté ») sans preuve vue de ses propres yeux : c'est ce qui fait classer un message en spam ou en hameçonnage. Jamais de faux « Re: », jamais d'objet qui imite l'Ordre, une plainte, une facture ou une relation existante. 2 à 5 mots, minuscules sauf noms propres, pas de point d'exclamation.
 
 | Constat de la fiche | Modèles d'objets |
 |---|---|
 | Lien, formulaire ou menu qui ne marche pas | « Site cassé » · « Votre formulaire ne part pas » · « Lien contact cassé » · « Votre menu tourne en rond » |
+| Site suspendu chez l'hébergeur, page d'erreur du serveur, certificat de sécurité expiré (alerte « non sécurisé » du navigateur) | « Site cassé » · « Votre site est hors ligne » · « Certificat expiré sur votre site » |
 | Avant/après, témoignages, superlatifs | « Vos avant/après » · « Avant/après sur votre site » · « Témoignages patients, votre site » · « Votre page <acte> » |
 | Absent de Google sur « acte + ville » | « Introuvable sur « <acte> <ville> » » · « <Acte> à <ville> : page 3 » · « Vos patients ne vous trouvent pas » |
 | Pas de prise de rendez-vous en ligne | « Pas de rendez-vous en ligne ? » · « Vos patients appellent à 22 h » |

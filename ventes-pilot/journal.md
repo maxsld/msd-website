@@ -12,3 +12,5 @@ Rendez-vous Cal.com « Réservez un appel avec le fondateur » de décembre 2025
 
 Une ligne par lot (mardi et jeudi), la plus récente en tête, sans aucun nom : date, semaine d'envoi, segments, zone, candidats audités et retenus. Sert à faire tourner les zones.
 
+2026-11-29 · lot de test pour la semaine du 30/11 · segments A×5, C×1, D×1 cherchés · zones Lyon, Genève-Lausanne, Alpes · 19 candidats écartés à la recherche, 6 audités en détail, 2 retenus après vérification des citations (A Lyon, A Lausanne)
+

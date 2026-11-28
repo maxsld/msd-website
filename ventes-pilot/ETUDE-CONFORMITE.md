@@ -25,3 +25,4 @@ Seuls les sites français comptent dans les critères de conformité (AVAP à TA
 
 | Mois | Segment | Sites audités (FR) | AVAP | TEMO | SUPE | PRIX | PROM | MENT | TARF | Sites hors France | RDV | MOB | VITE |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11 | A (lot de test du 29/11) | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | – | – |

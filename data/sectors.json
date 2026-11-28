@@ -166,7 +166,7 @@
       },
       {
         "q": "Combien coûte un site pour un artisan ?",
-        "a": "<p>Le budget dépend du périmètre — consultez notre grille tarifaire complète ou utilisez le configurateur pour une estimation en 2 minutes.</p>"
+        "a": "<p>Le budget dépend du périmètre : consultez notre grille tarifaire complète, ou envoyez l'adresse de votre site sur WhatsApp et nous vous dirons quelle formule prendre.</p>"
       },
       {
         "q": "Le formulaire de devis est-il inclus dans le prix ?",
@@ -1437,7 +1437,7 @@
   },
   "site-web-medecin": {
     "h1": "On fait des sites web pour les médecins.",
-    "subtitle": "MSD Media crée des sites web sur-mesure pour médecins et professionnels de santé, pensés pour rassurer vos patients, simplifier la prise de rendez-vous et améliorer votre référencement local. <strong>Livré en 21 jours chrono.</strong>",
+    "subtitle": "Médecins, kinés, ostéopathes, sages-femmes, pharmaciens : MSD Media crée des sites web sur-mesure pour les professionnels de santé, pensés pour rassurer vos patients, simplifier la prise de rendez-vous et améliorer votre référencement local. <strong>Livré en 21 jours chrono.</strong>",
     "story": [
       {
         "title": "L'information qu'un patient cherche avant de vous faire confiance",
@@ -1552,6 +1552,10 @@
       {
         "q": "Créez-vous des sites pour les kinés, ostéopathes et thérapeutes ?",
         "a": "<p>Oui. Les règles diffèrent selon la profession : les masseurs-kinésithérapeutes ont leur propre Ordre et leur code de déontologie, le titre d'ostéopathe est réglementé, et un praticien de médecine douce ne doit jamais présenter sa pratique comme un traitement ni promettre une guérison. Nous adaptons les textes à votre cadre, avec une page par type de prise en charge.</p>"
+      },
+      {
+        "q": "Mon métier n'apparaît pas : sage-femme, pharmacien, diététicien, chirurgien en clinique ?",
+        "a": "<p>Nous les accompagnons aussi. La méthode reste la même : présenter votre activité et vos actes, expliquer comment vous joindre ou prendre rendez-vous, dans le respect des règles de communication de votre profession, que nous vérifions dès le cadrage. Pour des cours collectifs ou des ateliers, le site présente les dates et renvoie vers votre outil d'inscription.</p>"
       },
       {
         "q": "Doctolib ne suffit-il pas ?",

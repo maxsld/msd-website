@@ -12,11 +12,11 @@ keyword: "WordPress vs développement sur mesure Annecy"
 
 WordPress convient si vous voulez un site administrable, économique et standard. Le sur mesure devient préférable si la performance, la sécurité, le design, le SEO technique ou la conversion sont prioritaires. À Annecy, le bon choix dépend surtout de votre ambition commerciale : simple présence en ligne ou actif digital pensé pour générer des demandes qualifiées.
 
-Tu hésites entre WordPress et un développement sur mesure pour ton site à Annecy ?
+Vous hésitez entre WordPress et un développement sur mesure pour votre site à Annecy ?
 
-C'est la bonne question à se poser. Et la réponse honnête : **ça dépend de ton projet**, pas de la mode du moment.
+C'est la bonne question à se poser. Et la réponse honnête : **ça dépend de votre projet**, pas de la mode du moment.
 
-Voici un comparatif sans parti pris commercial — même si, spoiler, MSD Media ne fait que du sur-mesure. On t'explique pourquoi, et surtout dans quels cas WordPress reste un choix défendable.
+Voici un comparatif sans parti pris commercial — même si, spoiler, MSD Media ne fait que du sur-mesure. Nous vous expliquons pourquoi, et surtout dans quels cas WordPress reste un choix défendable.
 
 ---
 
@@ -24,8 +24,8 @@ Voici un comparatif sans parti pris commercial — même si, spoiler, MSD Media 
 
 **Ce qui marche :**
 - Mise en route rapide, beaucoup de thèmes et plugins disponibles
-- Coût d'entrée plus bas si tu pars sur un thème générique
-- Tu peux modifier des textes/images toi-même sans coder
+- Coût d'entrée plus bas si vous partez sur un thème générique
+- Vous pouvez modifier des textes et des images vous-même sans coder
 
 **Ce qui coince, surtout à Annecy où la concurrence locale se joue à des détails :**
 - **Sécurité** : WordPress alimente plus de 40% des sites web dans le monde — et c'est exactement pour ça qu'il est la cible n°1 des attaques automatisées. Chaque plugin ajouté est une porte d'entrée potentielle.
@@ -35,27 +35,27 @@ Voici un comparatif sans parti pris commercial — même si, spoiler, MSD Media 
 
 ## Développement sur mesure : ce qui change concrètement
 
-Un site codé en HTML/CSS/JS natif (sans CMS) élimine la couche logicielle qui pose problème :
+Un site codé en HTML/CSS/JS natif (sans WordPress) élimine la couche logicielle qui pose problème :
 
-- **Zéro plugin, zéro vulnérabilité liée à un plugin tiers** : il n'y a rien à pirater au niveau de l'infrastructure, parce qu'il n'y a pas d'infrastructure CMS exposée.
+- **Zéro plugin, zéro vulnérabilité liée à un plugin tiers** : il n'y a rien à pirater au niveau de l'infrastructure, parce qu'il n'y a pas de serveur WordPress exposé.
 - **Performance maximale** : sans surcouche, un site sur mesure charge généralement en moins d'1,5 seconde, contre 3 à 5 secondes pour un WordPress mal optimisé. Sur mobile, où se joue l'essentiel des recherches locales à Annecy, chaque seconde compte pour le taux de conversion.
 - **SEO technique plus simple à maîtriser** : pas de plugin SEO à configurer, le code est écrit directement pour répondre aux attentes de Google (balises, schema, Core Web Vitals).
 - **Pas d'abonnement caché** : pas de licence de thème premium à renouveler, pas de plugin payant annuel qui s'accumule.
 
-**La contrepartie honnête** : tu ne modifies pas le contenu toi-même au quotidien sans repasser par un développeur pour les changements structurels. C'est un vrai compromis, pas un détail à minimiser.
+**La contrepartie honnête** : les changements de structure (nouvelle section, nouvelle fonctionnalité) passent par un développeur. Pour le quotidien, un site vitrine MSD Media inclut un CMS qui vous permet de modifier vous-même vos textes et vos images, sans coder.
 
 ## Dans quel cas WordPress reste pertinent
 
 Soyons clairs : WordPress n'est pas "mauvais" en soi. Il reste pertinent si :
-- Tu publies du contenu très fréquemment toi-même (blog quotidien, e-commerce avec catalogue qui change tout le temps)
-- Ton budget initial est très contraint et tu acceptes le compromis performance/sécurité
-- Tu as déjà une équipe technique en interne capable de le maintenir sérieusement
+- Vous publiez du contenu très fréquemment vous-même (blog quotidien, e-commerce avec catalogue qui change tout le temps)
+- Votre budget initial est très contraint et vous acceptez le compromis performance/sécurité
+- Vous avez déjà une équipe technique en interne capable de le maintenir sérieusement
 
-Si aucun de ces cas ne te correspond, et que ton site à Annecy doit surtout **convertir un visiteur en client rapidement**, le sur-mesure prend l'avantage sur quasiment tous les critères qui comptent : vitesse, sécurité, SEO local, image de sérieux.
+Si aucun de ces cas ne vous correspond, et que votre site à Annecy doit surtout **convertir un visiteur en client rapidement**, le sur-mesure prend l'avantage sur quasiment tous les critères qui comptent : vitesse, sécurité, SEO local, image de sérieux.
 
 ## Le vrai critère de décision
 
-La question à te poser n'est pas "WordPress ou sur mesure", c'est : **est-ce que je vais gérer mon site comme un média (contenu fréquent) ou comme une vitrine commerciale (conversion) ?**
+La question à vous poser n'est pas "WordPress ou sur mesure", c'est : **est-ce que je vais gérer mon site comme un média (contenu fréquent) ou comme une vitrine commerciale (conversion) ?**
 
 - Média / blog très actif → WordPress peut se justifier, à condition d'investir dans la maintenance.
 - Vitrine, landing page, génération de leads à Annecy → le sur-mesure élimine les frictions de performance et de sécurité qui freinent la conversion.
@@ -64,4 +64,4 @@ Chez MSD Media, on ne propose que du sur-mesure parce que c'est ce qui correspon
 
 ---
 
-**Tu hésites encore entre les deux options pour ton projet à Annecy ?** [Réserve un appel découverte gratuit](https://msd-media.com/reserver-un-appel/) — on regarde ton besoin concret et on te dit honnêtement ce qui convient, même si la réponse n'est pas "sur mesure".
+**Vous hésitez encore entre les deux options pour votre projet à Annecy ?** [Réservez un appel découverte gratuit](https://msd-media.com/reserver-un-appel/) : nous regardons votre besoin concret et nous vous disons honnêtement ce qui convient, même si la réponse n'est pas "sur mesure".

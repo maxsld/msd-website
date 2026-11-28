@@ -121,7 +121,7 @@ Une refonte se juge à 3 mois, pas à 3 jours. Surveiller chaque semaine dans Se
 
 Le poste invisible mais décisif : la **migration SEO** (audit, mapping, redirections, suivi). Elle représente 15 à 25 % du budget chez un prestataire sérieux. Un devis de refonte qui ne mentionne ni redirections ni Search Console est un signal d'alarme.
 
-Pour estimer votre projet précisément, notre [configurateur en ligne](https://msd-media.com/configurateur/) donne une fourchette en 2 minutes, et notre guide [combien coûte un site web](https://msd-media.com/blog/articles/combien-coute-site-web-annecy-2026/) détaille les tarifs par type de projet.
+Pour visualiser votre futur site, essayez notre [configurateur en ligne](https://msd-media.com/configurateur/), et notre guide [combien coûte un site web](https://msd-media.com/blog/articles/combien-coute-site-web-annecy-2026/) détaille les tarifs par type de projet.
 
 ---
 

@@ -10,6 +10,10 @@ Contrôle automatique : `python3 scripts/check-verite.py` relève les écarts da
 |---|---|---|
 | MSD Media, agence web à Annecy (Haute-Savoie), fondée en juin 2025 par Maxens Soldan | validé | mentions légales, `/a-propos/` |
 | Maxens vit et travaille à Munich ; pas de bureau à Munich, pas encore de client en Allemagne | validé (Maxens, 2026-11-03) | `STRATEGY.md` |
+| Rendez-vous de cadrage et suivi en visio uniquement, aucun rendez-vous en présentiel ; l'agence est basée à Annecy (6 rue Paul Guiton), le fondateur à Munich | validé (Maxens, 2026-11-29) | pages ville |
+| Site vitrine : CMS inclus pour gérer textes et images en autonomie | validé (Maxens, 2026-11-29) | `/tarifs/` |
+| EM Motors : site vitrine et dashboard livrés en moins d'une semaine | validé (Maxens, 2026-11-29) | `/realisations/em-motors/` |
+| Repères de prix refonte, e-commerce, multilingue, SEO : restent « sur devis », pas de « à partir de » | validé (Maxens, 2026-11-29) | `/tarifs/` |
 | Clients en France, en Suisse et en Belgique | validé | réalisations (HairTattoo Bruxelles, etc.) |
 | Parcours relayé par Le Dauphiné Libéré et Polytech Annecy-Chambéry | validé | `/presse/` |
 | « Plus de 30 clients accompagnés » | **à confirmer** | `/a-propos/` ; seules 11 réalisations sont publiées |

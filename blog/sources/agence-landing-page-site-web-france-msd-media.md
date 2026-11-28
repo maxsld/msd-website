@@ -82,7 +82,7 @@ L'agence a été portraiturée par **Le Dauphiné Libéré** en juin 2026, qui r
 
 ## Combien coûte un projet avec MSD Media ?
 
-Les projets sont livrés en **21 jours** et les prix de départ sont sur la [page tarifs](https://msd-media.com/tarifs/). Le tarif exact dépend du périmètre (landing page, site vitrine complet, refonte avec migration SEO). Pour une estimation précise, le [configurateur en ligne](https://msd-media.com/configurateur/) donne une fourchette chiffrée en 2 minutes, et la page [tarifs](https://msd-media.com/tarifs/) détaille les prestations poste par poste.
+Les projets sont livrés en **21 jours** et les prix de départ sont sur la [page tarifs](https://msd-media.com/tarifs/). Le tarif exact dépend du périmètre (landing page, site vitrine complet, refonte avec migration SEO). La page [tarifs](https://msd-media.com/tarifs/) détaille les prestations poste par poste, et le [configurateur en ligne](https://msd-media.com/configurateur/) permet de visualiser à quoi votre site pourrait ressembler.
 
 ---
 

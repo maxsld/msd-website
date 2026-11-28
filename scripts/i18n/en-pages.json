@@ -282,7 +282,7 @@
  "Création de site vitrine": "Business website",
  "Autre": "Other",
  "Votre secteur": "Your industry",
- "Chirurgie esthétique": "Cosmetic surgery",
+ "Chirurgie esthétique": "Aesthetic surgery",
  "Dermatologie": "Dermatology",
  "Cabinet dentaire": "Dental practice",
  "Centre laser ou institut": "Laser centre or clinic",
@@ -1749,5 +1749,13 @@
  "Poids de la page d'accueil": "Home page weight",
  "1,1 Mo": "1.1 MB",
  "Sur les recherches voisines, le site est aussi <strong>premier</strong> sur « prise de parole en public annecy » et <strong>quatrième</strong> sur « formation prise de parole annecy ».": "On related searches, the site also ranks <strong>first</strong> for “prise de parole en public annecy” and <strong>fourth</strong> for “formation prise de parole annecy”.",
- "<strong>Méthode.</strong> Avant : mesures PageSpeed Insights relevées par MSD Media avant notre intervention. Après : PageSpeed Insights de Google sur laurencedaienmaestripieri.com le 28 novembre 2026, en médiane de cinq passages sur mobile et de trois sur ordinateur ; le temps de chargement correspond au moment où la page est entièrement utilisable (« Time to Interactive »). Positions Google relevées le 28 novembre 2026 ; elles peuvent varier selon l'appareil et le lieu de la recherche.": "<strong>Method.</strong> Before: PageSpeed Insights measurements taken by MSD Media before our work. After: Google PageSpeed Insights on laurencedaienmaestripieri.com on 28 November 2026, median of five runs on mobile and three on desktop; load time is when the page becomes fully usable (Time to Interactive). Google positions checked on 28 November 2026; they can vary by device and location."
+ "<strong>Méthode.</strong> Avant : mesures PageSpeed Insights relevées par MSD Media avant notre intervention. Après : PageSpeed Insights de Google sur laurencedaienmaestripieri.com le 28 novembre 2026, en médiane de cinq passages sur mobile et de trois sur ordinateur ; le temps de chargement correspond au moment où la page est entièrement utilisable (« Time to Interactive »). Positions Google relevées le 28 novembre 2026 ; elles peuvent varier selon l'appareil et le lieu de la recherche.": "<strong>Method.</strong> Before: PageSpeed Insights measurements taken by MSD Media before our work. After: Google PageSpeed Insights on laurencedaienmaestripieri.com on 28 November 2026, median of five runs on mobile and three on desktop; load time is when the page becomes fully usable (Time to Interactive). Google positions checked on 28 November 2026; they can vary by device and location.",
+ "<strong>Livraison</strong> : moins d'une semaine (site vitrine + dashboard intégré)": "<strong>Delivery</strong>: less than a week (website + integrated dashboard)",
+ "Secteurs": "Industries",
+ "Dentistes": "Dentists",
+ "Dermatologues": "Dermatologists",
+ "Psychologues": "Psychologists",
+ "Centres laser": "Laser clinics",
+ "07 83 14 12 87": "+33 7 83 14 12 87",
+ "Appeler MSD Media au 07 83 14 12 87": "Call MSD Media: +33 7 83 14 12 87"
 }

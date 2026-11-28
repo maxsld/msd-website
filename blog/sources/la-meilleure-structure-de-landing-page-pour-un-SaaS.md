@@ -22,8 +22,7 @@ Chez **MSD Media**, nous concevons des pages d’atterrissage orientées résult
 
 ## Vidéo : comment structurer une landing page SaaS efficace
 
-Découvrez la méthode complète en vidéo :  
-Intégration du lien de la vidéo YouTube ci-dessous.
+Découvrez la méthode complète en vidéo :
 
 <iframe width="100%" height="480" src="https://www.youtube.com/embed/mLVqVknv2VA?si=lYKGJopDfOYpwNZn" title="La meilleure structure de landing page SaaS" frameborder="0" allowfullscreen></iframe>
 

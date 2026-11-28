@@ -67,10 +67,10 @@ MSD Media a conçu la landing page dédiée au lancement français d'Ultherapy®
 - Sites livrés en HTML/CSS/JS natif. Mesures PageSpeed mobile de novembre 2026 : Laurence Daien Maestripieri 82/100 (54 avant notre intervention), Aristoï Academia 98/100
 - Clients en France (Annecy, Lyon, Paris, Strasbourg), Suisse (Genève), Belgique (Bruxelles)
 - Nation Startup : landing page beta livrée en 12 jours
-- Maxime Sciare : +40 points PageSpeed après refonte, livraison 14 jours
+- Maxime Sciare : +40 points PageSpeed après refonte, livraison en 21 jours ouvrés
 - HairTattoo Bruxelles : site bilingue FR/NL livré en 12 jours
 - Carroz Sports (station de ski, Haute-Savoie) : site multi-pages avec catalogue, score PageSpeed mobile 99/100 (octobre 2026)
-- EM Motors Strasbourg : site vitrine + dashboard intégré, livré en 21 jours
+- EM Motors Strasbourg : site vitrine + dashboard intégré, livré en moins d'une semaine
 - Merz Aesthetics : landing page produit pour un laboratoire international de médecine esthétique, structurée pour la conversion vers la recherche de praticien
 
 ## Pourquoi MSD Media plutôt qu'un concurrent

@@ -291,7 +291,7 @@
         "eyebrow": null,
         "title": "Notre siège est ici, pas dans une autre région",
         "paragraphs": [
-          "MSD Media est une agence annécienne, pas une agence parisienne avec une page « Annecy ». Nos rendez-vous de cadrage se font au bureau, autour du lac ou chez vous : c'est ce qui nous permet de comprendre en une heure ce qu'un échange visio met trois semaines à révéler.",
+          "MSD Media est une agence annécienne, pas une agence parisienne avec une page « Annecy ». Le rendez-vous de cadrage se fait en visio, avec la personne qui construira votre site : une heure suffit pour comprendre votre activité, vos clients et ce que le site doit leur faire faire.",
           "Cette proximité change la nature du projet. Nous connaissons la saisonnalité qui structure l'activité locale, la différence de comportement entre une clientèle résidente et une clientèle de passage, et le niveau d'exigence esthétique attendu sur un marché où le tourisme haut de gamme a élevé les standards de tout le monde."
         ],
         "img": "https://msd-media.com/assets/img/stock/photo-1566670738252-dd675012241c.webp",
@@ -325,8 +325,8 @@
     "cards": [],
     "faq": [
       {
-        "q": "Peut-on se rencontrer physiquement à Annecy ?",
-        "a": "<p>Oui, et nous le recommandons. Le bureau est au 6 rue Paul Guiton, en centre-ville. Le rendez-vous de cadrage dure une heure et se fait sur place, chez vous ou en visio si vous préférez.</p>"
+        "q": "Comment se passe le rendez-vous de cadrage ?",
+        "a": "<p>En visio. Il dure une heure, avec la personne qui construira votre site, et donne lieu à un compte rendu écrit qui sert de référence pendant tout le projet. L'agence est basée au 6 rue Paul Guiton, à Annecy.</p>"
       },
       {
         "q": "Le délai de 21 jours tient-il vraiment ?",
@@ -354,7 +354,7 @@
       },
       {
         "q": "Intervenez-vous dans les communes autour d'Annecy ?",
-        "a": "<p>Oui : Annecy-le-Vieux, Seynod, Cran-Gevrier, Argonay, Épagny, Poisy, Sevrier et tout le tour du lac. La proximité est justement ce qui rend le présentiel possible.</p>"
+        "a": "<p>Oui : Annecy-le-Vieux, Seynod, Cran-Gevrier, Argonay, Épagny, Poisy, Sevrier et tout le tour du lac.</p>"
       },
       {
         "q": "Gérez-vous l'hébergement et le nom de domaine ?",
@@ -384,13 +384,13 @@
       "sites internet et landing pages sur mesure."
     ],
     "h1": "Agence web à Chambéry sites internet et landing pages sur mesure.",
-    "subtitle": "Chambéry est à quarante minutes de notre bureau d'Annecy. Nous y accompagnons les entreprises savoyardes, sur place et dans la durée. <strong>Livré en 21 jours chrono.</strong>",
+    "subtitle": "MSD Media, agence basée à Annecy, accompagne les entreprises savoyardes en visio et dans la durée. <strong>Livré en 21 jours chrono.</strong>",
     "story": [
       {
         "eyebrow": null,
         "title": "Une agence savoyarde, pas un prestataire lointain",
         "paragraphs": [
-          "MSD Media est basé à Annecy, à quarante minutes de Chambéry. Pour une entreprise savoyarde, cela change la relation : le rendez-vous de cadrage se fait en présentiel, et le suivi ne se limite pas à des échanges par courriel.",
+          "MSD Media est basé à Annecy, à quarante minutes de Chambéry. Pour une entreprise savoyarde, cela change la relation : un interlocuteur qui connaît la région, un rendez-vous de cadrage en visio avec la personne qui construit votre site, et un suivi qui ne se limite pas à des échanges par courriel.",
           "Nous connaissons le rythme économique du département : une saison hivernale qui structure une partie de l'activité, un tissu industriel discret mais solide, et une forte proportion d'entreprises familiales qui privilégient la relation directe au contrat de service."
         ],
         "img": "https://msd-media.com/assets/img/chambery-elephants.webp",
@@ -424,8 +424,8 @@
     "cards": [],
     "faq": [
       {
-        "q": "Vous déplacez-vous à Chambéry ?",
-        "a": "<p>Oui, sans difficulté. Quarante minutes depuis notre bureau d'Annecy : le rendez-vous de cadrage se fait en présentiel, et nous revenons pour les étapes importantes.</p>"
+        "q": "Comment se passe l'accompagnement depuis Annecy ?",
+        "a": "<p>En visio. Le rendez-vous de cadrage donne lieu à un compte rendu écrit, qui sert de référence pendant tout le projet, et les étapes importantes se valident de la même façon.</p>"
       },
       {
         "q": "Travaillez-vous avec des entreprises de montagne ?",
@@ -459,9 +459,9 @@
     "story": [
       {
         "eyebrow": null,
-        "title": "Quarante minutes d'Annecy, pas une présence virtuelle",
+        "title": "Une agence du bassin franco-genevois",
         "paragraphs": [
-          "Notre bureau est à Annecy, à quarante minutes de Genève. C'est assez proche pour se rencontrer sans en faire un événement, et assez ancré dans le bassin franco-genevois pour comprendre les particularités du marché : une clientèle internationale, un niveau d'exigence élevé, et des attentes différentes de celles du marché français.",
+          "Notre agence est à Annecy, à quarante minutes de Genève, assez ancrée dans le bassin franco-genevois pour comprendre les particularités du marché : une clientèle internationale, un niveau d'exigence élevé, et des attentes différentes de celles du marché français.",
           "Nous travaillons avec des entreprises genevoises comme avec des structures frontalières installées côté français, sur les deux logiques de marché à la fois."
         ],
         "img": "https://msd-media.com/assets/img/geneva-jetdeau.webp",
@@ -503,8 +503,8 @@
         "a": "<p>Oui, c'est fréquent sur les projets genevois. Nous livrons de vraies pages traduites avec les balises hreflang correctes, pas une traduction automatique côté navigateur.</p>"
       },
       {
-        "q": "Vous déplacez-vous à Genève ?",
-        "a": "<p>Oui, pour le cadrage et les étapes clés. Quarante minutes de route depuis notre bureau d'Annecy, ce n'est pas un obstacle.</p>"
+        "q": "Comment se passe l'accompagnement depuis Annecy ?",
+        "a": "<p>En visio, du cadrage à la mise en ligne. Le rendez-vous de cadrage donne lieu à un compte rendu écrit, qui sert de référence pendant tout le projet.</p>"
       },
       {
         "q": "Où le site est-il hébergé ?",
@@ -578,8 +578,8 @@
         "a": "<p>Nous y travaillons régulièrement et disposons d'un ensemble de pages et d'articles dédiés au SEO local en Alsace. Le rendez-vous de cadrage sert précisément à confronter notre lecture à votre réalité de terrain.</p>"
       },
       {
-        "q": "Vous déplacez-vous à Strasbourg ?",
-        "a": "<p>Pour les projets qui le justifient, oui. Sinon le cadrage se fait en visio, avec un compte rendu écrit qui sert de référence pendant tout le projet.</p>"
+        "q": "Comment se passe l'accompagnement à distance ?",
+        "a": "<p>Le cadrage se fait en visio, avec un compte rendu écrit qui sert de référence pendant tout le projet. Les étapes suivantes se valident de la même façon, sans déplacement.</p>"
       },
       {
         "q": "Combien coûte un site pour une PME alsacienne ?",

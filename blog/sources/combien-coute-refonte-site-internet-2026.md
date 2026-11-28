@@ -81,7 +81,7 @@ Le plus important de tous : **le manque à gagner d'une refonte qui ne convertit
 2. **Estimez le potentiel de récupération.** Si votre site actuel reçoit 500 visites/mois et convertit à 0,5 %, passer à 2 % de conversion (standard d'un site bien refait) multiplie vos demandes par 4 — sans un visiteur de plus.
 3. **Comparez les devis sur le périmètre, pas sur le prix.** Les 7 questions à poser : propriété du code, contenus inclus ou non, plan de redirections 301 écrit, engagement de performance chiffré, design mobile conçu, garantie post-livraison, autonomie de modification.
 
-Pour une fourchette personnalisée en 2 minutes, notre [configurateur en ligne](https://msd-media.com/configurateur/) chiffre votre projet — et notre guide du [prix d'un site internet en 2026](https://msd-media.com/tarifs/) couvre les tarifs de création complète.
+Pour voir à quoi pourrait ressembler votre futur site, essayez notre [configurateur en ligne](https://msd-media.com/configurateur/), et notre [page tarifs](https://msd-media.com/tarifs/) donne les prix de départ de la création complète.
 
 ---
 
@@ -117,4 +117,4 @@ Vérifiez la présence explicite de 5 lignes : plan de redirections 301, sort de
 
 Une refonte de site internet coûte entre 1 500 et 15 000 € en 2026, mais le chiffre seul ne dit rien : la vraie question est **ce que le devis protège** (votre trafic SEO existant, via une migration rigoureuse) **et ce qu'il doit rapporter** (des demandes clients mesurables, pas juste un site plus joli). Une refonte à 5 000 € qui double vos conversions vaut infiniment plus qu'une refonte à 1 500 € qui détruit votre référencement.
 
-**Pour chiffrer votre projet précisément** : utilisez notre [configurateur en ligne](https://msd-media.com/configurateur/) (2 minutes) ou [réservez un audit stratégique gratuit](https://msd-media.com/reserver-un-appel/) — nous analysons votre site existant et vous disons honnêtement si une refonte partielle suffit, poste par poste.
+**Pour chiffrer votre projet précisément** : [réservez un audit stratégique gratuit](https://msd-media.com/reserver-un-appel/) — nous analysons votre site existant et vous disons honnêtement si une refonte partielle suffit, poste par poste.

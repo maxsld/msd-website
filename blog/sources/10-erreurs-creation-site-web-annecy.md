@@ -15,10 +15,10 @@ Les erreurs les plus coûteuses lors de la création d'un site web à Annecy son
 
 !!update **Mise à jour — septembre 2026.** L'erreur de performance reste la plus coûteuse, et elle est plus répandue qu'on ne le croit : seuls 47 % des sites passent simultanément les trois seuils Core Web Vitals en 2026, à savoir un LCP sous 2,5 s, un INP sous 200 ms et un CLS sous 0,1 ([Semsew, 2026](https://semsew.fr/blog/core-web-vitals-2026)). Autrement dit, plus d'un site sur deux échoue sur un critère que Google mesure sur les vraies visites, pas en laboratoire — et le score retenu vient des données de terrain du Chrome UX Report, au 75ᵉ percentile sur 28 jours.
 
-Tu veux créer un site web à Annecy ?  
+Vous voulez créer un site web à Annecy ?  
 Parfait.
 
-Mais avant de te lancer, sache une chose :  
+Mais avant de vous lancer, sachez une chose :  
 la majorité des sites échouent.
 
 Pas parce qu'ils sont moches.  
@@ -33,7 +33,7 @@ Et comment les éviter.
 
 ## Erreur n°1 : Choisir le moins cher
 
-Choisir le prestataire le moins cher pour créer son site à Annecy coûte presque toujours plus cher au final. Les offres "sur devis" cachent en général un template copié-collé, aucune optimisation SEO, des bugs partout et un prestataire injoignable après la livraison — résultat, tu paies 3 fois : le site raté, sa réparation, puis sa refonte. La solution : choisir un partenaire qui comprend ton business, pas le prix le plus bas.
+Choisir le prestataire le moins cher pour créer son site à Annecy coûte presque toujours plus cher au final. Les offres "sur devis" cachent en général un template copié-collé, aucune optimisation SEO, des bugs partout et un prestataire injoignable après la livraison — résultat, vous payez 3 fois : le site raté, sa réparation, puis sa refonte. La solution : choisir un partenaire qui comprend ton business, pas le prix le plus bas.
 
 Un site à 200 €, c'est :
 - Un template copié-collé
@@ -55,8 +55,8 @@ Négliger le référencement local rend un site invisible même s'il est réussi
 
 **Solution :**  
 Dès le départ, pense **SEO local**.  
-Optimise pour "ton activité + Annecy".  
-C'est là que sont tes clients.
+Optimisez pour "votre activité + Annecy".  
+C'est là que sont vos clients.
 
 ---
 
@@ -71,8 +71,8 @@ Oublier l'optimisation mobile revient à perdre la majorité de ses visiteurs. �
 - Menu qui ne fonctionne pas
 
 **Solution :**  
-Pense **mobile-first**.  
-Teste ton site sur iPhone, Android, tablette.  
+Pensez **mobile-first**.  
+Testez votre site sur iPhone, Android, tablette.  
 Avant même de le publier.
 
 ---
@@ -88,8 +88,8 @@ Un site lent fait fuir ses visiteurs avant même qu'ils ne le découvrent : au-d
 - Code mal optimisé
 
 **Solution :**  
-Compresse tes images.  
-Choisis un bon hébergeur.  
+Compressez vos images.  
+Choisissez un bon hébergeur.  
 Code proprement.
 
 ---
@@ -119,7 +119,7 @@ Ne pas avoir de stratégie de conversion signifie qu'un site peut recevoir du tr
 - Aucun appel à l'action visible
 - Formulaire de contact caché
 - Pas de téléphone cliquable
-- Aucune raison de te choisir
+- Aucune raison de vous choisir
 
 **Solution :**  
 Chaque page doit pousser à **une action précise** :
@@ -142,8 +142,8 @@ Copier les sites de ses concurrents à Annecy maintient l'invisibilité : Google
 
 **Solution :**  
 Sois différent.  
-Raconte TON histoire.  
-Montre ce qui te rend unique.
+Racontez VOTRE histoire.  
+Montrez ce qui vous rend unique.
 
 ---
 
@@ -158,7 +158,7 @@ Oublier la maintenance transforme un site en ligne en site mort en quelques mois
 - Position Google qui dégringole
 
 **Solution :**  
-Prévois un budget maintenance dès le départ, ou confie-la à ton prestataire (chez MSD Media : [MSD Care](https://msd-media.com/tarifs/#msd-care)).
+Prévoyez un budget de maintenance dès le départ, ou confiez-la à votre prestataire (chez MSD Media : [MSD Care](https://msd-media.com/tarifs/#msd-care)).
 
 ---
 
@@ -175,7 +175,7 @@ Ne pas mesurer les résultats d'un site empêche de savoir combien de visiteurs 
 
 **Solution :**  
 Installe Google Analytics dès le jour 1.  
-Regarde tes stats chaque mois.
+Regardez vos statistiques chaque mois.
 
 ---
 
@@ -183,7 +183,7 @@ Regarde tes stats chaque mois.
 
 Partir sans stratégie signifie créer un site sans savoir pourquoi, pour qui, ni quel résultat en attendre — ce qui revient à jeter de l'argent. Les questions à se poser avant de commencer sont : qui est la cible à Annecy, quel problème le site résout, quelle action doivent faire les visiteurs, et comment mesurer le succès. La solution : commencer toujours par la stratégie, le design venant après.
 
-**Les questions à te poser AVANT :**
+**Les questions à vous poser AVANT :**
 - Qui est ma cible à Annecy ?
 - Quel problème je résous ?
 - Quelle action je veux que mes visiteurs fassent ?
@@ -191,7 +191,7 @@ Partir sans stratégie signifie créer un site sans savoir pourquoi, pour qui, n
 - Comment je mesure le succès ?
 
 **Solution :**  
-Commence par la stratégie.  
+Commencez par la stratégie.  
 Le design vient après.
 
 Chez MSD Media, on commence toujours par un appel stratégique.  
@@ -205,18 +205,18 @@ Pour comprendre.
 Créer un site web qui convertit à Annecy demande une stratégie complète, pas seulement un logo et des couleurs bien choisis : comprendre sa cible locale, optimiser le référencement pour Annecy, prioriser la conversion dès la conception, puis mesurer et ajuster en continu. Les erreurs listées ci-dessus coûtent cher en temps, en argent et en opportunités ratées — mieux vaut structurer le projet correctement dès le départ que corriger après coup.
 
 C'est :
-- Comprendre ta cible locale
+- Comprendre votre cible locale
 - Optimiser pour le référencement Annecy
 - Penser conversion avant design
 - Mesurer et ajuster en continu
 
 ---
 
-Tu veux éviter ces erreurs et créer un site qui **rapporte vraiment** ?  
-👉 [Réserve ton appel stratégique gratuit](https://msd-media.com/reserver-un-appel/)
+Vous voulez éviter ces erreurs et créer un site qui **rapporte vraiment** ?  
+👉 [Réservez votre appel stratégique gratuit](https://msd-media.com/reserver-un-appel/)
 
-On analyse ton projet.  
-On te dit ce qui marchera (et ce qui ne marchera pas).  
+Nous analysons votre projet.  
+Nous vous disons ce qui marchera (et ce qui ne marchera pas).  
 Sans bullshit.
 
 ---

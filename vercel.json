@@ -2071,6 +2071,16 @@
       "source": "/blog/articles/agences-landing-page-prix-france-2026/",
       "destination": "/creation-landing-page/",
       "permanent": true
+    },
+    {
+      "source": "/blog/articles/creer-landing-page-14-jours/",
+      "destination": "https://msd-media.com/blog/articles/creer-landing-page-21-jours/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/articles/creer-landing-page-21-jours",
+      "destination": "https://msd-media.com/blog/articles/creer-landing-page-21-jours/",
+      "permanent": true
     }
   ],
   "headers": [

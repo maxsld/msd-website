@@ -3,9 +3,9 @@ status: "published"
 title: "Créer une Landing Page qui Convertit en 21 Jours"
 date: "2025-09-17"
 description: "La méthode étape par étape, du brief à la mise en ligne : ce qu'il faut préparer, dans quel ordre avancer et où la plupart des projets s'enlisent."
-image: "https://gradients.mijo-design.com/public/uploads/files/db16.png"
+image: "https://msd-media.com/assets/img/stock/photo-1529651737248-dad5e287768e.webp"
 tags: ["landing page", "conversion", "marketing digital", "SEO", "Annecy", "MSD Media"]
-slug: "creer-landing-page-14-jours"
+slug: "creer-landing-page-21-jours"
 keyword: "landing page"
 updated: "2026-09-17"
 ---

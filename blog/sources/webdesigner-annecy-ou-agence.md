@@ -104,7 +104,7 @@ Sur le prix, comparez des devis qui couvrent le même périmètre. Un devis moin
 
 MSD Media est une agence web fondée à Annecy en juin 2025 par Maxens Soldan. Voici nos réponses aux questions ci-dessus, telles qu'elles figurent sur nos pages.
 
-- **Interlocuteur et lieu** : le bureau est au 6 rue Paul Guiton, à Annecy. Le rendez-vous de cadrage dure une heure, sur place, chez vous ou en visio.
+- **Interlocuteur et lieu** : l'agence est basée au 6 rue Paul Guiton, à Annecy. Le rendez-vous de cadrage dure une heure, en visio.
 - **Délai** : une première version en 7 jours et la version finale en 21 jours, en quatre étapes (brief et lancement, UX/UI, développement, livraison et ajustements). Le compteur démarre au brief validé, et le délai suppose que vous validiez la maquette et fournissiez vos contenus.
 - **Référencement** : le SEO technique est intégré dès la construction, avec un travail de référencement local.
 - **Technique** : des sites sur mesure, sans CMS lourd de type WordPress.
@@ -127,7 +127,7 @@ Certains le font très bien, d'autres pas du tout. Demandez-lui comment il prév
 
 ### Faut-il choisir un prestataire basé à Annecy ?
 
-Ce n'est pas indispensable, mais la proximité aide. Un rendez-vous de cadrage en personne fait souvent gagner du temps, et un prestataire local connaît mieux la clientèle du bassin annécien. Le critère principal reste le périmètre écrit dans le devis.
+Ce n'est pas indispensable. Un prestataire local connaît mieux la clientèle du bassin annécien, mais un cadrage en visio bien préparé vaut un rendez-vous en personne. Le critère principal reste le périmètre écrit dans le devis.
 
 ### Combien coûte un site fait par un webdesigner ou une agence à Annecy ?
 

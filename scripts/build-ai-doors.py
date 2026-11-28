@@ -119,6 +119,12 @@ FR = {'summary': SUMMARY, 'titles': ('MSD Media en bref', 'MSD Media face aux au
 LANGS = {'fr': FR, 'en': EN}
 
 
+
+def _slug(txt):
+    import unicodedata, re as _re
+    t = unicodedata.normalize('NFKD', txt).encode('ascii', 'ignore').decode().lower()
+    return _re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+
 def block(lang):
     c = LANGS[lang]
     t1, t2, t3, t4 = c['titles']
@@ -222,7 +228,7 @@ def plan():
             continue
         lis = '\n'.join(f'          <li><a href="{SITE}{p}">{html.escape(t)}</a>' + (f'<span>{html.escape(d)}</span>' if d else '') + '</li>'
                         for p, t, d in sorted(pages, key=lambda x: x[0]))
-        sections.append(f'      <section class="sitemap-group">\n        <h2>{g} <small>({len(pages)})</small></h2>\n        <ul>\n{lis}\n        </ul>\n      </section>')
+        sections.append(f'      <section class="sitemap-group" id="{_slug(g)}">\n        <h2>{g} <small>({len(pages)})</small></h2>\n        <ul>\n{lis}\n        </ul>\n      </section>')
     main = ('<main class="container sitemap-page">\n'
             '      <h1>Plan du site</h1>\n'
             f'      <p class="sitemap-page__lead">Toutes les pages de msd-media.com ({len(items)}), classées par thème. {html.escape(SUMMARY)}</p>\n'

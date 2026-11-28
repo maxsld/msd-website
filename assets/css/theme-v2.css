@@ -51,6 +51,12 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading); font-w
 .contact-button { display: inline-flex; align-items: center; justify-content: center; height: 42px; padding: 0 .95rem; font-family: Inter, sans-serif; font-size: clamp(.8rem, 1vw, .9rem); font-weight: 500; letter-spacing: -0.05em; line-height: 1; color: #fff; background: #0f0f0f; border-radius: var(--btn-radius); white-space: nowrap; }
 .whatsapp-nav-button { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: var(--btn-radius); background: #00b944; color: #fff; font-size: 1.5rem; flex: none; transition: transform .2s ease; }
 .whatsapp-nav-button:hover { transform: scale(1.05); }
+.phone-nav-button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; height: 42px; min-width: 42px; padding: 0 .7rem; border: 1px solid var(--line); border-radius: var(--btn-radius); background: var(--bg); color: var(--heading); font-family: Inter, sans-serif; font-size: clamp(.8rem, 1vw, .9rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; flex: none; transition: border-color .2s ease; }
+.phone-nav-button:hover { border-color: var(--heading); text-decoration: none; }
+.phone-nav-button svg { flex: none; }
+@media (max-width: 1360px) { .phone-nav-button { padding: 0; width: 42px; } .phone-nav-button__num { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+@media (max-width: 560px) { .phone-nav-button { width: 36px; min-width: 36px; height: 36px; } }
+.nav-megamenu__links.nav-megamenu__links--cols { display: grid; grid-template-columns: repeat(2, minmax(180px, 1fr)); grid-template-rows: repeat(7, auto); grid-auto-flow: column; column-gap: 2.5rem; row-gap: .85rem; align-content: start; }
 
 /* ---------- Bandeau affiliation (identique au site) ---------- */
 .top-announcement { width: 100%; display: flex; align-items: center; justify-content: center; gap: .55rem; padding: .45rem .85rem; background: #2d66f2; color: #fff; font-family: Inter, sans-serif; font-size: .72rem; font-weight: 500; letter-spacing: 0; line-height: normal; text-align: center; }

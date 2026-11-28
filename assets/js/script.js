@@ -165,11 +165,39 @@
   const scheduleGtm = () => {
     const wakeEvents = ["pointerdown", "scroll", "keydown", "touchstart"];
     let started = false;
+    // GTM declenche Clarity et GA4 : il ne se charge qu'apres acceptation des
+    // cookies (CNIL). Tant que le visiteur n'a pas repondu, on surveille sa
+    // decision ; s'il refuse, GTM ne se charge pas.
+    const consentState = () => {
+      try {
+        return window.localStorage.getItem("msd_cookie_consent");
+      } catch (_) {
+        return null;
+      }
+    };
+    const loadWhenConsented = () => {
+      const consent = consentState();
+      if (consent === "accepted") {
+        ensureGtmLoaded();
+        return;
+      }
+      if (consent === "refused") return;
+      const watcher = setInterval(() => {
+        const next = consentState();
+        if (next === "accepted") {
+          clearInterval(watcher);
+          ensureGtmLoaded();
+        } else if (next === "refused") {
+          clearInterval(watcher);
+        }
+      }, 1000);
+      setTimeout(() => clearInterval(watcher), 600000);
+    };
     const start = () => {
       if (started) return;
       started = true;
       wakeEvents.forEach((evt) => window.removeEventListener(evt, start));
-      ensureGtmLoaded();
+      loadWhenConsented();
     };
     wakeEvents.forEach((evt) => window.addEventListener(evt, start, { passive: true }));
     if ("requestIdleCallback" in window) {

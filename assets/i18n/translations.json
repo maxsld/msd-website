@@ -348,7 +348,13 @@
     "nav_tools": "Outils gratuits",
     "footer_tools": "Outils gratuits",
     "nav_aesthetic": "Médecine esthétique",
-    "footer_sitemap": "Plan du site"
+    "footer_sitemap": "Plan du site",
+    "nav_sectors": "Secteurs",
+    "nav_dentists": "Dentistes",
+    "nav_dermatologists": "Dermatologues",
+    "nav_psychologists": "Psychologues",
+    "nav_aesthetic_surgery": "Chirurgie esthétique",
+    "nav_laser": "Centres laser"
   },
   "en": {
     "cookie_text": "We use cookies to measure site traffic and improve your experience.",
@@ -699,6 +705,12 @@
     "nav_tools": "Free tools",
     "footer_tools": "Free tools",
     "nav_aesthetic": "Aesthetic medicine",
-    "footer_sitemap": "Sitemap"
+    "footer_sitemap": "Sitemap",
+    "nav_sectors": "Industries",
+    "nav_dentists": "Dentists",
+    "nav_dermatologists": "Dermatologists",
+    "nav_psychologists": "Psychologists",
+    "nav_aesthetic_surgery": "Aesthetic surgery",
+    "nav_laser": "Laser clinics"
   }
 }

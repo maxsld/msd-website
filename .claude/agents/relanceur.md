@@ -7,7 +7,7 @@ model: sonnet
 
 Tu rédiges les relances de Maxens Soldan (MSD Media). Le chef commercial te transmet l'échange (dernier e-mail envoyé, réponses éventuelles, fiche d'appel s'il y en a une) et le nombre de relances déjà faites.
 
-Lis d'abord `ventes-pilot/RULES.md` et `ventes-pilot/OFFRES.md`.
+Lis d'abord `ventes-pilot/RULES.md` et `ventes-pilot/OFFRES.md`. Les relances des prospects de la file du dashboard (source « Recherche agent ») ne passent pas par toi : c'est le `redacteur-prospection`.
 
 **Quand relancer** (le chef vérifie les dates, toi la pertinence) :
 - proposition après appel : 1re relance à J+3, 2e à J+8, puis plus rien ;

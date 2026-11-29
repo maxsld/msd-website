@@ -1,4 +1,4 @@
-# Relevé Clarity du 2026-11-22 (3 derniers jours)
+# Relevé Clarity du 2026-11-29 (3 derniers jours)
 
 Ce que font les visiteurs sur les pages. Clarity ne voit que les visiteurs qui acceptent les cookies, comme GA4. Les pourcentages de clics morts, de rage, de retours rapides et d'erreurs = part des sessions concernées. Retour rapide = le visiteur repart aussitôt d'une page qu'il vient d'ouvrir. Sur 3 jours les volumes sont faibles : comparer avec les relevés précédents (`seo-pilot/data/clarity-*.json`) avant de conclure.
 
@@ -6,42 +6,30 @@ Ce que font les visiteurs sur les pages. Clarity ne voit que les visiteurs qui a
 
 | Page | Sessions | Défilement moyen | Temps actif | Clics morts | Clics de rage | Retours rapides | Erreurs JS |
 |---|---|---|---|---|---|---|---|
-| /en/ | 11 | 6.7 % | 3 s | 0 % | 0 % | 0 % | 0 % |
-| /agence-web-chambery/ | 1 | 2 % | 0 s | 0 % | 0 % | 0 % | 0 % |
-| /en/book-a-call/ | 1 | 4 % | 5 s | 0 % | 0 % | 0 % | 0 % |
-| /en/contact/ | 1 | 47 % | 0 s | 0 % | 0 % | 0 % | 0 % |
-| /en/work/marie-troccaz/ | 1 | 16 % | 14 s | 0 % | 0 % | 0 % | 0 % |
-| /en/work/merz-ultherapy-prime/ | 1 | 16 % | 11 s | 0 % | 0 % | 0 % | 0 % |
-| /site-web-artisan/ | 1 | 2 % | 0 s | 0 % | 0 % | 0 % | 0 % |
-| /blog/articles/avis-google-medecin-que-repondre/ | 1 | 94 % | 209 s | 0 % | 0 % | 0 % | 0 % |
-| /refonte-site-web-annecy/ | 1 | 2 % | 5 s | 0 % | 0 % | 0 % | 0 % |
-| /site-web-medecin/ | 1 | 2 % | 4 s | 0 % | 0 % | 0 % | 0 % |
-| /blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/ | 1 | 30 % | 7 s | 0 % | 0 % | 0 % | 0 % |
-| /presse/ | 1 | 26 % | 1 s | 0 % | 0 % | 0 % | 0 % |
-| /blog/articles/landing-page-vs-site-web-guide-complet/ | 1 | 12 % | 0 s | 0 % | 0 % | 0 % | 0 % |
-| /site-web-coach/ | 1 | 2 % | 5 s | 0 % | 0 % | 0 % | 0 % |
-| /blog/ | 1 | 8 % | 3 s | 0 % | 0 % | 0 % | 0 % |
-| /recrutement/ | 1 | 18 % | 5 s | 0 % | 0 % | 0 % | 0 % |
-| /en/legal/legal-notice.html | 1 | 18 % | 3 s | 0 % | 0 % | 0 % | 0 % |
-| /en/work/laurence-daien-maestripieri/ | 1 | 15 % | 4 s | 0 % | 0 % | 0 % | 0 % |
-| /glossaire/ | 1 | 19 % | 3 s | 0 % | 0 % | 0 % | 0 % |
-| /en/work/aristoi-academia/ | 1 | 16 % | 0 s | 0 % | 0 % | 0 % | 0 % |
+| /en/ | 14 | 9 % | 12 s | 0 % | 0 % | 0 % | 0 % |
+| / | 6 | 42.2 % | 41 s | 0 % | 0 % | 0 % | 0 % |
+| /realisations/ | 2 | 32.5 % | 15 s | 0 % | 0 % | 0 % | 0 % |
+| /realisations/agence-3xl/ | 1 | 16 % | 1 s | 0 % | 0 % | 0 % | 0 % |
+| /tarifs/ | 1 | 26 % | 18 s | 0 % | 0 % | 0 % | 0 % |
+| /en/landing-page-design/ | 1 | 8 % | 0 s | 0 % | 0 % | 0 % | 0 % |
+| /realisations/merz-ultherapy-prime/ | 1 | 17 % | 1 s | 0 % | 0 % | 0 % | 0 % |
+| /site-web-immobilier/ | 1 | 8 % | 3 s | 0 % | 0 % | 0 % | 0 % |
 
 ## Par source
 
 | Source | Sessions | Défilement moyen | Temps actif | Clics morts | Clics de rage | Retours rapides | Erreurs JS |
 |---|---|---|---|---|---|---|---|
-| direct ou inconnu | 25 | 11.4 % | 4 s | 0 % | 0 % | 0 % | 0 % |
-| google | 4 | 32.5 % | 54 s | 0 % | 0 % | 0 % | 0 % |
-| trustpilot | 1 | 5 % | 3 s | 0 % | 0 % | 0 % | 0 % |
+| direct ou inconnu | 17 | 3.5 % | 4 s | 0 % | 0 % | 0 % | 0 % |
+| msd-media.com | 5 | 26 % | 12 s | 0 % | 0 % | 0 % | 0 % |
+| google | 4 | 80 % | 85 s | 0 % | 0 % | 0 % | 0 % |
+| www.linkedin.com | 1 | 9 % | 5 s | 0 % | 0 % | 0 % | 0 % |
 
 ## Par appareil
 
 | Appareil | Sessions | Défilement moyen | Temps actif | Clics morts | Clics de rage | Retours rapides | Erreurs JS |
 |---|---|---|---|---|---|---|---|
-| PC | 28 | 10.8 % | 4 s | 0 % | 0 % | 0 % | 0 % |
-| Mobile | 2 | 60 % | 106 s | 0 % | 0 % | 0 % | 0 % |
+| PC | 27 | 19.2 % | 17 s | 0 % | 0 % | 0 % | 0 % |
 
 ## Signaux à regarder
 
-- /en/ : 11 sessions, défilement 6.7 %, clics morts 0 %, rage 0 %, retours rapides 0 %
+- /en/ : 14 sessions, défilement 9 %, clics morts 0 %, rage 0 %, retours rapides 0 %

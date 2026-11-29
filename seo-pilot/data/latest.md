@@ -1,68 +1,68 @@
-# Relevé Search Console du 2026-11-22
+# Relevé Search Console du 2026-11-29
 
-Période : 2026-10-23 → 2026-11-19, comparée à 2026-09-25 → 2026-10-22.
+Période : 2026-10-30 → 2026-11-26, comparée à 2026-10-02 → 2026-10-29.
 
-Total : 79 clics (avant : 55), 7517 impressions (avant : 4999).
+Total : 77 clics (avant : 53), 7614 impressions (avant : 5299).
 
-Clics hors marque : 5 (avant : 2), sur 4826 impressions (avant : 2639).
+Clics hors marque : 4 (avant : 2), sur 5045 impressions (avant : 2825).
 
 ## Visibilité Google
 
 | Indicateur | Maintenant | Avant |
 |---|---|---|
-| Impressions | 7517 | 4999 |
-| Clics | 79 | 55 |
-| Taux de clic | 1.05 % | 1.10 % |
-| Position moyenne | 26.2 | 14.6 |
-| Requêtes où le site apparaît | 468 | 393 |
-| Requêtes en top 10 | 96 | 105 |
-| Requêtes en top 3 | 28 | 22 |
-| Pages vues dans Google | 126 | 122 |
+| Impressions | 7614 | 5299 |
+| Clics | 77 | 53 |
+| Taux de clic | 1.01 % | 1.00 % |
+| Position moyenne | 28.0 | 15.8 |
+| Requêtes où le site apparaît | 498 | 362 |
+| Requêtes en top 10 | 93 | 87 |
+| Requêtes en top 3 | 28 | 19 |
+| Pages vues dans Google | 124 | 118 |
 
 ## Pages (top 40 par impressions)
 
 | Page | Impr. | Δ impr. | Clics | Δ clics | CTR | Position | Δ position |
 |---|---|---|---|---|---|---|---|
-| /blog/articles/avis-google-medecin-que-repondre/ | 938 | 654 | 28 | 26 | 3.0 % | 7.5 | 1.7 |
-| /agence-web-clermont-ferrand/ | 731 | 679 | 1 | 1 | 0.1 % | 43.0 | -8.0 |
-| /creation-site-web-annecy/ | 638 | 386 | 0 | 0 | 0.0 % | 42.2 | -9.9 |
-| /outils/audit-site/ | 518 | nouveau | 0 | - | 0.0 % | 65.0 | - |
-| /agence-web-strasbourg/ | 488 | 278 | 0 | 0 | 0.0 % | 44.8 | -9.4 |
-| /blog/articles/agences-landing-page-prix-france-2026/ | 361 | -46 | 0 | -1 | 0.0 % | 12.8 | -0.0 |
-| /blog/articles/combien-coute-landing-page-france-2026/ | 297 | -143 | 0 | -1 | 0.0 % | 10.0 | -1.5 |
-| /refonte-site-web-annecy/ | 280 | 179 | 0 | -1 | 0.0 % | 50.8 | -44.0 |
-| /audit-seo-annecy/ | 269 | 93 | 0 | 0 | 0.0 % | 25.2 | -17.3 |
-| / | 243 | -196 | 14 | -14 | 5.8 % | 7.5 | 1.8 |
-| /creation-site-web-strasbourg/ | 160 | nouveau | 0 | - | 0.0 % | 47.9 | - |
-| /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 151 | 105 | 2 | 1 | 1.3 % | 13.4 | -3.9 |
-| /agence-web-rennes/ | 151 | -31 | 0 | 0 | 0.0 % | 32.4 | -5.1 |
-| /en/ | 133 | 12 | 10 | 5 | 7.5 % | 7.6 | -1.4 |
-| /realisations/merz-ultherapy-prime/ | 133 | -80 | 0 | 0 | 0.0 % | 26.2 | 1.1 |
-| /agence-web-annecy/ | 130 | 0 | 2 | 2 | 1.5 % | 31.4 | -19.2 |
-| /agence-web-chambery/ | 124 | 122 | 0 | 0 | 0.0 % | 25.4 | 24.6 |
-| /a-propos/ | 91 | -21 | 3 | 2 | 3.3 % | 4.6 | -0.9 |
-| /agence-web-lyon/ | 88 | 12 | 0 | 0 | 0.0 % | 15.7 | 12.6 |
-| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 87 | nouveau | 5 | - | 5.7 % | 6.0 | - |
-| /blog/articles/apparaitre-chatgpt-perplexity-google-ia/ | 83 | 2 | 1 | 1 | 1.2 % | 25.4 | -12.8 |
-| /en/work/merz-ultherapy-prime/ | 79 | nouveau | 0 | - | 0.0 % | 17.3 | - |
-| /site-web-architecte/ | 75 | -11 | 1 | 0 | 1.3 % | 11.3 | -1.8 |
-| /blog/articles/referencement-naturel-annecy/ | 71 | 62 | 0 | 0 | 0.0 % | 7.0 | 3.9 |
-| /blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/ | 58 | -83 | 0 | -7 | 0.0 % | 5.1 | 1.2 |
-| /creation-landing-page/ | 57 | nouveau | 0 | - | 0.0 % | 15.0 | - |
-| /realisations/merz-radiesse/ | 49 | 47 | 0 | 0 | 0.0 % | 14.8 | -6.8 |
-| /en/work/merz-radiesse/ | 47 | nouveau | 0 | - | 0.0 % | 16.3 | - |
-| /recrutement/ | 45 | 33 | 3 | 2 | 6.7 % | 4.6 | 2.4 |
-| /terms/mentions.html | 43 | 33 | 1 | 1 | 2.3 % | 5.1 | 3.5 |
-| /blog/articles/maintenance-site-web-annecy/ | 40 | -92 | 0 | 0 | 0.0 % | 5.9 | 6.8 |
-| /en/referral-program/ | 38 | nouveau | 0 | - | 0.0 % | 5.6 | - |
-| /site-web-immobilier/ | 35 | 13 | 0 | 0 | 0.0 % | 7.3 | 6.5 |
-| /glossaire/ | 31 | 8 | 1 | 1 | 3.2 % | 11.4 | 39.2 |
-| /agence-web-geneve/ | 31 | -52 | 0 | 0 | 0.0 % | 18.0 | 9.2 |
-| /agence-web-paris/ | 24 | -43 | 0 | 0 | 0.0 % | 26.8 | -8.0 |
-| /audit-seo-strasbourg/ | 23 | -6 | 0 | 0 | 0.0 % | 3.9 | -0.7 |
-| /site-web-artisan/ | 23 | -3 | 0 | 0 | 0.0 % | 4.4 | 1.0 |
-| /tarifs/ | 22 | 3 | 0 | 0 | 0.0 % | 3.3 | 4.1 |
-| /reserver-un-appel/ | 20 | nouveau | 0 | - | 0.0 % | 9.9 | - |
+| /blog/articles/avis-google-medecin-que-repondre/ | 855 | 304 | 22 | 12 | 2.6 % | 7.7 | 1.2 |
+| /agence-web-clermont-ferrand/ | 747 | 661 | 1 | 1 | 0.1 % | 42.8 | -6.8 |
+| /outils/audit-site/ | 609 | nouveau | 0 | - | 0.0 % | 61.1 | - |
+| /creation-site-web-annecy/ | 567 | 254 | 0 | 0 | 0.0 % | 43.6 | 0.2 |
+| /agence-web-strasbourg/ | 443 | 193 | 0 | 0 | 0.0 % | 47.2 | -11.9 |
+| /blog/articles/agences-landing-page-prix-france-2026/ | 423 | -19 | 0 | 0 | 0.0 % | 17.5 | -4.8 |
+| /refonte-site-web-annecy/ | 289 | 175 | 0 | -1 | 0.0 % | 53.3 | -37.8 |
+| /blog/articles/combien-coute-landing-page-france-2026/ | 260 | -215 | 0 | -1 | 0.0 % | 12.2 | -3.6 |
+| /creation-site-web-strasbourg/ | 248 | nouveau | 0 | - | 0.0 % | 45.8 | - |
+| / | 236 | -189 | 19 | -2 | 8.1 % | 7.6 | 1.3 |
+| /audit-seo-annecy/ | 222 | 2 | 0 | 0 | 0.0 % | 26.5 | -13.9 |
+| /agence-web-chambery/ | 168 | 148 | 0 | 0 | 0.0 % | 31.6 | -4.6 |
+| /agence-web-annecy/ | 159 | 36 | 1 | 0 | 0.6 % | 34.5 | -19.2 |
+| /agence-web-rennes/ | 144 | -37 | 0 | 0 | 0.0 % | 32.8 | -5.3 |
+| /en/ | 129 | -3 | 13 | 11 | 10.1 % | 6.3 | 0.8 |
+| /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 114 | 7 | 1 | -1 | 0.9 % | 19.4 | -8.3 |
+| /en/work/merz-ultherapy-prime/ | 114 | nouveau | 0 | - | 0.0 % | 19.9 | - |
+| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 106 | nouveau | 5 | - | 4.7 % | 5.8 | - |
+| /a-propos/ | 102 | 13 | 2 | 0 | 2.0 % | 4.5 | -0.6 |
+| /realisations/merz-ultherapy-prime/ | 101 | -101 | 0 | 0 | 0.0 % | 24.6 | 3.4 |
+| /blog/articles/apparaitre-chatgpt-perplexity-google-ia/ | 95 | 22 | 0 | -1 | 0.0 % | 32.6 | -20.3 |
+| /creation-landing-page/ | 87 | 86 | 0 | 0 | 0.0 % | 18.3 | -14.3 |
+| /blog/articles/referencement-naturel-annecy/ | 79 | 62 | 0 | 0 | 0.0 % | 7.0 | 2.1 |
+| /site-web-architecte/ | 70 | -3 | 0 | -1 | 0.0 % | 16.6 | -6.4 |
+| /en/work/merz-radiesse/ | 68 | nouveau | 0 | - | 0.0 % | 18.2 | - |
+| /realisations/merz-radiesse/ | 64 | 62 | 0 | 0 | 0.0 % | 16.1 | -8.1 |
+| /en/referral-program/ | 55 | nouveau | 0 | - | 0.0 % | 5.6 | - |
+| /blog/articles/maintenance-site-web-annecy/ | 52 | -15 | 0 | 0 | 0.0 % | 6.2 | 1.2 |
+| /recrutement/ | 49 | 31 | 4 | 3 | 8.2 % | 4.3 | 3.0 |
+| /agence-web-lyon/ | 47 | -62 | 0 | 0 | 0.0 % | 18.4 | 4.8 |
+| /terms/mentions.html | 34 | 14 | 1 | 1 | 2.9 % | 5.6 | 1.1 |
+| /agence-web-geneve/ | 33 | -46 | 0 | 0 | 0.0 % | 31.2 | -2.6 |
+| /agence-web-paris/ | 30 | -34 | 0 | 0 | 0.0 % | 55.4 | -35.7 |
+| /audit-seo-strasbourg/ | 27 | -13 | 0 | 0 | 0.0 % | 3.3 | 0.1 |
+| /site-web-immobilier/ | 27 | 1 | 0 | 0 | 0.0 % | 7.1 | 6.6 |
+| /reserver-un-appel/ | 26 | nouveau | 0 | - | 0.0 % | 16.3 | - |
+| /tarifs/ | 23 | 5 | 0 | 0 | 0.0 % | 2.6 | 6.1 |
+| /blog/articles/maxens-soldan/ | 22 | 16 | 0 | 0 | 0.0 % | 6.0 | 1.2 |
+| /presse/ | 22 | -4 | 0 | -1 | 0.0 % | 10.0 | -0.2 |
+| /realisations/ | 22 | -17 | 0 | 0 | 0.0 % | 9.4 | -5.4 |
 
 _Δ position positif = la page est montée._
 
@@ -70,61 +70,61 @@ _Δ position positif = la page est montée._
 
 | Requête | Page | Impr. | Clics | CTR | Position |
 |---|---|---|---|---|---|
-| prix landing page | /blog/articles/combien-coute-landing-page-france-2026/ | 116 | 0 | 0.0 % | 9.9 |
-| agence landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 113 | 0 | 0.0 % | 10.5 |
-| supprimer avis google medecin | /blog/articles/avis-google-medecin-que-repondre/ | 83 | 0 | 0.0 % | 18.3 |
-| référencement naturel annecy | /blog/articles/referencement-naturel-annecy/ | 70 | 0 | 0.0 % | 7.1 |
-| avis google médecin | /blog/articles/avis-google-medecin-que-repondre/ | 59 | 0 | 0.0 % | 12.9 |
-| agence création de landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 56 | 0 | 0.0 % | 15.8 |
-| referencement dentiste | /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 49 | 0 | 0.0 % | 14.5 |
-| msd media | / | 41 | 10 | 24.4 % | 4.7 |
-| landing page prix | /blog/articles/combien-coute-landing-page-france-2026/ | 38 | 0 | 0.0 % | 13.3 |
-| msd | / | 37 | 0 | 0.0 % | 14.1 |
-| merz injectables | /realisations/merz-radiesse/ | 32 | 0 | 0.0 % | 19.1 |
-| avis google medecin | /blog/articles/avis-google-medecin-que-repondre/ | 24 | 1 | 4.2 % | 7.1 |
-| refonte de site annecy | /refonte-site-web-annecy/ | 22 | 0 | 0.0 % | 17.0 |
-| audit seo annecy | /audit-seo-annecy/ | 20 | 0 | 0.0 % | 9.0 |
-| msd referral | /en/referral-program/ | 20 | 0 | 0.0 % | 6.5 |
-| agence landing page france | /blog/articles/agences-landing-page-prix-france-2026/ | 19 | 0 | 0.0 % | 8.9 |
-| référencement dentiste | /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 19 | 0 | 0.0 % | 12.5 |
-| tarif landing page | /blog/articles/combien-coute-landing-page-france-2026/ | 18 | 0 | 0.0 % | 8.4 |
-| landing page sur mesure | /creation-landing-page/ | 18 | 0 | 0.0 % | 17.7 |
-| agence seo annecy-le-vieux | /audit-seo-annecy/ | 17 | 0 | 0.0 % | 12.1 |
-| merz ultherapy | /en/work/merz-ultherapy-prime/ | 16 | 0 | 0.0 % | 18.1 |
-| refonte site internet annecy | /refonte-site-web-annecy/ | 16 | 0 | 0.0 % | 6.4 |
-| site web architecte | /site-web-architecte/ | 16 | 0 | 0.0 % | 15.4 |
+| agence landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 120 | 0 | 0.0 % | 12.8 |
+| prix landing page | /blog/articles/combien-coute-landing-page-france-2026/ | 107 | 0 | 0.0 % | 11.5 |
+| référencement naturel annecy | /blog/articles/referencement-naturel-annecy/ | 78 | 0 | 0.0 % | 7.1 |
+| supprimer avis google medecin | /blog/articles/avis-google-medecin-que-repondre/ | 73 | 0 | 0.0 % | 17.8 |
+| agence création de landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 61 | 0 | 0.0 % | 18.5 |
+| msd media | / | 48 | 16 | 33.3 % | 4.2 |
+| avis google médecin | /blog/articles/avis-google-medecin-que-repondre/ | 46 | 0 | 0.0 % | 12.8 |
+| merz injectables | /realisations/merz-radiesse/ | 43 | 0 | 0.0 % | 19.8 |
+| landing page prix | /blog/articles/combien-coute-landing-page-france-2026/ | 41 | 0 | 0.0 % | 14.8 |
+| msd | / | 36 | 0 | 0.0 % | 15.3 |
+| msd referral | /en/referral-program/ | 29 | 0 | 0.0 % | 6.9 |
+| referencement dentiste | /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 26 | 0 | 0.0 % | 13.9 |
+| agence landing page france | /blog/articles/agences-landing-page-prix-france-2026/ | 24 | 0 | 0.0 % | 10.0 |
+| audit de site web annecy | /audit-seo-annecy/ | 20 | 0 | 0.0 % | 12.1 |
+| agence design landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 20 | 0 | 0.0 % | 16.5 |
+| audit seo annecy | /audit-seo-annecy/ | 19 | 0 | 0.0 % | 17.4 |
+| agence développement landing page | /blog/articles/agences-landing-page-prix-france-2026/ | 19 | 0 | 0.0 % | 12.5 |
+| refonte de site annecy | /refonte-site-web-annecy/ | 19 | 0 | 0.0 % | 18.9 |
+| avis google medecin | /blog/articles/avis-google-medecin-que-repondre/ | 18 | 1 | 5.6 % | 7.9 |
+| tarif landing page | /blog/articles/combien-coute-landing-page-france-2026/ | 16 | 0 | 0.0 % | 10.5 |
+| agence de rédaction web strasbourg | /agence-web-strasbourg/ | 15 | 0 | 0.0 % | 17.4 |
+| référencement dentiste | /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 15 | 0 | 0.0 % | 12.5 |
 
 ## Pages en baisse (au moins 30 impressions avant, −25 % ou −3 places)
 
-- / : 439 → 243 impressions, position 9.3 → 7.5
-- /agence-web-annecy/ : 130 → 130 impressions, position 12.1 → 31.4
-- /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ : 46 → 151 impressions, position 9.5 → 13.4
-- /agence-web-clermont-ferrand/ : 52 → 731 impressions, position 35.0 → 43.0
-- /blog/articles/apparaitre-chatgpt-perplexity-google-ia/ : 81 → 83 impressions, position 12.6 → 25.4
-- /agence-web-geneve/ : 83 → 31 impressions, position 27.2 → 18.0
-- /agence-web-paris/ : 67 → 24 impressions, position 18.7 → 26.8
-- /agence-web-rennes/ : 182 → 151 impressions, position 27.3 → 32.4
-- /agence-web-strasbourg/ : 210 → 488 impressions, position 35.4 → 44.8
-- /audit-seo-annecy/ : 176 → 269 impressions, position 7.9 → 25.2
-- /blog/articles/combien-coute-landing-page-france-2026/ : 440 → 297 impressions, position 8.5 → 10.0
-- /blog/articles/google-mise-a-jour-aout-2026/ : 55 → 13 impressions, position 5.9 → 4.9
-- /blog/articles/logiciels-seo-marque-blanche-agences-2026/ : 46 → 18 impressions, position 8.4 → 8.4
-- /blog/articles/maintenance-site-web-annecy/ : 132 → 40 impressions, position 12.8 → 5.9
-- /blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/ : 141 → 58 impressions, position 6.2 → 5.1
-- /blog/articles/site-web-agence-immobiliere-annecy/ : 88 → 6 impressions, position 17.1 → 15.3
-- /creation-site-web-annecy/ : 252 → 638 impressions, position 32.4 → 42.2
-- /presse/ : 31 → 17 impressions, position 8.7 → 7.8
-- /realisations/ : 47 → 18 impressions, position 3.2 → 6.4
-- /realisations/merz-ultherapy-prime/ : 213 → 133 impressions, position 27.3 → 26.2
-- /refonte-site-web-annecy/ : 101 → 280 impressions, position 6.8 → 50.8
-- /seo-local-annecy/ : 50 → 12 impressions, position 16.8 → 9.4
-- /site-web-medecin/ : 47 → 16 impressions, position 10.9 → 7.0
+- / : 425 → 236 impressions, position 8.9 → 7.6
+- /agence-web-annecy/ : 123 → 159 impressions, position 15.3 → 34.5
+- /agence-web-clermont-ferrand/ : 86 → 747 impressions, position 36.0 → 42.8
+- /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ : 107 → 114 impressions, position 11.1 → 19.4
+- /agence-web-geneve/ : 79 → 33 impressions, position 28.7 → 31.2
+- /agence-web-lyon/ : 109 → 47 impressions, position 23.2 → 18.4
+- /agence-web-paris/ : 64 → 30 impressions, position 19.7 → 55.4
+- /agence-web-rennes/ : 181 → 144 impressions, position 27.5 → 32.8
+- /agence-web-strasbourg/ : 250 → 443 impressions, position 35.3 → 47.2
+- /audit-seo-annecy/ : 220 → 222 impressions, position 12.6 → 26.5
+- /audit-seo-strasbourg/ : 40 → 27 impressions, position 3.4 → 3.3
+- /blog/articles/agences-landing-page-prix-france-2026/ : 442 → 423 impressions, position 12.6 → 17.5
+- /blog/articles/apparaitre-chatgpt-perplexity-google-ia/ : 73 → 95 impressions, position 12.2 → 32.6
+- /blog/articles/combien-coute-landing-page-france-2026/ : 475 → 260 impressions, position 8.6 → 12.2
+- /blog/articles/logiciels-seo-marque-blanche-agences-2026/ : 49 → 19 impressions, position 8.0 → 14.9
+- /blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/ : 114 → 13 impressions, position 5.1 → 6.0
+- /blog/articles/site-web-agence-immobiliere-annecy/ : 41 → 7 impressions, position 16.5 → 17.1
+- /glossaire/ : 32 → 20 impressions, position 32.1 → 16.7
+- /realisations/ : 39 → 22 impressions, position 4.0 → 9.4
+- /realisations/merz-ultherapy-prime/ : 202 → 101 impressions, position 28.0 → 24.6
+- /refonte-site-web-annecy/ : 114 → 289 impressions, position 15.5 → 53.3
+- /seo-local-annecy/ : 33 → 9 impressions, position 17.3 → 10.8
+- /site-web-architecte/ : 73 → 70 impressions, position 10.2 → 16.6
+- /site-web-medecin/ : 37 → 15 impressions, position 9.9 → 19.5
 
 ## Conversions venues de Google (GA4, 28 jours)
 
-- Visites depuis Google : 38 (avant : 21).
-- **Leads** (formulaire ou rendez-vous confirmés) : 0 (avant : 1).
-- Intentions (clic vers la prise de rendez-vous, tentative de formulaire) : 1 (avant : 5).
+- Visites depuis Google : 30 (avant : 24).
+- **Leads** (formulaire ou rendez-vous confirmés) : 0 (avant : 0).
+- Intentions (clic vers la prise de rendez-vous, tentative de formulaire) : 2 (avant : 4).
 - Tous canaux confondus : 0 leads Google + direct.
 
 _Minimums : GA4 ne compte que les visiteurs qui acceptent les cookies._
@@ -133,14 +133,26 @@ _Minimums : GA4 ne compte que les visiteurs qui acceptent les cookies._
 
 | Page | Visites | Intentions | Leads |
 |---|---|---|---|
-| /blog/articles/avis-google-medecin-que-repondre | 23 | 0 | 0 |
-| / | 7 | 1 | 0 |
-| /a-propos | 2 | 0 | 0 |
+| /blog/articles/avis-google-medecin-que-repondre | 18 | 0 | 0 |
+| / | 7 | 2 | 0 |
 | /realisations/laurence-daien-maestripieri | 2 | 0 | 0 |
-| (not set) | 1 | 0 | 0 |
-| /blog/articles/faut-il-creer-site-web-2026 | 1 | 0 | 0 |
+| /a-propos | 1 | 0 | 0 |
 | /blog/articles/publicite-chirurgie-esthetique-decret-2026 | 1 | 0 | 0 |
 | /recrutement | 1 | 0 | 0 |
+
+## Visites et demandes par canal (GA4, 28 jours, tous canaux)
+
+| Canal | Visites | Avant | Intentions | Leads | Principales sources |
+|---|---|---|---|---|---|
+| IA (ChatGPT, Perplexity, Gemini, Copilot, Claude) | 2 | 0 | 0 | 0 | chatgpt.com (2) |
+| LinkedIn | 1 | 4 | 0 | 0 | linkedin.com (1) |
+| Google (recherche) | 30 | 23 | 2 | 0 | google (30) |
+| Autres moteurs | 0 | 1 | 0 | 0 | - |
+| Autres réseaux | 1 | 1 | 0 | 0 | m.facebook.com (1) |
+| Direct ou inconnu | 38 | 28 | 0 | 0 | (direct) (38) |
+| Autres sites (liens, annuaires, Trustpilot…) | 1 | 1 | 1 | 1 | designrush.com (1) |
+
+_Une IA qui cite le site sans qu'on clique ne laisse aucune trace ici : voir `seo-pilot/IA-CITATIONS.md`. La source déclarée dans le questionnaire Cal.com (bilan mensuel de `ventes-pilot/journal.md`) reste la mesure de référence des réservations par canal._
 
 ## Tests en cours : changements du journal mesurés avant / après, face au témoin
 
@@ -148,23 +160,23 @@ Avant = 28 jours précédant le changement ; après = à partir de J+3, jusqu'à
 
 | Page | Changement | Impressions / jour | Témoin | Effet net | Taux de clic | Position | Statut |
 |---|---|---|---|---|---|---|---|
-| /blog/articles/landing-page-dispositif-medical/ | 2026-11-16 | 0.0 → 0.0 (-) | +48 % | - | 0.0 → 0.0 % (témoin 0.8 → 0.0 %) | - → - | en cours (J+4) |
-| /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 2026-11-16 | 6.6 → 1.0 (-85 %) | +48 % | -90 % | 1.6 → 0.0 % (témoin 0.8 → 0.0 %) | 12.2 → 53.0 | en cours (J+4) |
-| /blog/articles/agence-landing-page-site-web-france-msd-media/ | 2026-11-16 | 0.0 → 0.0 (-) | +48 % | - | 0.0 → 0.0 % (témoin 0.8 → 0.0 %) | - → - | en cours (J+4) |
-| /blog/articles/webdesigner-annecy-ou-agence/ | 2026-11-09 | 0.0 → 0.0 (-) | +133 % | - | 0.0 → 0.0 % (témoin 1.0 → 0.3 %) | - → - | en cours (J+11) |
-| /realisations/merz-belotero/ | 2026-11-03 | 0.1 → 0.1 (+0 %) | +128 % | -56 % | 0.0 → 0.0 % (témoin 0.7 → 0.3 %) | 7.5 → 2.0 | en cours (J+17) |
-| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 2026-11-03 | 0.0 → 5.5 (-) | +128 % | - | 0.0 → 3.9 % (témoin 0.7 → 0.3 %) | - → 6.2 | en cours (J+17) |
-| /blog/articles/agences-landing-page-prix-france-2026/ | 2026-11-03 | 34.4 → 36.7 (+7 %) | +128 % | -53 % | 0.0 → 0.0 % (témoin 0.7 → 0.3 %) | 10.8 → 11.2 | en cours (J+17) |
-| /agence-web-munich/ | 2026-11-03 | 0.0 → 0.1 (-) | +128 % | - | 0.0 → 0.0 % (témoin 0.7 → 0.3 %) | - → 7.5 | en cours (J+17) |
-| / | 2026-11-02 | 15.0 → 8.7 (-42 %) | +120 % | -74 % | 4.1 → 8.4 % (témoin 0.7 → 0.4 %) | 8.6 → 6.3 | en cours (J+18) |
-| /creation-site-web-annecy/ | 2026-11-01 | 13.0 → 22.2 (+70 %) | +113 % | -20 % | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | 44.2 → 41.2 | en cours (J+19) |
-| /site-web-medecine-esthetique/ | 2026-11-01 | 0.7 → 0.4 (-48 %) | +113 % | -75 % | 0.0 → 16.7 % (témoin 0.7 → 0.6 %) | 10.2 → 17.7 | en cours (J+19) |
-| /blog/articles/avis-google-medecin-que-repondre/ | 2026-11-01 | 22.4 → 35.1 (+57 %) | +113 % | -26 % | 2.4 → 2.3 % (témoin 0.7 → 0.6 %) | 8.6 → 7.4 | en cours (J+19) |
-| /creation-landing-page/ | 2026-10-30 | 0.0 → 2.4 (+6744 %) | +100 % | +3326 % | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | 4.0 → 17.8 | trop peu de données (44 impr.) |
-| /blog/articles/combien-coute-landing-page-france-2026/ | 2026-10-30 | 40.5 → 18.9 (-53 %) | +100 % | -77 % | 0.1 → 0.0 % (témoin 0.7 → 0.6 %) | 8.7 → 9.8 | mesurable |
-| /refonte-site-web-annecy/ | 2026-10-30 | 4.1 → 11.7 (+188 %) | +100 % | +44 % | 0.9 → 0.0 % (témoin 0.7 → 0.6 %) | 15.5 → 55.9 | trop peu de données (211 impr.) |
-| /audit-seo-annecy/ | 2026-10-30 | 7.9 → 8.4 (+7 %) | +100 % | -46 % | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | 12.6 → 25.8 | trop peu de données (152 impr.) |
-| /blog/articles/referencement-naturel-annecy/ | 2026-10-30 | 0.6 → 2.9 (+385 %) | +100 % | +143 % | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | 9.1 → 6.5 | trop peu de données (53 impr.) |
-| /blog/articles/maintenance-site-web-annecy/ | 2026-10-30 | 2.4 → 1.4 (-42 %) | +100 % | -71 % | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | 7.3 → 5.6 | trop peu de données (25 impr.) |
+| /creation-landing-page/ | 2026-11-23 | 2.2 → 10.0 (+352 %) | -10 % | +401 % | 0.0 → 0.0 % (témoin 0.7 → 1.5 %) | 17.9 → 21.9 | en cours (J+4) |
+| /creation-site-web-annecy/ | 2026-11-23 | 24.2 → 8.0 (-67 %) | -10 % | -63 % | 0.0 → 0.0 % (témoin 0.7 → 1.5 %) | 43.7 → 52.5 | en cours (J+4) |
+| /site-web-medecine-esthetique/ | 2026-11-23 | 0.4 → 1.0 (+133 %) | -10 % | +159 % | 8.3 → 0.0 % (témoin 0.7 → 1.5 %) | 32.3 → 10.0 | en cours (J+4) |
+| /blog/articles/landing-page-dispositif-medical/ | 2026-11-16 | 0.0 → 0.0 (-) | +1 % | - | 0.0 → 0.0 % (témoin 0.8 → 0.7 %) | - → - | en cours (J+11) |
+| /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 2026-11-16 | 6.6 → 3.1 (-53 %) | +1 % | -54 % | 1.6 → 0.0 % (témoin 0.8 → 0.7 %) | 12.2 → 39.8 | en cours (J+11) |
+| /blog/articles/agence-landing-page-site-web-france-msd-media/ | 2026-11-16 | 0.0 → 0.0 (-) | +1 % | - | 0.0 → 0.0 % (témoin 0.8 → 0.7 %) | - → - | en cours (J+11) |
+| /blog/articles/webdesigner-annecy-ou-agence/ | 2026-11-09 | 0.0 → 0.0 (-) | +80 % | - | 0.0 → 0.0 % (témoin 1.0 → 0.5 %) | - → - | en cours (J+18) |
+| /realisations/merz-belotero/ | 2026-11-03 | 0.1 → 0.1 (+33 %) | +95 % | -32 % | 0.0 → 0.0 % (témoin 0.7 → 0.5 %) | 7.5 → 2.0 | trop peu de données (2 impr.) |
+| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 2026-11-03 | 0.0 → 4.6 (-) | +95 % | - | 0.0 → 3.1 % (témoin 0.7 → 0.5 %) | - → 5.9 | trop peu de données (96 impr.) |
+| /blog/articles/agences-landing-page-prix-france-2026/ | 2026-11-03 | 34.4 → 36.0 (+5 %) | +95 % | -46 % | 0.0 → 0.0 % (témoin 0.7 → 0.5 %) | 10.8 → 13.8 | mesurable |
+| /agence-web-munich/ | 2026-11-03 | 0.0 → 0.3 (-) | +95 % | - | 0.0 → 0.0 % (témoin 0.7 → 0.5 %) | - → 25.0 | trop peu de données (7 impr.) |
+| / | 2026-11-02 | 15.0 → 8.2 (-45 %) | +91 % | -71 % | 4.1 → 10.0 % (témoin 0.7 → 0.5 %) | 8.6 → 7.3 | trop peu de données (180 impr.) |
+| /blog/articles/avis-google-medecin-que-repondre/ | 2026-11-01 | 22.4 → 35.7 (+59 %) | +87 % | -15 % | 2.4 → 1.8 % (témoin 0.7 → 0.6 %) | 8.6 → 8.0 | mesurable |
+| /blog/articles/combien-coute-landing-page-france-2026/ | 2026-10-30 | 40.5 → 16.4 (-59 %) | +80 % | -77 % | 0.1 → 0.0 % (témoin 0.7 → 0.7 %) | 8.7 → 10.8 | mesurable |
+| /refonte-site-web-annecy/ | 2026-10-30 | 4.1 → 10.5 (+157 %) | +80 % | +43 % | 0.9 → 0.0 % (témoin 0.7 → 0.7 %) | 15.5 → 54.5 | trop peu de données (262 impr.) |
+| /audit-seo-annecy/ | 2026-10-30 | 7.9 → 7.3 (-7 %) | +80 % | -48 % | 0.0 → 0.0 % (témoin 0.7 → 0.7 %) | 12.6 → 25.6 | trop peu de données (183 impr.) |
+| /blog/articles/referencement-naturel-annecy/ | 2026-10-30 | 0.6 → 2.8 (+368 %) | +80 % | +160 % | 0.0 → 0.0 % (témoin 0.7 → 0.7 %) | 9.1 → 6.9 | trop peu de données (71 impr.) |
+| /blog/articles/maintenance-site-web-annecy/ | 2026-10-30 | 2.4 → 1.9 (-20 %) | +80 % | -55 % | 0.0 → 0.0 % (témoin 0.7 → 0.7 %) | 7.3 → 5.9 | trop peu de données (48 impr.) |
 
 _Effet net = évolution de la page divisée par celle du témoin. Le taux de clic ne se compare qu'à position proche (moins d'une place d'écart) : sinon, c'est la position qui l'explique._

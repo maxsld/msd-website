@@ -2320,9 +2320,11 @@ document.addEventListener("DOMContentLoaded", () => {
         list.appendChild(li);
       });
       var title = document.createElement("h2");
-      title.textContent = document.body.classList.contains("case-study-page")
-        ? "Dans cette étude de cas :"
-        : "Dans cet article :";
+      var isEn = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+      var isCase = document.body.classList.contains("case-study-page");
+      title.textContent = isEn
+        ? (isCase ? "In this case study:" : "In this article:")
+        : (isCase ? "Dans cette étude de cas :" : "Dans cet article :");
       toc.appendChild(title);
       toc.appendChild(list);
     } else {

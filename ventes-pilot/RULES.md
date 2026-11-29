@@ -8,13 +8,13 @@ Ce dépôt GitHub est **public**. Aucun nom, e-mail, téléphone, entreprise, bu
 
 ## Rien ne part sans Maxens
 
-Une seule exception, décidée par Maxens le 2026-11-29 : **les messages de prospection qu'il a validés dans le dashboard** (Prospection → Envois, statut « Validé »). La routine envoie alors, depuis Gmail, **exactement** l'objet et le texte validés, à l'adresse du prospect enregistrée dans le CRM, puis marque le message « Envoyé ». Conditions, toutes obligatoires :
-- le statut est « Validé » (seul Maxens peut le mettre ; le connecteur refuse qu'un agent le fasse) et la semaine d'envoi prévue a commencé ;
-- le prospect n'est ni « Perdu » ni noté NE PLUS CONTACTER, et n'a pas répondu depuis la validation ;
-- l'expéditeur est l'adresse professionnelle `@msd-media.com` : après le premier envoi du matin, la routine vérifie l'expéditeur du message envoyé ; si ce n'est pas `@msd-media.com`, elle arrête tous les envois et le signale à Maxens ;
-- 5 envois au plus par matin, en semaine seulement.
+Aucune exception : la routine n'envoie jamais un e-mail à un prospect (décision de Maxens du 2026-11-29 : son Gmail envoie par défaut depuis son adresse personnelle, et il garde ce réglage). Les messages de prospection suivent ce circuit :
+- Maxens valide le message dans le dashboard (Prospection → Envois, statut « Validé » ; seul lui peut le mettre, le connecteur refuse qu'un agent le fasse) ;
+- le matin suivant, si la semaine prévue a commencé et que le prospect n'est ni « Perdu », ni noté NE PLUS CONTACTER, ni n'a répondu entre-temps, la routine crée un **brouillon** Gmail avec exactement l'objet et le texte validés ;
+- Maxens l'envoie lui-même, en choisissant `maxens.soldan@msd-media.com` dans « De » ;
+- la routine repère l'envoi dans les e-mails envoyés et marque le message « Envoyé » dans le CRM.
 
-Tout le reste ne part jamais sans Maxens : propositions commerciales, réponses à un prospect qui a répondu, demandes d'avis et relances de propositions restent des **brouillons** Gmail qu'il envoie lui-même. On n'accepte ni n'annule jamais un rendez-vous, on ne modifie jamais un événement de l'agenda autrement qu'en ajoutant le lien de la fiche dans sa description. Les messages LinkedIn, Maxens les envoie toujours lui-même.
+De même, propositions commerciales, réponses à un prospect qui a répondu, demandes d'avis et relances de propositions restent des **brouillons** Gmail qu'il envoie lui-même. On n'accepte ni n'annule jamais un rendez-vous, on ne modifie jamais un événement de l'agenda autrement qu'en ajoutant le lien de la fiche dans sa description. Les messages LinkedIn, Maxens les envoie toujours lui-même.
 
 ## Prospection : règles propres
 

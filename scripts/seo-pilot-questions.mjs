@@ -2,7 +2,9 @@
  * seo-pilot-questions.mjs
  *
  * Les questions longues tapées sur Google (2026-11-17, méthode « GEO hack » transmise par Maxens) : dans Search Console,
- * 3 derniers mois, filtre de requête par expression régulière ^(?:\S+\s+){7,}\S+$, soit 8 mots ou plus.
+ * 3 derniers mois, filtre de requête par expression régulière. Depuis le 2026-11-29 (décision de Maxens), le filtre
+ * prend les requêtes de 5 mots ou plus et les questions (comment, combien, quel, pourquoi…), au lieu de 8 mots ou plus :
+ * à 8 mots, le relevé ne remontait presque que du bruit ; les vraies questions de la cible font 5 à 7 mots.
  * Ce sont des questions complètes, formulées comme on parle à ChatGPT ; une partie vient d'agents IA
  * et d'outils de veille qui interrogent Google à la place des gens.
  *
@@ -30,7 +32,10 @@ if (fs.existsSync('.env.analytics')) {
 
 const SITE = 'https://msd-media.com';
 const DAY = 86400000;
-const REGEX = '^(?:\\S+\\s+){7,}\\S+$';
+// RE2 (syntaxe de Search Console) : 5 mots ou plus, ou une requête qui commence par un mot interrogatif.
+const REGEX = '(?i)^(?:\\S+\\s+){4,}\\S+$|^(?:comment|combien|quel|quelle|quels|quelles|pourquoi|faut-il|peut-on|est-ce|qui|quand|how|what|which|why|who)\\s';
+// Requêtes de marque : déjà gagnées, sans intérêt pour ce relevé.
+const isBrand = (q) => /msd/i.test(q);
 const end = new Date(Date.now() - 3 * DAY);
 const iso = (d) => d.toISOString().slice(0, 10);
 const period = { startDate: iso(new Date(end - 90 * DAY)), endDate: iso(end) };
@@ -54,7 +59,7 @@ const res = await fetch(`https://searchconsole.googleapis.com/webmasters/v3/site
   }),
 });
 if (!res.ok) throw new Error(`Search Console ${res.status}: ${(await res.text()).slice(0, 300)}`);
-const rows = ((await res.json()).rows || []).map((r) => ({
+const rows = ((await res.json()).rows || []).filter((r) => !isBrand(r.keys[0])).map((r) => ({
   query: r.keys[0].replace(/\s+/g, ' ').trim(),
   page: r.keys[1].replace(SITE, '').replace(/#.*$/, '') || '/',
   impressions: r.impressions,
@@ -67,24 +72,46 @@ const isNoise = (q) => /\b(or|and|not)\b.*\b(or|and)\b|(^|\s)-?site:|inurl:|inti
 // Page retirée (redirigée) : plus de fichier dans le site.
 const redirected = { has: (page) => !fs.existsSync(page === '/' ? 'index.html' : `${page.replace(/^\//, '').replace(/\/$/, '')}/index.html`) && !fs.existsSync(page.replace(/^\//, '')) };
 
+// Les ancres (#section) dupliquent une même page : on garde une ligne par requête et par page.
+const merged = new Map();
+for (const r of rows) {
+  const k = `${r.query}\u0000${r.page}`;
+  const m = merged.get(k);
+  if (!m) merged.set(k, { ...r });
+  else { m.impressions = Math.max(m.impressions, r.impressions); m.clicks = Math.max(m.clicks, r.clicks); m.position = Math.min(m.position, r.position); }
+}
+rows.length = 0;
+rows.push(...merged.values());
 rows.sort((a, b) => b.impressions - a.impressions || a.position - b.position);
 const keep = rows.filter((r) => !isNoise(r.query));
+const QUESTION = /^(comment|combien|quel|quelle|quels|quelles|pourquoi|faut-il|peut-on|est-ce|qui|quand|how|what|which|why|who)\s|\?$/i;
+const questions = keep.filter((r) => QUESTION.test(r.query));
+const longues = keep.filter((r) => !QUESTION.test(r.query));
+const MAX_LONGUES = 60;
 const noise = rows.filter((r) => isNoise(r.query));
 const cell = (s) => s.replace(/\|/g, '/');
 const line = (r) => `| ${cell(r.query)} | \`${r.page}\`${redirected.has(r.page) ? ' (redirigée)' : ''} | ${r.impressions} | ${r.clicks} | ${r.position} |`;
 
 const out = [
-  '# Questions longues tapées sur Google',
+  '# Questions et requêtes longues tapées sur Google',
   '',
-  `Relevé automatique de \`scripts/seo-pilot-questions.mjs\` : requêtes de 8 mots ou plus (Search Console, recherche web, ${period.startDate} → ${period.endDate}, filtre \`${REGEX}\`). ` +
-    `${rows.length} couples requête × page, ${keep.length} à classer, ${noise.length} écartés comme bruit. ` +
+  `Relevé automatique de \`scripts/seo-pilot-questions.mjs\` : requêtes de 5 mots ou plus et questions, hors marque (Search Console, recherche web, ${period.startDate} → ${period.endDate}, filtre \`${REGEX}\`). ` +
+    `${rows.length} couples requête × page : ${questions.length} questions, ${longues.length} autres requêtes longues, ${noise.length} écartés comme bruit. ` +
     'Mode d\'emploi : `seo-pilot/PROMPT.md`, point 10.',
   '',
-  '## À classer',
+  '## Questions (comment, combien, quel, pourquoi…)',
+  '',
+  'Les plus utiles pour la FAQ et les réponses directes : la formulation exacte de la cible.',
   '',
   '| Question | Page | Impressions | Clics | Position |',
   '|---|---|---|---|---|',
-  ...keep.map(line),
+  ...questions.map(line),
+  '',
+  `## Requêtes de 5 mots ou plus (les ${Math.min(MAX_LONGUES, longues.length)} plus vues sur ${longues.length})`,
+  '',
+  '| Requête | Page | Impressions | Clics | Position |',
+  '|---|---|---|---|---|',
+  ...longues.slice(0, MAX_LONGUES).map(line),
   '',
   '## Bruit (requêtes de veille ou prompts collés, ignorés)',
   '',

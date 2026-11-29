@@ -20,7 +20,7 @@ Maxens n'est pas satisfait : les clics Google ont baissé de moitié et il atten
 ## 2. Ce qu'il faut faire lundi, dans cet ordre
 
 1. **Article avis Google médecin.** Sa position tient mais il ne fait presque plus de clics, donc c'est un problème de taux de clic. Appliquer le test de conversion prévu (journal, notes du 2026-11-23). Proposer aussi à Maxens, sans l'appliquer le même jour (une modification par page), un title et une description qui reprennent « supprimer un avis Google » et « gestion avis google cabinet médical » (20 impressions, position 36).
-2. **Requêtes longues : la méthode de Maxens, appliquée pour de vrai.** Le relevé `seo-pilot/data/questions.md` ne garde que les requêtes de 8 mots ou plus et ne remonte surtout que du bruit et des pages redirigées. Pour ce passage, l'analyste-data travaille aussi sur les requêtes de 5 mots ou plus et les questions (comment, quel, combien, pourquoi…) des 3 derniers mois. Extrait du 2026-11-27 (2026-08-27 → 2026-11-25, hors marque) :
+2. **Requêtes longues : la méthode de Maxens, appliquée pour de vrai.** Depuis le 2026-11-29, le relevé `seo-pilot/data/questions.md` prend les questions (comment, quel, combien, pourquoi…) et les requêtes de 5 mots ou plus des 3 derniers mois, hors marque (avant : 8 mots ou plus, presque que du bruit). L'analyste-data part de ce relevé, section « Questions » d'abord. Extrait du 2026-11-27 (2026-08-27 → 2026-11-25, hors marque) :
 
    | Requête | Page | Impr. | Clics | Position |
    |---|---|---|---|---|

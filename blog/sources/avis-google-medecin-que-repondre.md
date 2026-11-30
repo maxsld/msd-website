@@ -16,6 +16,8 @@ Un médecin ne peut pas supprimer lui-même un avis Google : il peut le signaler
 
 *Cet article décrit l'état des textes au 18 octobre 2026. Il ne remplace ni l'avis de votre conseil départemental de l'Ordre, ni celui d'un avocat.*
 
+Votre site de cabinet reprend des avis de patients ou affiche un widget Google ? Cela peut vous exposer (voir [la section « Fiche Google et site internet »](https://msd-media.com/blog/articles/avis-google-medecin-que-repondre/#fiche-google-et-site-internet-deux-regles-differentes) plus bas). [Réserver un appel de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
+
 ---
 
 ## Comment supprimer un avis Google quand on est médecin ?
@@ -109,7 +111,7 @@ Ce qui rassure un patient sur votre site, ce sont des informations vérifiables 
 
 Nous concevons des sites pour les [médecins](https://msd-media.com/site-web-medecin/), les [cabinets de médecine esthétique](https://msd-media.com/site-web-medecine-esthetique/), les [dermatologues](https://msd-media.com/site-web-dermatologue/) et les [cabinets dentaires](https://msd-media.com/site-web-dentiste/). Si votre site affiche des avis de patients, un widget Google ou des formulations promotionnelles, nous faisons un audit de conformité : ce qui vous expose, ce qu'il faut retirer, et ce qu'il faut ajouter pour rassurer vos patients autrement.
 
-[Réserver un audit de votre site →](https://msd-media.com/reserver-un-appel/)
+[Réserver un appel de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
 
 ## Questions fréquentes
 

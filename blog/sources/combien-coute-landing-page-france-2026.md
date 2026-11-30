@@ -1,9 +1,9 @@
 ---
 status: "published"
 title: "Combien coûte une landing page ? De 0 à 15 000 € en 2026"
-seoTitle: "Prix d'une landing page en 2026 : de 0 à 15 000 € (tableau)"
+seoTitle: "Combien coûte une landing page ? Prix 2026 par prestataire"
 date: "2026-04-09"
-description: "Combien coûte une landing page ? De 0 € en no-code à 15 000 € en agence : tableau des prix par prestataire, ce qui fait varier le budget, exemples réels."
+description: "Prix d'une landing page : 0 à 500 € en no-code, 300 à 1 200 € en freelance, 800 à 15 000 € en agence. Ce qui est inclus et ce qui fait monter le devis."
 image: "https://msd-media.com/assets/img/maxens-soldan-fondateur-ceo-msd-media-annecy.webp"
 tags: ["landing page", "tarifs", "prix", "France", "agence web", "MSD Media"]
 slug: "combien-coute-landing-page-france-2026"

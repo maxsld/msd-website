@@ -60,7 +60,7 @@
   <link rel="stylesheet" href="../assets/css/fontawesome-subset.min.css?v=eccfcc01">
   <link rel="stylesheet" href="../assets/css/theme-v2.min.css?v=fa1f203d">
   <link rel="stylesheet" href="../assets/css/home-v2.min.css?v=fb10da3d">
-  <link rel="stylesheet" href="../assets/css/sector-v2.min.css?v=bdf49af3">
+  <link rel="stylesheet" href="../assets/css/sector-v2.min.css?v=361ee7e4">
   <link rel="stylesheet" href="../assets/css/sections-v2.min.css?v=a8a8c42a">
   <script>document.documentElement.classList.add("js");</script>
 
@@ -215,7 +215,7 @@ function _msdConsentSignal(state){
 })();
 </script>
 </head>
-<body class="sector-page">
+<body class="sector-page sector-page--metier">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P28B6QRF" height="0" width="0"
       style="display:none;visibility:hidden"></iframe></noscript>
@@ -362,6 +362,15 @@ function _msdConsentSignal(state){
 
     <!-- ===== Réalisations récentes ===== -->
     <section class="recent">
+      <div class="recent__strip">
+        <div class="recent__grid">
+          <div class="recent__card"><img width="900" height="680" src="../assets/img/optimized/marie-troccaz-mockup-900.webp" alt="Site Marie Troccaz"></div>
+          <div class="recent__card"><img width="960" height="640" src="../assets/img/optimized/nation-mockup-960.webp" alt="Page de pré-lancement Nation Startup"></div>
+          <div class="recent__card"><img width="800" height="599" src="../assets/img/merz-ultherapy-prime-mockup.webp" alt="Landing page Ultherapy Prime pour Merz Aesthetics"></div>
+          <div class="recent__card"><img width="960" height="640" src="../assets/img/optimized/agence3xl-mockup-960.webp" alt="Site Agence 3XL"></div>
+          <div class="recent__card"><img width="1450" height="1088" src="../assets/img/merz-radiesse-mockup-v2.webp" alt="Landing page Radiesse pour Merz Aesthetics"></div>
+        </div>
+      </div>
       <!-- Clients et partenaires -->
       <div class="container">
         <p class="logo-marquee__title">Plus de 30 entreprises ont confié leur site à MSD Media</p>
@@ -690,6 +699,31 @@ function _msdConsentSignal(state){
     </section>
 
 
+    <!-- ===== Outils gratuits ===== -->
+    <section class="bonus">
+      <div class="bonus__inner">
+        <div class="bonus__intro">
+          <p class="bonus__tag">Outils gratuits · sans inscription</p>
+          <h2 class="h2">Testez votre site avant même de nous appeler</h2>
+          <p class="bonus__sub">En 30 secondes, voyez ce que Google et les IA pensent de votre site, et ce qu'il faut corriger en priorité.</p>
+          <a class="btn btn--primary" href="https://msd-media.com/outils/audit-site/">Lancer l'audit gratuit</a>
+        </div>
+        <!-- Aperçu animé de l'audit : l'adresse se tape, puis les résultats s'affichent un à un (une fois, à l'arrivée à l'écran) -->
+        <div class="audit" aria-hidden="true">
+          <div class="audit__bar">
+            <span class="audit__field"><span class="audit__typed" data-type="votre-site.fr"></span><span class="audit__caret"></span></span>
+            <span class="audit__go">Analyser</span>
+          </div>
+          <ul class="audit__rows">
+            <li><span class="audit__ring" style="--v:92%"><b>92</b></span><div><b>Vitesse mobile</b><small>Mesurée par Google PageSpeed</small></div><em class="is-ok">Bon</em></li>
+            <li><span class="audit__ring" style="--v:78%; --c:#ff9f0a"><b>78</b></span><div><b>SEO de la page</b><small>Titre, description, balisage</small></div><em class="is-warn">3 corrections</em></li>
+            <li><span class="audit__ring" style="--v:100%"><b>✓</b></span><div><b>ChatGPT peut lire le site</b><small>Robots IA autorisés</small></div><em class="is-ok">Oui</em></li>
+            <li><span class="audit__ring" style="--v:0%; --c:#ff453a"><b>✕</b></span><div><b>Fichier llms.txt</b><small>Aide les IA à vous citer</small></div><em class="is-bad">Absent</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== FAQ ===== -->
     <section class="faq" id="faq">
       <div class="container">
@@ -720,22 +754,6 @@ function _msdConsentSignal(state){
       </div>
     </section>
 
-    <!-- ===== Appel final ===== -->
-    <section class="sector-cta">
-      <div class="container">
-        <div class="sector-cta__box">
-          <div class="sector-cta__body">
-            <p class="sector-cta__tag">Artisans</p>
-            <h2>Parlons de votre site en 30 minutes.</h2>
-            <p>Un appel en visio pour comprendre votre activité et vos contraintes. Vous savez ensuite ce que comprendrait votre site et dans quel délai.</p>
-          </div>
-          <div class="sector-cta__actions">
-            <a class="sector-cta__primary" href="https://msd-media.com/reserver-un-appel/">Réserver un appel <span aria-hidden="true">→</span></a>
-            <a class="sector-cta__secondary" href="https://msd-media.com/tarifs/">Voir les tarifs</a>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ===== Footer (identique à la v1) ===== -->

@@ -323,6 +323,16 @@ body:not(.sector-page) main > :first-child .blog-article-cover:not(#_) { margin-
 /* Citations et modèles : cartes --tile, sans filet de couleur */
 .blog-article-page .blog-article-content blockquote:not(#_) { margin: .8rem 0 1.6rem; padding: 1.2rem 1.4rem; border: 0; border-radius: var(--radius); background: var(--tile); }
 .blog-article-page .blog-article-content blockquote:not(#_) p { margin: 0; color: var(--heading); }
+/* Encadrés « Mise à jour » et outil : cartes --tile, sans filet ni icône de couleur */
+.blog-article-page .blog-article-content .blog-update:not(#_), .blog-article-page .blog-article-content .blog-tool-cta:not(#_) { margin: 2rem 0; padding: 1.3rem 1.5rem; border: 0; border-radius: var(--radius); background: var(--tile); }
+.blog-article-page .blog-article-content .blog-tool-cta:not(#_)::before { content: none; }
+.blog-article-page .blog-article-content:not(#_) :is(.blog-update, .blog-tool-cta) p { margin: 0; font-size: 1rem; line-height: 1.65; color: var(--text-dark); }
+.blog-article-page .blog-article-content:not(#_) :is(.blog-update, .blog-tool-cta) :is(strong, a) { color: var(--heading); font-weight: 600; }
+/* Tableaux : lignes fines, en-tête en couleur de titre */
+.blog-article-page .blog-article-content .blog-table:not(#_) { width: 100%; border-collapse: collapse; }
+.blog-article-page .blog-article-content .blog-table:not(#_) :is(th, td) { padding: .85rem .9rem .85rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; font-size: .98rem; line-height: 1.5; text-align: left; vertical-align: top; color: var(--text-dark); }
+.blog-article-page .blog-article-content .blog-table:not(#_) th { border-bottom-color: var(--border); font-family: var(--font-heading); font-weight: 500; letter-spacing: -0.02em; color: var(--heading); }
+.blog-article-page .blog-article-content .blog-table:not(#_) td:first-child { color: var(--heading); font-weight: 500; }
 /* Sources : plus compactes */
 .blog-article-page .blog-article-content:not(#_) > h2#sources ~ :is(ul, ol) li { font-size: .9rem; line-height: 1.55; color: var(--text); }
 /* Appel au milieu de l'article : carte --tile et bouton bleu */

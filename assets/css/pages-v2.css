@@ -330,14 +330,6 @@ body:not(.sector-page) main > :first-child .blog-article-cover:not(#_) { margin-
 .blog-article-page .blog-article-content:not(#_) .blog-inline-cta p { margin: .35rem 0 0; font-size: 1rem; line-height: 1.55; color: var(--text); }
 .blog-article-page .blog-article-content:not(#_) .blog-inline-cta .blog-inline-cta__title { margin: 0; font-family: var(--font-heading); font-size: 1.3rem; font-weight: 500; letter-spacing: -0.03em; color: var(--heading); }
 .blog-inline-cta .btn:not(#_) { flex: none; }
-/* Auteur */
-.blog-author-box { display: flex; gap: 1.1rem; align-items: flex-start; margin: 3.2rem 0 0; padding: 1.6rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.blog-author-box__photo { flex: none; width: 64px; height: 64px; border-radius: 50%; background: var(--tile) url('../img/maxens-soldan.webp') center / cover no-repeat; }
-.blog-article-page .blog-article-content:not(#_) .blog-author-box p { margin: 0; font-size: .95rem; line-height: 1.55; }
-.blog-article-page .blog-article-content:not(#_) .blog-author-box .blog-author-box__name { font-family: var(--font-heading); font-size: 1.1rem; font-weight: 500; letter-spacing: -0.02em; color: var(--heading); }
-.blog-article-page .blog-article-content:not(#_) .blog-author-box .blog-author-box__bio { margin-top: .3rem; color: var(--text); }
-.blog-article-page .blog-article-content:not(#_) .blog-author-box .blog-author-box__links { margin-top: .5rem; font-size: .9rem; }
-.blog-author-box__links a { color: var(--heading); text-decoration: underline; text-decoration-color: rgba(4, 8, 21, .28); text-underline-offset: 3px; }
 /* Réservation sous l'article */
 .booking-section__head { max-width: 820px; margin: 0 auto 2rem; text-align: center; }
 .booking-section__head h2 { font-size: clamp(2.1rem, 3.6vw, 3.25rem); letter-spacing: -0.025em; line-height: 1.05; }

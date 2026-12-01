@@ -27,7 +27,7 @@ Hors entrées : le 2026-12-01, à la demande de Maxens (« un meilleur design, m
   - composants de l'accueil uniquement (retour de Maxens : « respecte ma charte, ça fait trop IA ») : « Réponse courte » en pastille bordée à point bleu (`.step-pill`) suivie d'une carte grise, modèles et citations en cartes grises sans filet de couleur, boutons bleus `.btn--primary`, blocs sombres `--dark` ; sources plus compactes ; boutons « Résumé par l'IA » plus discrets ;
   - sommaire collant avec la section en cours surlignée, et sous lui un appel « Réserver un appel de 30 min » + lien vers l'offre liée à l'article (repli : /tarifs/) ; caché sur mobile ;
   - appel « Une question sur votre site ? » vers /reserver-un-appel/ inséré avant la section du milieu (articles d'au moins 4 sections) ;
-  - encadré auteur (photo, Maxens Soldan, fondateur, juin 2025, liens parcours et LinkedIn) avant l'encadré de fin ;
+  - encadré auteur ajouté puis retiré le même jour (Maxens : inutile) ;
   - titre « Réservez un appel de 30 minutes » au-dessus du calendrier Cal.com (pas de barre de progression, retirée).
 - Avant : une seule invitation à réserver, après les sources ; sommaire perdu dans une colonne vide ; texte gris clair sur toute la largeur.
 - Source des choix : bonnes pratiques de conversion des blogs (plusieurs appels répartis haut / milieu / fin plutôt qu'un seul en bas, appel collant sobre, offre liée au sujet), sans chiffre repris sur le site.

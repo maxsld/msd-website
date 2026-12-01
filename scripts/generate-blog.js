@@ -1129,10 +1129,6 @@ function insertInlineCta(articleHtml) {
   return articleHtml.slice(0, target.index) + cta + articleHtml.slice(target.index);
 }
 
-// Encadré auteur en fin d'article.
-function renderAuthorBox() {
-  return `<div class="blog-author-box"><span class="blog-author-box__photo" role="img" aria-label="Maxens Soldan"></span><div><p class="blog-author-box__name">Maxens Soldan</p><p class="blog-author-box__bio">Fondateur de MSD Media, agence web d’Annecy fondée en juin 2025. Il conçoit des sites et des landing pages sur mesure pour des laboratoires, des indépendants et des startups.</p><p class="blog-author-box__links"><a href="/blog/articles/maxens-soldan/">Son parcours</a> · <a href="https://www.linkedin.com/in/maxens-soldan/" target="_blank" rel="noopener">LinkedIn</a></p></div></div>`;
-}
 
 function renderServiceCta(post) {
   const service = serviceForPost(post);
@@ -1266,7 +1262,6 @@ function renderArticlePage(post, allPosts) {
         ${renderAiSummaryHtml(pageUrl)}
         ${post.slug === 'maxens-soldan' ? `<img src="${escapeHtml(image)}" alt="${escapeHtml(post.title)}" loading="lazy" style="width:100%;border-radius:18px;margin-bottom:1.25rem;" />` : ''}
         ${insertInlineCta(post.html)}
-        ${post.slug === 'maxens-soldan' ? '' : renderAuthorBox()}
         ${renderServiceCta(post)}
         ${renderPreferredSourceHtml()}
       </article>
@@ -1655,15 +1650,14 @@ function enforceTextOnlyPolicyOnAllArticlePages(allPosts = []) {
     html = html.replace(/<section class="blog-internal-links">[\s\S]*?<\/section>/gi, '');
     html = html.replace(/\s*<aside class="blog-preferred-source[\s\S]*?<\/aside>/gi, '');
     // Mise en page de lecture des anciens articles, comme les articles générés (idempotent) :
-    // barre latérale (sommaire + appel), appel au milieu, encadré auteur avant la fin.
+    // barre latérale (sommaire + appel), appel au milieu ; l'ancien encadré auteur est retiré.
     const legacyPost = { slug, title: pageTitle, keyword: '', tags: [] };
     html = html.replace(/<aside class="blog-side">[\s\S]*?<\/aside>/i, '<div class="blog-toc" id="blog-toc"></div>');
     html = html.replace('<div class="blog-toc" id="blog-toc"></div>', `<aside class="blog-side"><div class="blog-toc" id="blog-toc"></div>${renderSideCta(legacyPost)}</aside>`);
     html = html.replace(/<aside class="blog-inline-cta"[\s\S]*?<\/aside>\n?/gi, '');
     html = html.replace(/\s*<div class="blog-author-box">[\s\S]*?<\/div><\/div>/gi, '');
     html = html.replace(/(<article\b[^>]*>)([\s\S]*?)(<\/article>)/i, (m, open, inner, close) => {
-      const withCta = insertInlineCta(inner);
-      return `${open}${withCta.replace(/(\s*)(<aside class="blog-service-cta"|<aside class="blog-preferred-source|$)/, `\n        ${renderAuthorBox()}$1$2`)}${close}`;
+      return `${open}${insertInlineCta(inner)}${close}`;
     });
     html = html.replace(/(\s*)(<\/article>\s*<\/section>)/i, `\n        ${renderPreferredSourceHtml()}$1$2`);
     html = html.replace(/(<\/article>\s*)<\/section>/i, `$1</section>${relatedHtml || ''}`);

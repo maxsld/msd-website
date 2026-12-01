@@ -17,6 +17,8 @@ Hors entrées : le 2026-11-29, Maxens indique que ses fiches sur La Fabrique du 
 
 Hors entrées : le 2026-12-01, à la demande de Maxens, le numéro de téléphone (bouton `phone-nav-button`) est retiré de l'en-tête de toutes les pages du blog (`scripts/generate-blog.js`, `blog/index.html` et les articles). C'est la seule différence voulue entre l'en-tête du blog et celui du reste du site : ne pas le remettre. Le bouton WhatsApp reste.
 
+Hors entrées : le 2026-12-01, à la demande de Maxens (« un meilleur design, moins IA »), l'encadré de fin d'article du blog (`renderServiceCta` dans `scripts/generate-blog.js`, styles en fin de `assets/css/theme-v2.css`) passe en bloc sombre façon accueil : étiquette « MSD Media · Landing page » ou « Santé », bouton blanc « Découvrir l'offre → » vers la page de service, lien secondaire « ou réserver un appel de 30 min » vers /reserver-un-appel/ (avant : « Parler de mon projet » vers /contact/). Texte landing page aligné sur FAITS.md (7 jours, puis 21 jours à compter de la réception des éléments). Attention aux bilans : l'encadré change sur tous les articles qui le portent, dont l'article avis Google médecin en test de conversion depuis le 2026-11-30 (bilan le 2026-12-21) : une variation des intentions sur ces articles peut venir de l'encadré.
+
 ## Entrées
 
 ### 2026-12-01 : nouvel article /blog/articles/meilleures-agences-landing-page/ (décision de Maxens)

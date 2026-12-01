@@ -1116,7 +1116,7 @@ function renderSideCta(post) {
   const service = serviceForPost(post);
   const href = service ? service[0] : '/tarifs/';
   const title = service ? service[1] : 'Un site qui transforme vos visiteurs en clients';
-  return `<div class="blog-side-cta"><p class="blog-side-cta__label">MSD Media</p><p class="blog-side-cta__title">${escapeHtml(title)}</p><a class="blog-side-cta__btn" href="/reserver-un-appel/">Réserver un appel de 30 min</a><a class="blog-side-cta__link" href="${href}">${service ? 'Découvrir l’offre' : 'Voir les offres'} <span aria-hidden="true">→</span></a></div>`;
+  return `<div class="blog-side-cta"><p class="blog-side-cta__label">MSD Media</p><p class="blog-side-cta__title">${escapeHtml(title)}</p><a class="btn btn--primary btn--block blog-side-cta__btn" href="/reserver-un-appel/">Réserver un appel de 30 min</a><a class="blog-side-cta__link" href="${href}">${service ? 'Découvrir l’offre' : 'Voir les offres'} <span aria-hidden="true">→</span></a></div>`;
 }
 
 // Appel au milieu de l'article : inséré avant le titre de section du milieu (articles d'au moins 4 sections).
@@ -1125,7 +1125,7 @@ function insertInlineCta(articleHtml) {
     .filter((m) => !/^(reponse-courte|questions-frequentes|faq|sources)$/.test(m[1]));
   if (heads.length < 4) return articleHtml;
   const target = heads[Math.floor(heads.length / 2)];
-  const cta = `<aside class="blog-inline-cta" aria-label="Réserver un appel"><div class="blog-inline-cta__text"><p class="blog-inline-cta__title">Une question sur votre site ?</p><p>Réservez un appel de 30 minutes en visio avec Maxens : nous regardons votre situation ensemble, sans engagement.</p></div><a class="blog-inline-cta__btn" href="/reserver-un-appel/">Réserver un appel <span aria-hidden="true">→</span></a></aside>\n`;
+  const cta = `<aside class="blog-inline-cta" aria-label="Réserver un appel"><div class="blog-inline-cta__text"><p class="blog-inline-cta__title">Une question sur votre site ?</p><p>Réservez un appel de 30 minutes en visio avec Maxens : nous regardons votre situation ensemble, sans engagement.</p></div><a class="btn btn--primary blog-inline-cta__btn" href="/reserver-un-appel/">Réserver un appel <span aria-hidden="true">→</span></a></aside>\n`;
   return articleHtml.slice(0, target.index) + cta + articleHtml.slice(target.index);
 }
 
@@ -1138,7 +1138,7 @@ function renderServiceCta(post) {
   const service = serviceForPost(post);
   if (!service) return '';
   const label = service[3];
-  return `<aside class="blog-service-cta" aria-label="Accompagnement MSD Media"><div class="blog-service-cta__body"><p class="blog-service-cta__tag">MSD Media · ${label}</p><h2>${escapeHtml(service[1])}</h2><p>${escapeHtml(service[2])}</p></div><div class="blog-service-cta__actions"><a class="blog-service-cta__primary" href="${service[0]}">Découvrir l’offre <span aria-hidden="true">→</span></a><a class="blog-service-cta__secondary" href="/reserver-un-appel/">ou réserver un appel de 30 min</a></div></aside>`;
+  return `<aside class="blog-service-cta" aria-label="Accompagnement MSD Media"><div class="blog-service-cta__body"><p class="blog-service-cta__tag">MSD Media · ${label}</p><h2>${escapeHtml(service[1])}</h2><p>${escapeHtml(service[2])}</p></div><div class="blog-service-cta__actions"><a class="btn btn--primary blog-service-cta__primary" href="${service[0]}">Découvrir l’offre <span aria-hidden="true">→</span></a><a class="blog-service-cta__secondary" href="/reserver-un-appel/">ou réserver un appel de 30 min</a></div></aside>`;
 }
 
 function renderArticlePage(post, allPosts) {
@@ -1663,7 +1663,7 @@ function enforceTextOnlyPolicyOnAllArticlePages(allPosts = []) {
     html = html.replace(/\s*<div class="blog-author-box">[\s\S]*?<\/div><\/div>/gi, '');
     html = html.replace(/(<article\b[^>]*>)([\s\S]*?)(<\/article>)/i, (m, open, inner, close) => {
       const withCta = insertInlineCta(inner);
-      return `${open}${withCta.replace(/(\s*)(<aside class="blog-preferred-source|$)/, `\n        ${renderAuthorBox()}$1$2`)}${close}`;
+      return `${open}${withCta.replace(/(\s*)(<aside class="blog-service-cta"|<aside class="blog-preferred-source|$)/, `\n        ${renderAuthorBox()}$1$2`)}${close}`;
     });
     html = html.replace(/(\s*)(<\/article>\s*<\/section>)/i, `\n        ${renderPreferredSourceHtml()}$1$2`);
     html = html.replace(/(<\/article>\s*)<\/section>/i, `$1</section>${relatedHtml || ''}`);

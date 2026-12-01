@@ -23,12 +23,12 @@ Hors entrées : le 2026-12-01, à la demande de Maxens (« un meilleur design, m
 
 ### 2026-12-01 : mise en page des articles du blog (décision de Maxens, « le blog est mon top 1 du funnel »)
 - Changement : sur les 50 articles (générateur `scripts/generate-blog.js`, y compris les 11 anciens articles sans source, traités de façon idempotente), styles en fin de `assets/css/pages-v2.css`, script dans `assets/js/script.js` :
-  - colonne de lecture de 720 px au lieu d'environ 860, texte plus contrasté, liens soulignés discrets ;
-  - « Réponse courte » présentée en encadré « en bref » ; modèles et citations en encadrés ; sources plus compactes ; boutons « Résumé par l'IA » plus discrets ;
+  - texte sur la même largeur que le hero de l'article (demande de Maxens), plus contrasté, liens soulignés discrets en noir ;
+  - composants de l'accueil uniquement (retour de Maxens : « respecte ma charte, ça fait trop IA ») : « Réponse courte » en pastille bordée à point bleu (`.step-pill`) suivie d'une carte grise, modèles et citations en cartes grises sans filet de couleur, boutons bleus `.btn--primary`, blocs sombres `--dark` ; sources plus compactes ; boutons « Résumé par l'IA » plus discrets ;
   - sommaire collant avec la section en cours surlignée, et sous lui un appel « Réserver un appel de 30 min » + lien vers l'offre liée à l'article (repli : /tarifs/) ; caché sur mobile ;
   - appel « Une question sur votre site ? » vers /reserver-un-appel/ inséré avant la section du milieu (articles d'au moins 4 sections) ;
   - encadré auteur (photo, Maxens Soldan, fondateur, juin 2025, liens parcours et LinkedIn) avant l'encadré de fin ;
-  - titre « Réservez un appel de 30 minutes » au-dessus du calendrier Cal.com ; barre de progression de lecture.
+  - titre « Réservez un appel de 30 minutes » au-dessus du calendrier Cal.com (pas de barre de progression, retirée).
 - Avant : une seule invitation à réserver, après les sources ; sommaire perdu dans une colonne vide ; texte gris clair sur toute la largeur.
 - Source des choix : bonnes pratiques de conversion des blogs (plusieurs appels répartis haut / milieu / fin plutôt qu'un seul en bas, appel collant sobre, offre liée au sujet), sans chiffre repris sur le site.
 - Hypothèse : plus de clics vers /reserver-un-appel/ depuis le blog (GA4 : clics de réservation par page d'entrée blog ; Clarity : défilement). Bilan au 2026-12-22. **Attention** : l'article avis Google médecin est en test de conversion depuis le 2026-11-30 ; ce changement s'ajoute au test, le bilan du 2026-12-21 doit le dire.

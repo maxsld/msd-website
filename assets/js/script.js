@@ -2327,9 +2327,46 @@ document.addEventListener("DOMContentLoaded", () => {
         : (isCase ? "Dans cette étude de cas :" : "Dans cet article :");
       toc.appendChild(title);
       toc.appendChild(list);
+
+      // Section en cours de lecture, surlignée dans le sommaire.
+      if ("IntersectionObserver" in window) {
+        var links = {};
+        list.querySelectorAll("a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+        var setActive = function (id) {
+          Object.keys(links).forEach(function (k) { links[k].classList.toggle("is-active", k === id); });
+        };
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) setActive(entry.target.id);
+          });
+        }, { rootMargin: "0px 0px -70% 0px" });
+        headings.forEach(function (h) { spy.observe(h); });
+      }
     } else {
       toc.remove();
     }
+  }
+
+  // Articles du blog : barre de progression de lecture.
+  if (content && document.body.classList.contains("blog-article-page")) {
+    var bar = document.createElement("div");
+    bar.className = "blog-progress";
+    bar.setAttribute("aria-hidden", "true");
+    bar.innerHTML = "<span></span>";
+    document.body.appendChild(bar);
+    var fill = bar.firstChild;
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var r = content.getBoundingClientRect();
+      var total = r.height - window.innerHeight * 0.6;
+      var done = Math.min(1, Math.max(0, (-r.top + window.innerHeight * 0.2) / (total > 0 ? total : 1)));
+      fill.style.transform = "scaleX(" + done + ")";
+    };
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
   }
 
   var shareLinks = document.querySelectorAll("[data-share]");

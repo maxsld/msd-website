@@ -924,6 +924,10 @@ function renderSiteHeader() {
 function renderCalSection() {
   return `<section class="booking-section" id="rdv">
     <div class="booking-section__inner">
+      <div class="booking-section__head">
+        <h2>Réservez un appel de 30 minutes</h2>
+        <p>En visio, avec Maxens Soldan, le fondateur. Choisissez un créneau : nous parlons de votre site et de ce qu’il doit vous apporter.</p>
+      </div>
       <div class="booking-section__embed">
         <iframe
           src="https://cal.com/maxens-soldan-msd-media/30min?embed=true&theme=light"
@@ -1092,18 +1096,48 @@ function renderFullFooter(assetPrefix) {
 </footer>`;
 }
 
-function renderServiceCta(post) {
+// Offre MSD Media liée à l'article : [lien, titre, texte, étiquette]. Repli générique pour les articles sans offre dédiée.
+function serviceForPost(post) {
   const health = {
     'site-internet-dentiste-ce-qui-est-autorise': ['/site-web-dentiste/', 'Un site pour votre cabinet dentaire', 'Présentez votre cabinet, vos soins et vos honoraires avec une structure claire. Nous cadrons les contenus avec vous avant la conception.'],
     'site-internet-medecine-esthetique-ce-qui-est-autorise': ['/site-web-medecine-esthetique/', 'Votre site de médecine esthétique', 'Découvrez notre approche pour les médecins esthétiques et les réalisations Merz Aesthetics : parcours, contenus et prise de rendez-vous.'],
     'avis-google-medecin-que-repondre': ['/site-web-medecin/', 'Un site qui présente votre cabinet avec justesse', 'Informations pratiques, présentation des soins et accès à la prise de rendez-vous : découvrez notre approche pour les professionnels de santé.']
   };
+  if (health[post.slug]) return [...health[post.slug], 'Santé'];
   const context = [post.slug, post.title, post.keyword, ...(post.tags || [])].join(' ');
-  const service = health[post.slug] || (/landing.page|conversion|\bcro\b/i.test(context)
-    ? ['/creation-landing-page/', 'Une landing page pour votre prochaine campagne', 'Copywriting, design sur mesure, développement mobile et SEO on-page. Première version en 7 jours, version finale en 21 jours à compter de la réception de vos éléments.']
-    : null);
+  if (/landing.page|conversion|\bcro\b/i.test(context)) {
+    return ['/creation-landing-page/', 'Une landing page pour votre prochaine campagne', 'Copywriting, design sur mesure, développement mobile et SEO on-page. Première version en 7 jours, version finale en 21 jours à compter de la réception de vos éléments.', 'Landing page'];
+  }
+  return null;
+}
+
+// Barre latérale (sous le sommaire, collante sur ordinateur).
+function renderSideCta(post) {
+  const service = serviceForPost(post);
+  const href = service ? service[0] : '/tarifs/';
+  const title = service ? service[1] : 'Un site qui transforme vos visiteurs en clients';
+  return `<div class="blog-side-cta"><p class="blog-side-cta__label">MSD Media</p><p class="blog-side-cta__title">${escapeHtml(title)}</p><a class="blog-side-cta__btn" href="/reserver-un-appel/">Réserver un appel de 30 min</a><a class="blog-side-cta__link" href="${href}">${service ? 'Découvrir l’offre' : 'Voir les offres'} <span aria-hidden="true">→</span></a></div>`;
+}
+
+// Appel au milieu de l'article : inséré avant le titre de section du milieu (articles d'au moins 4 sections).
+function insertInlineCta(articleHtml) {
+  const heads = [...articleHtml.matchAll(/<h2\b[^>]*id="([^"]*)"[^>]*>/g)]
+    .filter((m) => !/^(reponse-courte|questions-frequentes|faq|sources)$/.test(m[1]));
+  if (heads.length < 4) return articleHtml;
+  const target = heads[Math.floor(heads.length / 2)];
+  const cta = `<aside class="blog-inline-cta" aria-label="Réserver un appel"><div class="blog-inline-cta__text"><p class="blog-inline-cta__title">Une question sur votre site ?</p><p>Réservez un appel de 30 minutes en visio avec Maxens : nous regardons votre situation ensemble, sans engagement.</p></div><a class="blog-inline-cta__btn" href="/reserver-un-appel/">Réserver un appel <span aria-hidden="true">→</span></a></aside>\n`;
+  return articleHtml.slice(0, target.index) + cta + articleHtml.slice(target.index);
+}
+
+// Encadré auteur en fin d'article.
+function renderAuthorBox() {
+  return `<div class="blog-author-box"><span class="blog-author-box__photo" role="img" aria-label="Maxens Soldan"></span><div><p class="blog-author-box__name">Maxens Soldan</p><p class="blog-author-box__bio">Fondateur de MSD Media, agence web d’Annecy fondée en juin 2025. Il conçoit des sites et des landing pages sur mesure pour des laboratoires, des indépendants et des startups.</p><p class="blog-author-box__links"><a href="/blog/articles/maxens-soldan/">Son parcours</a> · <a href="https://www.linkedin.com/in/maxens-soldan/" target="_blank" rel="noopener">LinkedIn</a></p></div></div>`;
+}
+
+function renderServiceCta(post) {
+  const service = serviceForPost(post);
   if (!service) return '';
-  const label = service[0] === '/creation-landing-page/' ? 'Landing page' : 'Santé';
+  const label = service[3];
   return `<aside class="blog-service-cta" aria-label="Accompagnement MSD Media"><div class="blog-service-cta__body"><p class="blog-service-cta__tag">MSD Media · ${label}</p><h2>${escapeHtml(service[1])}</h2><p>${escapeHtml(service[2])}</p></div><div class="blog-service-cta__actions"><a class="blog-service-cta__primary" href="${service[0]}">Découvrir l’offre <span aria-hidden="true">→</span></a><a class="blog-service-cta__secondary" href="/reserver-un-appel/">ou réserver un appel de 30 min</a></div></aside>`;
 }
 
@@ -1222,7 +1256,7 @@ function renderArticlePage(post, allPosts) {
     </section>
 
     <section class="section-grid blog-article-shell">
-      <div class="blog-toc" id="blog-toc"></div>
+      <aside class="blog-side"><div class="blog-toc" id="blog-toc"></div>${renderSideCta(post)}</aside>
       <article class="blog-article-content" itemscope itemtype="https://schema.org/Article">
         <meta itemprop="headline" content="${escapeHtml(post.title)}" />
         <meta itemprop="datePublished" content="${escapeHtml(post.date)}" />
@@ -1231,7 +1265,8 @@ function renderArticlePage(post, allPosts) {
 
         ${renderAiSummaryHtml(pageUrl)}
         ${post.slug === 'maxens-soldan' ? `<img src="${escapeHtml(image)}" alt="${escapeHtml(post.title)}" loading="lazy" style="width:100%;border-radius:18px;margin-bottom:1.25rem;" />` : ''}
-        ${post.html}
+        ${insertInlineCta(post.html)}
+        ${post.slug === 'maxens-soldan' ? '' : renderAuthorBox()}
         ${renderServiceCta(post)}
         ${renderPreferredSourceHtml()}
       </article>
@@ -1619,6 +1654,17 @@ function enforceTextOnlyPolicyOnAllArticlePages(allPosts = []) {
     html = html.replace(/<section class="blog-related">[\s\S]*?<\/section>/gi, '');
     html = html.replace(/<section class="blog-internal-links">[\s\S]*?<\/section>/gi, '');
     html = html.replace(/\s*<aside class="blog-preferred-source[\s\S]*?<\/aside>/gi, '');
+    // Mise en page de lecture des anciens articles, comme les articles générés (idempotent) :
+    // barre latérale (sommaire + appel), appel au milieu, encadré auteur avant la fin.
+    const legacyPost = { slug, title: pageTitle, keyword: '', tags: [] };
+    html = html.replace(/<aside class="blog-side">[\s\S]*?<\/aside>/i, '<div class="blog-toc" id="blog-toc"></div>');
+    html = html.replace('<div class="blog-toc" id="blog-toc"></div>', `<aside class="blog-side"><div class="blog-toc" id="blog-toc"></div>${renderSideCta(legacyPost)}</aside>`);
+    html = html.replace(/<aside class="blog-inline-cta"[\s\S]*?<\/aside>\n?/gi, '');
+    html = html.replace(/\s*<div class="blog-author-box">[\s\S]*?<\/div><\/div>/gi, '');
+    html = html.replace(/(<article\b[^>]*>)([\s\S]*?)(<\/article>)/i, (m, open, inner, close) => {
+      const withCta = insertInlineCta(inner);
+      return `${open}${withCta.replace(/(\s*)(<aside class="blog-preferred-source|$)/, `\n        ${renderAuthorBox()}$1$2`)}${close}`;
+    });
     html = html.replace(/(\s*)(<\/article>\s*<\/section>)/i, `\n        ${renderPreferredSourceHtml()}$1$2`);
     html = html.replace(/(<\/article>\s*)<\/section>/i, `$1</section>${relatedHtml || ''}`);
     html = html.replace(/\s*<section class="ai-proof[\s\S]*?<\/section>\s*/gi, '\n');

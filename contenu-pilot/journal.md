@@ -3,6 +3,7 @@
 Une ligne par post préparé, la plus récente en tête : `date · type · sujet · impressions attendues`. Jamais le texte d'un brouillon (dépôt public). Bilan mensuel le 1er lundi du mois.
 
 ## Posts
+2026-12-02 · retour d'expérience · 5 FAQ des pages métier corrigées après relecture des textes officiels (honoraires, Ordre, toque, stat sans source) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-11-30 · retour d'expérience · section « projet le plus proche » sur les pages métier : dire honnêtement qu'on n'a pas de cas du métier · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-11-27 · récit perso / opinion · agence d'une seule personne : qui décide si ça coince, ce qui limite le risque · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-11-25 · retour d'expérience · parcours de contact allégé : bouton « devis sous 24 h » à la place de l'appel seul · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)

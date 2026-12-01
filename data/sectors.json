@@ -26,7 +26,82 @@
         "height": "933"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "L&#x27;architecte exerce une profession réglementée, avec un code de déontologie modernisé par le décret du 26 juin 2026."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Titre, Ordre et règles",
+            "text": "Comme toute profession réglementée, l&#x27;architecte indique sur son site son titre professionnel, l&#x27;État qui l&#x27;a délivré, l&#x27;Ordre auprès duquel il est inscrit et les règles professionnelles applicables. Ce n&#x27;est pas seulement rassurant : c&#x27;est une mention obligatoire de la loi pour la confiance dans l&#x27;économie numérique.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Diplômes sans confusion",
+            "text": "Le code de déontologie demande de distinguer les diplômes en vertu desquels vous êtes inscrit au tableau des autres titres dont vous vous prévalez. Le titre d&#x27;architecte reste protégé : l&#x27;utiliser sans remplir les conditions de la loi de 1977 relève de l&#x27;usurpation de titre.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Une publicité loyale",
+            "text": "La publicité est autorisée aux architectes, dans le respect de la loi. Le code interdit en revanche le dénigrement d&#x27;un confrère et la sous-évaluation manifestement trompeuse des prestations pour capter une clientèle. Le site met en avant vos projets et votre méthode, sans viser un confrère.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Un projet, une page",
+            "text": "Le programme, les contraintes du terrain, les choix faits et le résultat, avec vos photos et vos plans plutôt qu&#x27;une simple galerie.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Votre méthode, étape par étape",
+            "text": "De l&#x27;esquisse à la réception du chantier : ce que vous faites à chaque phase, et ce que le client doit préparer.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Le cabinet et l&#x27;équipe",
+            "text": "Votre parcours, vos diplômes, votre inscription à l&#x27;Ordre et les personnes avec qui le client travaillera au quotidien.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Parler de votre projet",
+            "text": "Un formulaire qui cadre le type de projet, la commune, la surface et le calendrier avant le premier échange.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Le site peut-il présenter mes projets sous forme de portfolio visuel ?",
@@ -82,7 +157,7 @@
       },
       {
         "q": "Faut-il indiquer son inscription à l'Ordre des architectes ?",
-        "a": "<p>C&#x27;est vivement conseillé. Le titre d&#x27;architecte est protégé par la loi du 3 janvier 1977, et votre inscription au tableau de l&#x27;Ordre rassure le client qui vous compare à d&#x27;autres intervenants. Nous l&#x27;affichons sur votre page de présentation.</p>"
+        "a": "<p>Oui, c&#x27;est obligatoire : comme toute profession réglementée, l&#x27;architecte indique sur son site son titre professionnel, l&#x27;État qui l&#x27;a délivré, l&#x27;Ordre auprès duquel il est inscrit et les règles professionnelles applicables (loi pour la confiance dans l&#x27;économie numérique). Le titre d&#x27;architecte est en outre protégé par la loi du 3 janvier 1977. Nous l&#x27;affichons sur votre page de présentation et dans les mentions légales.</p>"
       },
       {
         "q": "Peut-on parler d'honoraires sur le site ?",
@@ -146,7 +221,82 @@
         "height": "933"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "Un artisan du bâtiment qui travaille chez des particuliers a des obligations d&#x27;information précises, en ligne aussi."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Vos tarifs de dépannage",
+            "text": "Pour le dépannage, la réparation et l&#x27;entretien, l&#x27;arrêté du 24 janvier 2017 impose d&#x27;informer sur vos taux horaires TTC, le décompte du temps, les frais de déplacement et le caractère gratuit ou payant du devis. Ces informations doivent être aisément accessibles sur votre site.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Identité et assurance",
+            "text": "Le site indique votre numéro d&#x27;immatriculation au registre national des entreprises. Le Code de la consommation impose aussi de communiquer ou de mettre à disposition l&#x27;assurance de responsabilité professionnelle souscrite, les coordonnées de l&#x27;assureur et sa couverture géographique. Votre site est l&#x27;endroit le plus simple pour le faire.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Le médiateur de la consommation",
+            "text": "Tout professionnel qui travaille pour des particuliers doit désigner un médiateur de la consommation et afficher ses coordonnées sur son site. L&#x27;oubli peut coûter jusqu&#x27;à 3 000 € d&#x27;amende administrative pour un entrepreneur individuel et 15 000 € pour une société.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Une page par métier",
+            "text": "Plomberie, électricité, rénovation de salle de bain : chaque prestation a sa page, avec ce que vous faites et vos délais d&#x27;intervention.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Vos chantiers en photos",
+            "text": "Des réalisations récentes, avant et après, avec le lieu, la nature des travaux et la durée du chantier.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Votre zone d&#x27;intervention",
+            "text": "La liste claire des communes couvertes, pour que le visiteur sache tout de suite si vous pouvez venir chez lui.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Une demande de devis utile",
+            "text": "Un formulaire court, avec photos du chantier, qui vous donne de quoi chiffrer sans rappeler le client trois fois.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Peut-on intégrer un formulaire de devis en ligne ?",
@@ -270,11 +420,86 @@
         "height": "935"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "La communication d&#x27;un avocat est encadrée par l&#x27;article 10 du règlement intérieur national de la profession (RIN)."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "« Spécialiste » est un mot réservé",
+            "text": "Seul l&#x27;avocat titulaire d&#x27;un certificat de spécialisation peut se dire spécialiste. Les domaines d&#x27;activité dominants que vous revendiquez sont limités à trois et doivent refléter une pratique effective et habituelle. Nous rédigeons vos pages de compétences avec ce vocabulaire.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Aucune publicité tierce",
+            "text": "Le site d&#x27;un avocat ne peut comporter aucun encart ni bannière publicitaire. Il ne renvoie pas non plus vers des contenus contraires aux principes essentiels de la profession, et les sites liés doivent être vérifiés régulièrement. Nous livrons un site sans publicité ni lien sortant non maîtrisé.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Le médiateur de la consommation",
+            "text": "Si vous conseillez des particuliers, le Code de la consommation vous impose d&#x27;indiquer sur votre site les coordonnées du médiateur dont vous relevez. Le Conseil national des barreaux a désigné un médiateur national pour la profession. Nous plaçons ces coordonnées dans les mentions légales.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Une page par domaine",
+            "text": "Droit du travail, droit de la famille, droit des affaires : ce que vous traitez, pour qui, et comment se passe le premier rendez-vous.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Les avocats du cabinet",
+            "text": "Le parcours, le barreau d&#x27;inscription et les domaines de chaque avocat, avec ses certificats de spécialisation s&#x27;il en détient.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Vos honoraires expliqués",
+            "text": "Au temps passé, au forfait ou avec un honoraire de résultat : votre mode de facturation et la convention d&#x27;honoraires, expliqués avant le premier contact.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Premier rendez-vous",
+            "text": "Un formulaire qui précise la nature du dossier et son urgence, ou un agenda en ligne pour réserver directement un créneau.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Un site d'avocat doit-il respecter des règles particulières ?",
-        "a": "<p>Oui : mentions légales complètes (barreau, numéro de toque), conformité RGPD, et pour certains cabinets des règles déontologiques sur la communication. Nous intégrons ces éléments dès la conception.</p>"
+        "a": "<p>Oui. L&#x27;article 10 du règlement intérieur national encadre la communication de l&#x27;avocat : le mot « spécialiste » est réservé aux titulaires d&#x27;un certificat, trois domaines d&#x27;activité dominants au plus, aucune publicité tierce sur le site. S&#x27;y ajoutent les mentions légales (barreau d&#x27;inscription, structure d&#x27;exercice), le RGPD et, si vous conseillez des particuliers, les coordonnées du médiateur de la consommation. Nous intégrons ces éléments dès la conception.</p>"
       },
       {
         "q": "Travaillez-vous avec des cabinets d'avocats à Annecy, Chambéry, Genève et ailleurs en France ?",
@@ -806,7 +1031,82 @@
         "height": "1024"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que vos prospects vérifient",
+        "intro": [
+          "Le coaching n&#x27;a pas d&#x27;Ordre ni de titre protégé. Vos prospects vérifient donc ce qui peut l&#x27;être."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Votre certification",
+            "text": "Une certification enregistrée au RNCP ou au répertoire spécifique se vérifie sur le site de France compétences. Un niveau ICF (ACC, PCC ou MCC) se vérifie dans l&#x27;annuaire de l&#x27;ICF. Nous affichons l&#x27;intitulé exact de ce que vous détenez, avec le lien de vérification.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Qualiopi pour une formation financée",
+            "text": "Depuis le 1er janvier 2022, un prestataire de formation ou de bilan de compétences doit être certifié Qualiopi pour être financé par un OPCO, la Caisse des dépôts au titre du CPF, France Travail, une Région ou l&#x27;État. Sans financement public ou mutualisé, Qualiopi n&#x27;est pas exigé.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Les titres que vous détenez",
+            "text": "Psychologue et psychothérapeute sont des titres protégés par la loi, réservés aux personnes qui remplissent les conditions de diplôme ou d&#x27;inscription. Un coach qui ne les détient pas ne les emploie pas, ni rien qui entretienne la confusion. Nous rédigeons vos textes en conséquence.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Une page par accompagnement",
+            "text": "Individuel, équipe, conférence ou formation : chaque offre a sa page, son public et son déroulé, au lieu d&#x27;être noyée dans une liste.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Votre méthode et votre parcours",
+            "text": "D&#x27;où vous venez, comment se déroule une séance et quelles certifications vous détenez, avec les liens pour les vérifier.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Des témoignages précis",
+            "text": "Des retours de clients réels, avec leur situation de départ et ce qui a changé, publiés avec leur accord.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Un appel découverte",
+            "text": "Un agenda en ligne pour réserver un premier échange, sans formulaire de devis à remplir avant de vous parler.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Travaillez-vous vraiment avec des coachs ?",
@@ -842,7 +1142,7 @@
       },
       {
         "q": "Et la collecte d'emails pour ma newsletter ?",
-        "a": "<p>Elle est prévue dès la conception : formulaire connecté à votre outil d'emailing, page de confirmation, et un aimant à inscriptions si vous en avez un. Chaque champ retiré du formulaire fait gagner environ 7 % d'inscriptions.</p>"
+        "a": "<p>Elle est prévue dès la conception : formulaire connecté à votre outil d'emailing, page de confirmation, et un aimant à inscriptions si vous en avez un.</p>"
       },
       {
         "q": "Puis-je modifier mon site moi-même ensuite ?",
@@ -1342,7 +1642,82 @@
         "height": "789"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "Au-delà du barème d&#x27;honoraires, la loi Hoguet et le Code de la construction fixent ce que vos documents et vos annonces doivent dire."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Carte et garant identifiés",
+            "text": "Le décret du 20 juillet 1972 impose de faire figurer sur vos documents professionnels le numéro et le lieu de délivrance de votre carte professionnelle, ainsi que le nom et l&#x27;adresse de votre garant. Nous les reprenons dans les mentions légales, avec l&#x27;autorité qui a délivré la carte.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Les annonces en copropriété",
+            "text": "L&#x27;annonce d&#x27;un lot en copropriété précise le nombre de lots, le montant moyen annuel des charges payées par le vendeur et, le cas échéant, la procédure en cours liée aux difficultés de la copropriété. Ces champs sont prévus dans chaque fiche de bien.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Énergie et risques",
+            "text": "Chaque annonce affiche les classes énergie et climat du DPE, et la mention « logement à consommation énergétique excessive » pour un bien classé F ou G. Si le bien est soumis à l&#x27;état des risques, elle renvoie aussi vers le site Géorisques.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Estimer votre bien",
+            "text": "Un formulaire qui recueille l&#x27;adresse, la surface et l&#x27;état du bien, pour que vous rappeliez le vendeur avec une première fourchette.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Une page par secteur",
+            "text": "Les quartiers et communes où vous réalisez réellement des ventes, décrits avec précision : prix constatés, types de biens, rythme du marché.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Des annonces complètes",
+            "text": "Photos, surface, honoraires, DPE et mentions obligatoires sur chaque fiche, alimentées par votre logiciel de transaction.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Vendre, acheter, louer",
+            "text": "Un parcours pour chaque projet, avec votre barème d&#x27;honoraires accessible en un clic depuis toutes les pages.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Peut-on connecter le site à mon logiciel de diffusion d'annonces ?",
@@ -1398,7 +1773,7 @@
       },
       {
         "q": "Quelles mentions sont obligatoires sur le site d'une agence ?",
-        "a": "<p>Le barème de vos honoraires doit être publié sur le site, en application de l&#x27;arrêté du 10 janvier 2017. Chaque annonce de vente indique le prix honoraires inclus et exclus, qui paie les honoraires, et la performance énergétique du bien.</p>"
+        "a": "<p>Le barème de vos honoraires doit être publié sur le site (arrêté du 10 janvier 2017), avec le numéro et le lieu de délivrance de votre carte professionnelle et les coordonnées de votre garant. Chaque annonce de vente indique qui paie les honoraires (et, s&#x27;ils sont à la charge de l&#x27;acquéreur, le prix honoraires inclus et exclus), les classes énergie et climat du DPE et, pour un lot en copropriété, le nombre de lots et les charges annuelles moyennes.</p>"
       },
       {
         "q": "Le site peut-il remplacer les portails immobiliers ?",
@@ -1463,6 +1838,80 @@
       }
     ],
     "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "Les médecins et les kinésithérapeutes peuvent communiquer sur internet, dans le cadre de leur code de déontologie."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Les honoraires, une obligation",
+            "text": "Le médecin qui présente son activité sur un site doit y indiquer ses honoraires, les modes de paiement acceptés et les obligations légales d&#x27;accès aux soins sans discrimination. L&#x27;article R4127-53 du Code de la santé publique exige une information claire, honnête, précise et non comparative.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Ni témoignage, ni comparaison",
+            "text": "L&#x27;article R4127-19-1 autorise le médecin à présenter ses compétences, son parcours et ses conditions d&#x27;exercice, y compris sur un site. Il exclut les témoignages de tiers et les comparaisons avec d&#x27;autres médecins ou établissements. L&#x27;Ordre écarte aussi les remerciements de patients.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Kinés : le même cadre",
+            "text": "Depuis le décret n° 2020-1663 du 22 décembre 2020, le masseur-kinésithérapeute peut communiquer sur un site, sans témoignages de tiers ni comparaison avec ses confrères. Comme le médecin, il doit y indiquer ses honoraires, les modes de paiement acceptés et les règles d&#x27;accès aux soins.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "Vos consultations et vos actes",
+            "text": "Ce que vous prenez en charge, comment se déroule une consultation et ce que le patient doit apporter.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Honoraires et remboursement",
+            "text": "Votre secteur de conventionnement, vos tarifs et les modes de paiement acceptés, présentés clairement sur une page dédiée.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Accès et rendez-vous",
+            "text": "L&#x27;adresse, l&#x27;accessibilité du cabinet, les horaires et le lien direct vers votre agenda de prise de rendez-vous en ligne.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Les praticiens du cabinet",
+            "text": "Le parcours, la spécialité et les jours de présence de chaque praticien, sans témoignage ni comparaison.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
       {
         "id": "specialites",
         "title": "Vous exercez une spécialité esthétique ?",
@@ -1583,7 +2032,7 @@
       },
       {
         "q": "Faut-il afficher ses honoraires sur le site ?",
-        "a": "<p>C&#x27;est conseillé : secteur de conventionnement, tarifs des consultations et éventuels dépassements. Pour les actes non remboursés, l&#x27;arrêté du 30 mai 2018 impose en plus une information écrite préalable dès que les honoraires atteignent 70 €.</p>"
+        "a": "<p>Oui, c&#x27;est obligatoire : l&#x27;article R4127-53 du Code de la santé publique impose au médecin qui présente son activité sur un site d&#x27;y indiquer ses honoraires, les modes de paiement acceptés et les règles d&#x27;accès aux soins. Pour les actes non remboursés, l&#x27;arrêté du 30 mai 2018 impose en plus une information écrite préalable dès que les honoraires atteignent 70 €.</p>"
       },
       {
         "q": "Le site peut-il indiquer si le cabinet accepte de nouveaux patients ?",
@@ -2068,7 +2517,82 @@
         "height": "933"
       }
     ],
-    "cards": [],
+    "cards": [
+      {
+        "id": "cadre",
+        "title": "Ce que votre site doit respecter",
+        "intro": [
+          "Un restaurant qui présente sa carte et ses avis en ligne relève du Code de la consommation."
+        ],
+        "cards": [
+          {
+            "href": null,
+            "num": "01",
+            "title": "Le « fait maison » se mérite",
+            "text": "La mention ou le logo « fait maison » est réservé aux plats préparés dans vos locaux à partir de produits bruts. Si seuls certains plats le sont, le logo figure en face de chacun d&#x27;eux. Si toute la carte l&#x27;est, une mention unique suffit.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "02",
+            "title": "Des avis affichés honnêtement",
+            "text": "Si votre site affiche des avis, il doit dire s&#x27;ils sont contrôlés et comment, indiquer leur date et expliquer pourquoi un avis n&#x27;a pas été publié. Affirmer qu&#x27;ils viennent de vrais clients sans l&#x27;avoir vérifié est une pratique commerciale trompeuse.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": "03",
+            "title": "Les allergènes, sans confusion",
+            "text": "Le décret n° 2015-447 impose d&#x27;informer par écrit, dans la salle, sur les 14 allergènes présents dans vos plats, ou d&#x27;indiquer comment consulter cette information. Le site peut la reprendre plat par plat, à condition de la tenir à jour à chaque changement de carte.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      },
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "cards": [
+          {
+            "href": null,
+            "num": null,
+            "title": "La carte en page web",
+            "text": "Vos plats, vos prix et vos allergènes dans une page lisible sur mobile, que vous modifiez vous-même à chaque changement.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Réserver une table",
+            "text": "Votre outil de réservation intégré au site, avec les horaires, les jours de fermeture et le nombre de couverts.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Groupes et privatisation",
+            "text": "Les formules pour les groupes, les capacités de la salle et un formulaire de demande pour les événements privés.",
+            "link": null,
+            "external": false
+          },
+          {
+            "href": null,
+            "num": null,
+            "title": "Venir chez vous",
+            "text": "L&#x27;adresse, le plan, le stationnement et les transports, identiques aux informations de votre fiche Google.",
+            "link": null,
+            "external": false
+          }
+        ],
+        "outro": []
+      }
+    ],
     "faq": [
       {
         "q": "Peut-on intégrer la réservation en ligne ?",
@@ -2124,7 +2648,7 @@
       },
       {
         "q": "Faut-il afficher les allergènes sur le site ?",
-        "a": "<p>Oui dès que le site présente ou vend vos plats. Le décret n° 2015-447 impose d&#x27;informer les clients sur les 14 allergènes majeurs, y compris en vente à emporter et en livraison. Nous les intégrons à chaque plat de la carte.</p>"
+        "a": "<p>Dans la salle, le décret n° 2015-447 impose d&#x27;informer par écrit sur les 14 allergènes majeurs présents dans vos plats, ou d&#x27;indiquer comment consulter cette information. Le site peut la reprendre plat par plat, à condition de la mettre à jour à chaque changement de carte. Nous l&#x27;intégrons à chaque plat de la carte.</p>"
       },
       {
         "q": "Une carte en PDF suffit-elle ?",

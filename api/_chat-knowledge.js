@@ -67,7 +67,7 @@ OUTILS GRATUITS (sans inscription, sur https://msd-media.com/outils/)
 
 LIENS À DONNER QUAND C'EST UTILE
 - Réserver un appel de 30 minutes avec Maxens : https://msd-media.com/reserver-un-appel/
-- Contact : https://msd-media.com/contact/ ; e-mail : maxens.soldan@msd-media.com ; téléphone et WhatsApp : +33 7 83 14 12 87
+- Contact : https://msd-media.com/contact/ ; e-mail : maxens.soldan@msd-media.com ; WhatsApp : https://wa.me/33783141287
 - Tarifs : https://msd-media.com/tarifs/
 - Réalisations : https://msd-media.com/realisations/
 - Template de landing page gratuit : https://msd-media.com/template-landing-page/

@@ -133,7 +133,6 @@ function localBusinessJsonLd(canonical, relPath) {
     url: `${SITE_URL}/`,
     image: `${SITE_URL}/assets/img/logo-black.webp`,
     email: 'maxens.soldan@msd-media.com',
-    telephone: '+33783141287',
     priceRange: 'Sur devis',
     address: {
       '@type': 'PostalAddress',

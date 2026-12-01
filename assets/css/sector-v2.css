@@ -155,3 +155,51 @@ a.scard:hover .scard__link svg { transform: translateX(3px); }
   .story__img--viz .viz-window, .viz--de-fr .viz-doc { width: 100%; }
   .viz--de-fr .viz-doc__before { white-space: nowrap; font-size: .7rem; }
 }
+
+/* ---------- Maquette de page du secteur (remplace la photo de stock de la section « secteur », 2026-12-01) ---------- */
+.story__img--mock { aspect-ratio: auto; overflow: visible; background: none; }
+.sector-mock { display: flex; flex-direction: column; justify-content: center; aspect-ratio: 4 / 3; padding: 9% 10%; border-radius: var(--radius); background: var(--tile); }
+.sector-mock__bar { display: flex; align-items: center; gap: 6px; padding: .7rem 1rem; border: 1px solid var(--line); border-bottom: 0; border-radius: .6rem .6rem 0 0; background: #fff; }
+.sector-mock__bar i { width: 8px; height: 8px; border-radius: 50%; background: #e4e4e7; }
+.sector-mock__bar span { margin-left: auto; margin-right: auto; padding: .15rem .7rem; border-radius: .3rem; background: var(--gray-box); font-family: Inter, sans-serif; font-size: .72rem; color: var(--text); transform: translateX(-12px); }
+.sector-mock__body { padding: 1.4rem 1.5rem 1.5rem; border: 1px solid var(--line); border-radius: 0 0 .6rem .6rem; background: #fff; box-shadow: 0 24px 40px -28px rgba(4, 8, 21, .25); }
+.sector-mock__kicker { font-family: Inter, sans-serif; font-size: .75rem; font-weight: 500; color: var(--accent); }
+.sector-mock__title { margin-top: .35rem; font-family: var(--font-heading); font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1.15; color: var(--heading); }
+.sector-mock__list { margin: 1rem 0 0; padding: 0; list-style: none; }
+.sector-mock__list li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--line); font-family: Inter, sans-serif; font-size: .82rem; }
+.sector-mock__list li span:first-child { font-weight: 500; color: var(--heading); }
+.sector-mock__list li span:last-child { color: var(--text); text-align: right; }
+.sector-mock__trust { margin-top: .8rem; font-family: Inter, sans-serif; font-size: .78rem; color: var(--text-dark); }
+.sector-mock__trust span { color: var(--green); font-weight: 700; }
+.sector-mock__btn { display: inline-block; margin-top: 1rem; padding: .6rem 1rem; border-radius: var(--btn-radius); background: var(--heading); color: #fff; font-family: Inter, sans-serif; font-size: .8rem; font-weight: 500; letter-spacing: -0.02em; }
+.sector-mock__caption { margin-top: .6rem; font-size: .8rem; color: var(--text); text-align: right; }
+
+/* ---------- « Aussi inclus » sous les 4 cartes de l'offre ---------- */
+.package__also { max-width: 760px; margin: 2rem auto 0; font-size: 1rem; line-height: 1.6; color: var(--text); text-align: center; }
+
+/* ---------- Appel final des pages secteur ---------- */
+.sector-cta { padding-top: 140px; }
+.sector-cta__box { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 2.5rem; padding: 3rem 3.25rem; border-radius: var(--radius); background: var(--heading); color: #fff; }
+.sector-cta__tag { display: inline-block; margin-bottom: 1.1rem; padding: .3rem .7rem; border: 1px solid rgba(255, 255, 255, .18); border-radius: var(--btn-radius); font-family: Inter, sans-serif; font-size: .82rem; font-weight: 500; color: rgba(255, 255, 255, .72); }
+.sector-cta h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.08; letter-spacing: -0.035em; color: #fff; }
+.sector-cta__body > p:not(.sector-cta__tag) { max-width: 36rem; margin-top: .9rem; font-size: 1.05rem; line-height: 1.6; color: rgba(255, 255, 255, .66); }
+.sector-cta__actions { display: flex; flex-direction: column; align-items: flex-end; gap: .9rem; }
+.sector-cta__primary { display: inline-flex; align-items: center; gap: .55rem; padding: .95rem 1.4rem; border-radius: var(--btn-radius); background: #fff; color: var(--heading); font-family: Inter, sans-serif; font-size: 1.05rem; font-weight: 500; letter-spacing: -0.04em; white-space: nowrap; transition: background .2s ease; }
+.sector-cta__primary:hover { background: #ececef; }
+.sector-cta__primary span { transition: transform .2s ease; }
+.sector-cta__primary:hover span { transform: translateX(3px); }
+.sector-cta__secondary { font-family: Inter, sans-serif; font-size: .95rem; font-weight: 500; color: rgba(255, 255, 255, .72); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .3); text-underline-offset: 3px; }
+.sector-cta__secondary:hover { color: #fff; text-decoration-color: #fff; }
+.sector-cta + .scards { padding-top: 110px; }
+@media (max-width: 900px) {
+  .sector-mock { padding: 7% 6%; aspect-ratio: auto; }
+  .sector-cta { padding-top: 100px; }
+  .sector-cta__box { grid-template-columns: 1fr; gap: 1.6rem; padding: 2rem 1.4rem; }
+  .sector-cta__actions { align-items: stretch; }
+  .sector-cta__primary { justify-content: center; }
+  .sector-cta__secondary { text-align: center; }
+}
+
+/* Sans le carrousel du haut (retiré le 2026-12-01), les logos suivent directement le hero */
+.recent { padding-top: 70px; }
+.recent .logo-marquee__title { margin-top: 0; }

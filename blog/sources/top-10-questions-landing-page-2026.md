@@ -41,7 +41,8 @@ L’approche optimale consiste à combiner un site principal avec des landing pa
 
 Le coût d’une landing page professionnelle varie selon la complexité, le design, le copywriting et l’optimisation SEO.  
 Chez MSD Media, une [landing page sur mesure](https://msd-media.com/creation-landing-page/) est livrée clé en main ; nos prix sont sur la [page tarifs](https://msd-media.com/tarifs/).  
-Cet investissement est stratégique, car une landing page performante génère un retour sur investissement durable.
+Cet investissement est stratégique, car une landing page performante génère un retour sur investissement durable.  
+Pour comparer les offres, les prix publics et les avis de plusieurs prestataires, voyez notre [comparatif des meilleures agences landing page](https://msd-media.com/blog/articles/meilleures-agences-landing-page/).
 
 ---
 

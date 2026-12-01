@@ -70,7 +70,7 @@ Prix affichés aujourd'hui hors de `/tarifs/` (contraires à la règle, à tranc
 
 ## Classements
 
-Aucun classement où MSD Media se place elle-même (les 4 articles de ce type ont été retirés le 2026-11-10 sur décision de Maxens). On n'en recrée pas.
+Aucun classement où MSD Media se place **première** (les 4 articles de ce type ont été retirés le 2026-11-10 sur décision de Maxens). Exception décidée par Maxens le 2026-12-01 : un seul comparatif honnête, `/blog/articles/meilleures-agences-landing-page/`, où MSD Media est 3e sur 9 selon des critères publiés (offre dédiée, contenu inclus, transparence, preuves publiques, accessibilité), avec une mention de transparence. On n'en crée pas d'autre sans son accord. Ses faits sur les autres agences sont datés (relevé du 2026-12-01) : à revérifier à chaque mise à jour, et le rang de MSD Media ne monte que si les preuves publiques le justifient (jamais 1re).
 
 | Fait | Statut | Preuve |
 |---|---|---|

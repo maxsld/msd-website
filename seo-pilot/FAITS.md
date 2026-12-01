@@ -52,7 +52,7 @@ Prix affichés aujourd'hui hors de `/tarifs/` (contraires à la règle, à tranc
 |---|---|---|
 | Réalisations publiées : Agence 3XL, Aristoi Academia, Carroz Sports, EM Motors, HairTattoo, Laurence Daien-Maestripieri, Marie Troccaz, Maxime Sciare, Merz Radiesse, Merz Ultherapy Prime, Nation Startup | validé | `/realisations/` |
 | Merz Aesthetics : projets Radiesse et Ultherapy Prime uniquement | validé ; citable dans le corps d'un article avec les faits de ses pages de réalisation, **jamais dans un title, un H1, une description ni comme sujet principal** (Maxens, 2026-11-16) | `/realisations/merz-*` |
-| Belotero | **interdit** : MSD Media n'a pas cette réalisation | redirection du 2026-11-03 |
+| Belotero | **interdit** comme réalisation : pas de page, d'étude de cas ni de phrase qui dise que MSD Media a fait un site Belotero. Exception décidée par Maxens le 2026-12-01 : le logo Belotero reste dans le mur de logos (accueil et pages qui le reprennent), ne pas le retirer | redirection du 2026-11-03 |
 | Chiffres d'un projet (délai, PageSpeed, résultats) | validés seulement s'ils figurent sur la page de la réalisation | `/realisations/<projet>/` |
 | « PageSpeed systématiquement supérieur à 95/100 » | **à confirmer** : pas de mesure publiée pour tous les projets ; on cite le score d'un projet précis | pages de réalisation |
 | Aristoï Academia (Nice) : PageSpeed mobile 74 → 98/100, ordinateur 85 → 100/100, LCP mobile 14,4 s → 1,5 s, poids 31,9 Mo → 0,61 Mo, 18 → 0 requêtes tierces, CO2e 3,3 g → 0,06 g par visite (mesures du 2026-11-28, méthode sur la page) ; site créé en 21 jours ouvrés | validé | `/realisations/aristoi-academia/` |

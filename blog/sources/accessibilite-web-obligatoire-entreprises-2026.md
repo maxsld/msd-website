@@ -1,117 +1,118 @@
 ---
 status: "published"
-title: "Accessibilité Web 2026 : Ce que la Loi Impose"
+title: "Accessibilité web obligatoire en 2026 : ce que la loi impose"
+seoTitle: "Accessibilité web obligatoire 2026 : ce que la loi impose"
 date: "2026-08-18"
-description: "RGAA, entreprises concernées, sanctions réelles : ce que la réglementation 2026 impose à votre site web, et les corrections à faire en priorité."
+description: "Accessibilité web en 2026 : qui est concerné (secteur public, grandes entreprises, vente en ligne), ce que demande le RGAA et quoi corriger en premier."
 image: "https://msd-media.com/assets/img/stock/photo-1516387938699-a93567ec168e.webp"
 tags: ["accessibilité web", "RGAA", "European Accessibility Act", "conformité site web", "WCAG", "MSD Media"]
 slug: "accessibilite-web-obligatoire-entreprises-2026"
 keyword: "accessibilité web obligatoire entreprise"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-En 2026, l'accessibilité web n'est plus un sujet secondaire : beaucoup d'entreprises privées sont concernées par l'European Accessibility Act et doivent rendre leurs parcours numériques utilisables par tous. Concrètement, il faut viser une interface lisible, navigable au clavier, compatible lecteurs d'écran, avec des formulaires compréhensibles et des contrastes suffisants. Le plus prudent est d'auditer votre site avec le RGAA comme grille de contrôle, puis de corriger les blocages prioritaires avant qu'ils ne deviennent juridiques ou commerciaux.
+Deux textes rendent l'accessibilité web obligatoire en France. L'article 47 de la loi du 11 février 2005 vise le secteur public et les entreprises dont le chiffre d'affaires atteint 250 millions d'euros. La directive européenne du 17 avril 2019, applicable depuis le 28 juin 2025, vise certains produits et services, dont la vente en ligne, sauf pour les microentreprises de moins de 10 salariés qui ne dépassent pas 2 millions d'euros de chiffre d'affaires ou de bilan. Un site vitrine sans vente en ligne d'une petite entreprise n'entre dans aucun des deux cas, mais les mêmes corrections le rendent plus lisible pour tous.
 
-Depuis juin 2025, le **European Accessibility Act (EAA)** a élargi le champ des entreprises concernées par l'accessibilité numérique. Ce n'est plus un sujet réservé au secteur public : les **sociétés privées de plus de 10 salariés ou réalisant plus de 2 millions d'euros de chiffre d'affaires** doivent désormais s'y conformer, sous peine de sanctions financières. En 2026, les premiers contrôles ont commencé.
-
-Ce guide explique qui est concerné, ce que la loi impose concrètement, les sanctions encourues et la méthode pour mettre votre site en conformité — sans jargon juridique inutile.
-
----
+*Cet article résume les règles telles qu'elles sont présentées par le site officiel accessibilite.numerique.gouv.fr et par la FEVAD, consultés le 2 décembre 2026. Il ne remplace ni les textes ni l'avis d'un juriste : faites vérifier votre situation avant toute décision.*
 
 ## Qui est concerné en 2026 ?
 
-Sont concernés en 2026 par l'obligation d'accessibilité web : les administrations et établissements publics (obligatoires depuis 2019), les entreprises privées de plus de 10 salariés ou réalisant plus de 2 millions d'euros de chiffre d'affaires (obligatoires depuis juin 2025 via l'European Accessibility Act), et en priorité les sites e-commerce, banques en ligne et plateformes de réservation, quel que soit leur effectif. Les micro-entreprises sous ces deux seuils sont exemptées.
+Trois situations rendent l'accessibilité obligatoire : être un organisme public ou chargé d'une mission de service public, être une entreprise d'au moins 250 millions d'euros de chiffre d'affaires, ou fournir l'un des services visés par la directive européenne du 17 avril 2019, souvent appelée European Accessibility Act (EAA), dont le commerce électronique.
 
-| Type de structure | Obligation |
-|---|---|
-| Administrations, collectivités, établissements publics | Obligatoires depuis 2019 (loi handicap) |
-| Entreprises privées de +10 salariés ou +2 M€ de CA | Obligatoires depuis juin 2025 (EAA) |
-| Sites e-commerce, banque en ligne, plateformes de réservation | Concernés en priorité en 2026, quel que soit l'effectif |
-| Micro-entreprises (-10 salariés et -2 M€ de CA) | Exemptées |
+| Votre situation | Texte | Ce qu'il prévoit |
+|---|---|---|
+| Administration, collectivité, établissement public, délégataire de service public | Article 47 de la loi du 11 février 2005 | Site conforme au RGAA, déclaration d'accessibilité, schéma pluriannuel |
+| Entreprise dont le chiffre d'affaires atteint 250 millions d'euros | Article 47 de la loi du 11 février 2005 | Mêmes obligations |
+| Service visé par la directive européenne, dont la vente en ligne aux particuliers | Directive « Accessibilité » du 17 avril 2019, applicable depuis le 28 juin 2025 | Service accessible dans toutes ses étapes |
+| Microentreprise : moins de 10 salariés, et chiffre d'affaires ou bilan de 2 millions d'euros au plus | Directive du 17 avril 2019 | Exemptée de ces nouvelles obligations |
 
-Concrètement : si vous vendez en ligne, gérez des réservations, ou dépassez ces seuils, votre site entre dans le périmètre de l'EAA — même si votre activité n'a rien à voir avec le handicap.
+Pour l'article 47, le seuil de 250 millions d'euros se calcule sur la moyenne du chiffre d'affaires réalisé en France sur les trois derniers exercices, d'après le site officiel de l'accessibilité numérique.
 
----
+Pour la vente en ligne, la FEVAD précise que l'obligation ne s'arrête pas aux pages du site. Elle couvre aussi l'application mobile, les e-mails envoyés aux clients, la création de compte, la commande, le paiement, le suivi et les réclamations.
 
-## Le cadre technique : RGAA et WCAG
+Votre cas ne figure pas dans ce tableau ? Un cabinet, un artisan ou une PME qui présente son activité sans vendre en ligne n'est pas visé par ces deux textes d'après les sources consultées. Les règles évoluent : faites confirmer votre situation par un juriste si vous avez un doute.
 
-Le référentiel applicable est le **RGAA 4.1**, qui traduit les standards internationaux **WCAG** en **106 critères vérifiables**, organisés en 13 thématiques (images, couleurs, formulaires, navigation, structuration de l'information...).
+## Que demandent le RGAA et les WCAG ?
 
-Une **déclaration d'accessibilité** est obligatoire sur la page d'accueil, accompagnée d'un **schéma pluriannuel de mise en conformité**. Ce n'est pas une simple mention légale : elle doit indiquer le taux de conformité réel du site et les actions prévues pour les points non conformes.
+Le RGAA est le référentiel utilisé en France. Sa version en vigueur, la 4.1.2, reprend les standards internationaux WCAG 2.1 sous la forme de 106 critères vérifiables, classés en 13 thématiques : images, couleurs, formulaires, navigation, structuration de l'information, entre autres.
 
----
+Les organismes soumis à l'article 47 ont trois obligations de publication. Ils publient une déclaration d'accessibilité, un schéma pluriannuel de mise en accessibilité de trois ans au plus, et le plan d'actions de l'année en cours. Leur page d'accueil affiche l'une de ces mentions : « Accessibilité : totalement conforme », « partiellement conforme » ou « non conforme ».
 
-## Les sanctions : ce que ça coûte de ne rien faire
+La logique de ces textes est donc celle d'un état des lieux sincère et d'un plan de correction, pas d'une perfection immédiate.
 
-| Structure | Sanction |
-|---|---|
-| Service public non conforme | Jusqu'à 20 000 € d'amende par an |
-| Entreprise privée (manquement EAA) | Jusqu'à 50 000 € par manquement |
-| Entreprise soumise à l'EAA (+10 salariés / +2 M€ CA) | Jusqu'à 300 000 € ou 3 000 €/jour d'astreinte |
+## Que risque-t-on en cas de non-conformité ?
 
-Le contrôle est assuré par l'**ARCOM** (Autorité de régulation de la communication audiovisuelle et numérique), et les premiers contrôles de la **DGCCRF** ont débuté en **janvier 2026**. Autrement dit : ce n'est plus une menace théorique, les vérifications sont en cours.
+Des sanctions sont prévues par les textes, et leurs montants dépendent du texte applicable et de votre situation. Nous ne les reproduisons pas ici : les chiffres qui circulent en ligne se contredisent, et un montant faux serait pire qu'une absence de montant. Consultez les textes ou un juriste pour votre cas.
 
----
+L'amende n'est pas le seul coût. Un formulaire inutilisable au clavier ou un texte illisible font aussi perdre des demandes de contact.
 
-## Ce qu'il faut concrètement mettre en place
+## Que faut-il corriger en priorité sur votre site ?
 
-Pas besoin de tout refaire pour progresser. Les points qui pèsent le plus dans un audit RGAA :
+Vous n'avez pas besoin de tout refaire pour progresser. Sept points reviennent le plus souvent dans un audit RGAA :
 
-- **Textes alternatifs** sur toutes les images porteuses d'information (pas juste `alt=""` par défaut)
-- **Contraste des couleurs** suffisant entre texte et fond (ratio 4,5:1 minimum pour le texte courant)
-- **Navigation au clavier** complète, sans piège de focus, pour les visiteurs qui n'utilisent pas de souris
-- **Formulaires labellisés** : chaque champ associé à un `<label>` explicite, messages d'erreur clairs
-- **Structure sémantique** : hiérarchie de titres H1 → H2 → H3 cohérente, balises HTML utilisées pour leur sens (et non pour leur apparence)
-- **Vidéos sous-titrées** et lecteurs multimédias accessibles au clavier
-- **Déclaration d'accessibilité** publiée avec le taux de conformité et le plan d'action
+- les textes alternatifs sur toutes les images qui portent une information, et pas un `alt=""` mis par défaut ;
+- le contraste entre le texte et le fond, avec un ratio de 4,5:1 minimum pour le texte courant ;
+- la navigation au clavier, complète et sans piège de focus, pour les visiteurs qui n'utilisent pas de souris ;
+- les formulaires : chaque champ associé à un `<label>` explicite, et des messages d'erreur clairs ;
+- la structure : une hiérarchie de titres H1, H2, H3 cohérente, et des balises HTML utilisées pour leur sens, pas pour leur apparence ;
+- les vidéos sous-titrées et des lecteurs multimédias utilisables au clavier ;
+- la déclaration d'accessibilité, si vous y êtes soumis, publiée avec le taux de conformité et le plan d'actions.
 
----
+## Comment vérifier vous-même l'accessibilité de votre site ?
 
-## Comment vérifier votre site gratuitement
+Quatre vérifications gratuites donnent un premier état des lieux.
 
-1. **[WAVE](https://wave.webaim.org/)** — extension et outil en ligne qui liste les erreurs directement sur la page
-2. **Audit clavier manuel** — débranchez la souris et naviguez uniquement au clavier (Tab, Entrée) : tout ce qui est injoignable est un point de blocage
-3. **Contraste** — vérifiez vos couleurs de texte avec le [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
-4. **Lighthouse (Chrome DevTools)** — l'onglet « Accessibilité » donne un score et une liste priorisée de correctifs
+1. [WAVE](https://wave.webaim.org/) : une extension et un outil en ligne qui affichent les erreurs directement sur la page.
+2. Le test au clavier : débranchez la souris et parcourez le site avec les touches Tab et Entrée. Tout ce que vous ne pouvez pas atteindre est un point de blocage.
+3. Le contraste : contrôlez vos couleurs de texte avec le [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/).
+4. Lighthouse, dans Chrome DevTools : l'onglet « Accessibilité » donne un score et une liste de correctifs classés par priorité.
 
-Ces outils donnent un état des lieux rapide, mais ne remplacent pas un audit RGAA complet pour une déclaration de conformité officielle.
+Ces outils repèrent les problèmes courants. Ils ne remplacent pas un audit RGAA complet, qui reste nécessaire pour une déclaration de conformité officielle.
 
----
+## Pourquoi un widget d'accessibilité ne suffit-il pas ?
 
-## Pourquoi les sites à widgets tiers sont les plus exposés
+Parce qu'il ne corrige pas le code de la page. Les correctifs vendus comme des « overlays » sont des widgets JavaScript ajoutés en une ligne, souvent par-dessus un site WordPress ou Wix. Ils ne suffisent pas à obtenir une conformité RGAA réelle : ils masquent les problèmes sans les traiter à la source, et certains compliquent la navigation des personnes qui utilisent un lecteur d'écran.
 
-Les correctifs d'accessibilité vendus comme des « overlays » (widgets JavaScript ajoutés en une ligne de code, souvent en surcouche d'un site WordPress ou Wix) sont explicitement déconseillés par les associations d'usagers et ne suffisent pas à obtenir une conformité RGAA réelle : ils masquent les problèmes sans les corriger à la source, et certains aggravent même l'expérience des utilisateurs de lecteurs d'écran.
+Les sites codés sur mesure, en HTML sémantique, sans constructeur visuel ni thème surchargé, partent avec un avantage. La hiérarchie des titres, les formulaires et la navigation au clavier y sont prévus à la construction, pas ajoutés après coup. La même logique vaut pour la performance, comme nous l'expliquons dans notre guide des [Core Web Vitals](https://msd-media.com/blog/articles/core-web-vitals-guide-2026/) : un site propre à la base coûte moins cher à mettre en conformité qu'un site bâti sur des extensions empilées.
 
-C'est pourquoi les sites **codés sur mesure** (HTML sémantique, sans constructeur visuel ni thème surchargé) partent avec un avantage structurel : la hiérarchie de titres, les formulaires et la navigation clavier sont pensés dès la construction, pas ajoutés après coup en rustine. Notre article sur les [Core Web Vitals](https://msd-media.com/blog/articles/core-web-vitals-guide-2026/) détaille la même logique appliquée à la performance : un site propre à la base coûte moins cher à mettre en conformité qu'un site bâti sur des extensions empilées.
+## L'accessibilité sert-elle aussi votre référencement ?
 
----
+Oui, parce que les deux disciplines reposent sur les mêmes bases : une structure sémantique, des alternatives textuelles et une hiérarchie de titres claire. Ce que vous corrigez pour un lecteur d'écran aide aussi Google à comprendre la page. Un site accessible touche aussi un public plus large.
 
-## FAQ — Accessibilité web obligatoire
+Le moment le moins coûteux pour traiter ces points est celui où le site se construit. Si vous préparez une [création de site web à Annecy](https://msd-media.com/creation-site-web-annecy/) ou une [refonte](https://msd-media.com/refonte-site-web-annecy/), mettez l'accessibilité dans le cahier des charges dès le cadrage. Pour un état des lieux technique de votre site actuel, voyez notre page [audit SEO à Annecy](https://msd-media.com/audit-seo-annecy/).
 
-### Mon entreprise est-elle concernée par l'EAA ?
+## Questions fréquentes
 
-Oui si vous employez plus de 10 salariés ou réalisez plus de 2 millions d'euros de chiffre d'affaires, et particulièrement si vous exploitez un site e-commerce, une plateforme de réservation ou un service bancaire en ligne. Les micro-entreprises sous ces deux seuils sont exemptées.
+### Mon entreprise est-elle concernée par l'obligation d'accessibilité ?
+
+Oui si vous êtes un organisme public, un délégataire de service public ou une entreprise d'au moins 250 millions d'euros de chiffre d'affaires. Oui aussi si vous fournissez un service visé par la directive européenne applicable depuis le 28 juin 2025, comme la vente en ligne aux particuliers, sauf si vous êtes une microentreprise de moins de 10 salariés ne dépassant pas 2 millions d'euros de chiffre d'affaires ou de bilan.
+
+### Un site vitrine sans vente en ligne est-il concerné ?
+
+D'après les sources consultées, non : un site qui présente une activité sans commande ni paiement en ligne n'est pas un service de commerce électronique, et l'article 47 ne vise les entreprises qu'à partir de 250 millions d'euros de chiffre d'affaires. Les corrections d'accessibilité restent utiles : elles servent tous vos visiteurs et votre référencement.
 
 ### Quelle est l'amende si mon site n'est pas conforme ?
 
-Pour une entreprise soumise à l'EAA, la sanction peut atteindre 300 000 € ou 3 000 € par jour d'astreinte en cas de manquement persistant. Pour un manquement isolé au titre de l'EAA côté privé, l'amende peut atteindre 50 000 €.
+Les textes prévoient des sanctions, dont le montant dépend du texte applicable et de votre situation. Nous ne donnons pas de chiffre dans cet article, faute d'avoir pu en vérifier un sur une source officielle. Un juriste ou l'autorité de contrôle de votre secteur vous donnera le montant qui vous concerne.
 
 ### Dois-je refaire tout mon site pour être conforme ?
 
-Non. La conformité RGAA se construit par une déclaration d'accessibilité indiquant votre taux de conformité réel et un plan d'action pluriannuel — vous n'êtes pas tenu d'atteindre 100 % immédiatement, mais de démontrer une trajectoire d'amélioration continue et sincère.
+Non. Pour les organismes soumis à l'article 47, la démarche passe par une déclaration d'accessibilité qui indique l'état réel du site et par un schéma pluriannuel de trois ans au plus, avec un plan d'actions annuel. On vous demande un état des lieux sincère et des corrections planifiées.
 
 ### Quelle est la différence entre RGAA et WCAG ?
 
-WCAG (Web Content Accessibility Guidelines) est le standard international. Le RGAA 4.1 est sa déclinaison française officielle, qui traduit ces recommandations en 106 critères vérifiables et opposables, utilisés pour les audits et les déclarations de conformité en France.
+Les WCAG (Web Content Accessibility Guidelines) sont le standard international. Le RGAA en est la déclinaison française : sa version 4.1.2 traduit ces recommandations en 106 critères vérifiables, utilisés pour les audits et les déclarations de conformité en France.
 
 ### Comment savoir si mon site est accessible sans payer d'audit ?
 
-Testez-le avec WAVE (gratuit, en ligne), naviguez-y entièrement au clavier sans souris, et vérifiez le score de l'onglet Accessibilité dans Chrome DevTools (Lighthouse). Ces trois vérifications gratuites suffisent à repérer 70 à 80 % des problèmes courants, même si elles ne remplacent pas un audit RGAA officiel pour la déclaration de conformité.
+Testez-le avec WAVE, un outil gratuit en ligne, parcourez-le entièrement au clavier sans souris, et regardez le score de l'onglet Accessibilité de Lighthouse dans Chrome DevTools. Ces vérifications repèrent une bonne partie des problèmes courants. Elles ne remplacent pas un audit RGAA officiel pour la déclaration de conformité.
 
----
+## Sources
 
-## Conclusion : une obligation, mais aussi une opportunité
-
-L'accessibilité web n'est plus une case à cocher pour le secteur public : depuis juin 2025, elle concerne toute entreprise privée dépassant 10 salariés ou 2 M€ de CA, avec des sanctions qui montent jusqu'à 300 000 €. Au-delà de la contrainte légale, un site accessible touche aussi un public plus large — en France, 12 millions de personnes vivent avec un handicap — et améliore mécaniquement le SEO, puisque les deux disciplines partagent les mêmes fondamentaux (structure sémantique, alternatives textuelles, hiérarchie claire).
-
-**Envie de savoir où en est votre site ?** [Demandez un audit gratuit](https://msd-media.com/audit-seo-annecy/) : nous vérifions vos points de blocage RGAA prioritaires en même temps que votre SEO technique.
+- [Champ d'application de l'obligation d'accessibilité numérique](https://accessibilite.numerique.gouv.fr/obligations/champ-application/), accessibilite.numerique.gouv.fr
+- [Déclaration d'accessibilité](https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/), accessibilite.numerique.gouv.fr
+- [Schéma pluriannuel](https://accessibilite.numerique.gouv.fr/obligations/schema-pluriannuel/), accessibilite.numerique.gouv.fr
+- [Mentions et pages obligatoires](https://accessibilite.numerique.gouv.fr/obligations/mentions-et-pages-obligatoires/), accessibilite.numerique.gouv.fr
+- [RGAA : introduction à la méthode technique](https://accessibilite.numerique.gouv.fr/methode/introduction/), accessibilite.numerique.gouv.fr
+- [E-commerce et accessibilité numérique : ce qui change à partir de juin 2025](https://www.fevad.com/e-commerce-et-accessibilite-numerique-ce-qui-change-a-partir-de-juin-2025/), FEVAD

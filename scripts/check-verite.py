@@ -31,7 +31,9 @@ SITE = 'https://msd-media.com'
 
 PRICE_PAGES = {'/tarifs/', '/en/pricing/', '/tarifs/msd-care/', '/en/pricing/msd-care/'}
 # Pages où un montant en euros n'est pas un prix MSD (indemnité légale, fourchettes de formulaire).
-EURO_OK = {'/terms/cgv.html', '/en/legal/terms-of-sale.html', '/affiliation/', '/en/referral-program/'}
+EURO_OK = {'/terms/cgv.html', '/en/legal/terms-of-sale.html', '/affiliation/', '/en/referral-program/',
+           # Comparatif d'agences (décision de Maxens du 2026-12-01) : les montants sont les prix publics des autres agences.
+           '/blog/articles/meilleures-agences-landing-page/', 'blog/sources/meilleures-agences-landing-page.md'}
 
 MSD_PRICE = re.compile(r'\b(1[\s  ]?990|3[\s  ]?990|490)[\s  ]?(€|euros?)|€[\s  ]?(1,990|3,990|490)\b', re.I)
 EURO = re.compile(r'\d[\d\s  .,]*[\s  ]?(€|euros?)|€[\s  ]?\d', re.I)

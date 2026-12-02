@@ -141,7 +141,7 @@ Non. L'article R4127-225 interdit toute publicité au profit d'un tiers ou d'une
 
 ## Sources
 
-- [Communication professionnelle des chirurgiens-dentistes : recommandations et explicitations, version du 19 juin 2026](https://ordre-chirurgiens-dentistes.fr/download/109355) — Conseil national de l'Ordre des chirurgiens-dentistes
-- [Communication professionnelle des chirurgiens-dentistes](https://www.ordre-chirurgiens-dentistes.fr/pour-le-chirurgien-dentiste/communication-professionnelle-des-chirurgiens-dentistes/) — Ordre national des chirurgiens-dentistes
-- [Code de déontologie des chirurgiens-dentistes](https://ordre-chirurgiens-dentistes.fr/download/56606) — Ordre national des chirurgiens-dentistes
-- [Fin de l'interdiction de la publicité pour les chirurgiens-dentistes](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/fin-interdiction-publicite-chirurgien-dentiste) — MACSF
+- [Communication professionnelle des chirurgiens-dentistes : recommandations et explicitations, version du 19 juin 2026](https://ordre-chirurgiens-dentistes.fr/download/109355), Conseil national de l'Ordre des chirurgiens-dentistes
+- [Communication professionnelle des chirurgiens-dentistes](https://www.ordre-chirurgiens-dentistes.fr/pour-le-chirurgien-dentiste/communication-professionnelle-des-chirurgiens-dentistes/), Ordre national des chirurgiens-dentistes
+- [Code de déontologie des chirurgiens-dentistes](https://ordre-chirurgiens-dentistes.fr/download/56606), Ordre national des chirurgiens-dentistes
+- [Fin de l'interdiction de la publicité pour les chirurgiens-dentistes](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/fin-interdiction-publicite-chirurgien-dentiste), MACSF

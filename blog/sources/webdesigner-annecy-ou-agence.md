@@ -105,7 +105,7 @@ Sur le prix, comparez des devis qui couvrent le même périmètre. Un devis moin
 MSD Media est une agence web fondée à Annecy en juin 2025 par Maxens Soldan. Voici nos réponses aux questions ci-dessus, telles qu'elles figurent sur nos pages.
 
 - **Interlocuteur et lieu** : l'agence est basée au 6 rue Paul Guiton, à Annecy. Le rendez-vous de cadrage dure une heure, en visio.
-- **Délai** : une première version en 7 jours et la version finale en 21 jours, en quatre étapes (brief et lancement, UX/UI, développement, livraison et ajustements). Le compteur démarre au brief validé, et le délai suppose que vous validiez la maquette et fournissiez vos contenus.
+- **Délai** : une première version en 7 jours et la version finale en 21 jours, en quatre étapes (brief et lancement, UX/UI, développement, livraison et ajustements). Le délai est indicatif : il court à compter de la réception de vos éléments, et suppose que vous validiez la maquette.
 - **Référencement** : le SEO technique est intégré dès la construction, avec un travail de référencement local.
 - **Technique** : des sites sur mesure, sans CMS lourd de type WordPress.
 - **Propriété** : vous restez propriétaire du domaine. Le site vous appartient, sans abonnement obligatoire, et le code est standard : vous pouvez confier la suite à qui vous voulez.

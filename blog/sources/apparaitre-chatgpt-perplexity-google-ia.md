@@ -11,11 +11,11 @@ updated: "2026-11-17"
 ---
 ## Réponse courte
 
-Pour apparaître dans ChatGPT en 2026, une entreprise doit être identifiable de façon cohérente sur le web (même nom, même activité, partout), citée par des sources tierces que le modèle reconnaît comme fiables (presse, annuaires sectoriels, Wikidata), et publier du contenu structuré qui répond directement aux questions plutôt que de tourner autour. ChatGPT ne "cherche" pas votre entreprise au moment de la requête : la plupart du temps il rappelle ce qu'il a appris pendant son entraînement, ou ce que son module de navigation web trouve rapidement — dans les deux cas, la cohérence et la clarté comptent plus que l'optimisation technique pure.
+Pour apparaître dans ChatGPT en 2026, une entreprise doit être identifiable de façon cohérente sur le web (même nom, même activité, partout), citée par des sources tierces que le modèle reconnaît comme fiables (presse, annuaires sectoriels, Wikidata), et publier du contenu structuré qui répond directement aux questions plutôt que de tourner autour. ChatGPT ne "cherche" pas votre entreprise au moment de la requête : la plupart du temps il rappelle ce qu'il a appris pendant son entraînement, ou ce que son module de navigation web trouve rapidement. Dans les deux cas, la cohérence et la clarté comptent plus que l'optimisation technique pure.
 
-!!update **Mise à jour — octobre 2026.** Les AI Overviews et l'AI Mode de Google sont disponibles en France depuis le 22 juillet 2026, sur ordinateur, mobile et dans l'application Google. Deux chiffres à garder en tête pour la suite : là où l'IA s'affiche, le clic sur le premier résultat chute jusqu'à **−58 %** ; mais **87 % des sources citées par l'IA ne figurent pas dans le top 10 classique** ([Semjuice](https://www.semjuice.com/preparer-sa-rentree-seo-2026-les-15-chantiers-a-lancer-avant-septembre/), [NEWP](https://www.newp.fr/actualites/referencement/ia-optimization/google-ai-overviews-france/)). Autrement dit : être cité ne demande pas d'être premier — c'est une bonne nouvelle pour les sites jeunes, et ça change l'ordre des priorités.
+!!update **Mise à jour d'octobre 2026.** Les AI Overviews et l'AI Mode de Google sont disponibles en France depuis le 22 juillet 2026, sur ordinateur, mobile et dans l'application Google. Deux chiffres à garder en tête pour la suite : là où l'IA s'affiche, le clic sur le premier résultat chute jusqu'à **−58 %** ; mais **87 % des sources citées par l'IA ne figurent pas dans le top 10 classique** ([Semjuice](https://www.semjuice.com/preparer-sa-rentree-seo-2026-les-15-chantiers-a-lancer-avant-septembre/), [NEWP](https://www.newp.fr/actualites/referencement/ia-optimization/google-ai-overviews-france/)). Autrement dit, être cité ne demande pas d'être premier. C'est une bonne nouvelle pour les sites jeunes, et cela change l'ordre des priorités.
 
-Cette réponse vaut aussi, avec des nuances, pour Perplexity et Google AI Overviews — on détaille plus bas ce qui change d'un moteur à l'autre.
+Cette réponse vaut aussi, avec des nuances, pour Perplexity et Google AI Overviews. Nous détaillons plus bas ce qui change d'un moteur à l'autre.
 
 ---
 
@@ -23,17 +23,17 @@ Cette réponse vaut aussi, avec des nuances, pour Perplexity et Google AI Overvi
 
 ### La logique : cohérence et crédibilité, pas mots-clés
 
-ChatGPT et les autres moteurs IA ne crawlent pas le web en temps réel pour chaque question posée (sauf activation explicite de la recherche web). Le modèle a été entraîné sur des milliards de textes, et il restitue les entités qui apparaissent de façon **cohérente, répétée et crédible** dans ces données, ou dans les sources que son module de navigation consulte quand il en a un.
+ChatGPT et les autres moteurs IA ne crawlent pas le web en temps réel pour chaque question posée (sauf activation explicite de la recherche web). Le modèle a été entraîné sur des milliards de textes, et il restitue les entités qui apparaissent de façon cohérente, répétée et crédible dans ces données, ou dans les sources que son module de navigation consulte quand il en a un.
 
-Un prestataire mentionné de façon identique sur 40 sources différentes (blog, presse, annuaires, avis, LinkedIn) sera cité avant celui qui a un site soigné mais aucune trace ailleurs sur le web — même si le site en question est objectivement mieux conçu.
+Un prestataire mentionné de façon identique sur 40 sources différentes (blog, presse, annuaires, avis, LinkedIn) sera cité avant celui qui a un site soigné mais aucune trace ailleurs sur le web, même si le site en question est objectivement mieux conçu.
 
 ### Les 3 facteurs qui pèsent le plus
 
 | Facteur | Ce que ça veut dire concrètement | Poids estimé |
 |---------|-------------|--------------|
-| **Cohérence de l'entité** | Même nom, même adresse, même description partout où l'entreprise est mentionnée | Très élevé |
-| **Autorité des sources qui citent l'entreprise** | Presse, Wikipedia/Wikidata, sites sectoriels reconnus | Élevé |
-| **Structure du contenu propre** | Réponses directes, données chiffrées, FAQ explicite | Moyen-élevé |
+| Cohérence de l'entité | Même nom, même adresse, même description partout où l'entreprise est mentionnée | Très élevé |
+| Autorité des sources qui citent l'entreprise | Presse, Wikipedia/Wikidata, sites sectoriels reconnus | Élevé |
+| Structure du contenu propre | Réponses directes, données chiffrées, FAQ explicite | Moyen-élevé |
 
 ---
 
@@ -43,9 +43,9 @@ Un prestataire mentionné de façon identique sur 40 sources différentes (blog,
 
 ### 1. Créer une fiche Wikipedia ou Wikidata
 
-Wikipedia est l'une des sources les plus citées par les LLMs. Une page Wikipedia sur l'entreprise — même courte — augmente la probabilité d'être cité. Wikidata (la base de données structurées liée à Wikipedia) est encore plus directement exploitée par les moteurs.
+Wikipedia est l'une des sources les plus citées par les LLMs. Une page Wikipedia sur l'entreprise, même courte, augmente la probabilité d'être cité. Wikidata (la base de données structurées liée à Wikipedia) est encore plus directement exploitée par les moteurs.
 
-**Comment faire :** vérifier les critères de notoriété Wikipedia (couverture presse, sources indépendantes). Si c'est le cas, créer la page ou passer par un rédacteur Wikipedia expérimenté.
+Comment faire : vérifier les critères de notoriété Wikipedia (couverture presse, sources indépendantes). Si c'est le cas, créer la page ou passer par un rédacteur Wikipedia expérimenté.
 
 ### 2. Multiplier les mentions sur des sources tierces de qualité
 
@@ -57,7 +57,7 @@ Les IA citent des entités présentes sur des sources qu'elles reconnaissent com
 - Podcasts et interviews retranscrits
 - Associations professionnelles
 
-**Action :** identifier 10 sources à fort trafic dans le secteur et les contacter pour une mention, un article invité ou une interview.
+Action : identifier 10 sources à fort trafic dans le secteur et les contacter pour une mention, un article invité ou une interview.
 
 ### 3. Optimiser sa fiche Google Business Profile
 
@@ -75,11 +75,11 @@ Checklist GBP pour les IA :
 
 Les IA extraient des réponses depuis du contenu bien structuré :
 
-- **FAQ explicites** avec question et réponse directe
-- **Tableaux comparatifs** avec données chiffrées
-- **Listes numérotées** de conseils ou d'étapes
-- **Définitions claires** dès le premier paragraphe
-- **Statistiques sourcées et datées**
+- FAQ explicites avec question et réponse directe
+- Tableaux comparatifs avec données chiffrées
+- Listes numérotées de conseils ou d'étapes
+- Définitions claires dès le premier paragraphe
+- Statistiques sourcées et datées
 
 Un article qui commence par "MSD Media est une agence web fondée en juin 2025 à Annecy, spécialisée en landing pages et sites sur mesure" est plus facilement citable qu'un texte qui tourne autour du sujet sur trois paragraphes avant d'y arriver.
 
@@ -97,11 +97,11 @@ Schemas prioritaires :
 
 Certains annuaires sont massivement utilisés comme sources par les LLMs :
 
-- **Crunchbase** — pour les entreprises tech/startup
-- **LinkedIn Company** — premier niveau de crédibilité
-- **Trustpilot** — avis et réputation
-- **Clutch / G2** — pour les agences digitales
-- **Pages Jaunes / Kompass** — pour les requêtes locales françaises
+- Crunchbase, pour les entreprises tech/startup
+- LinkedIn Company, premier niveau de crédibilité
+- Trustpilot, pour les avis et réputation
+- Clutch / G2, pour les agences digitales
+- Pages Jaunes / Kompass, pour les requêtes locales françaises
 
 ### 7. Utiliser le fichier llms.txt
 
@@ -113,30 +113,30 @@ Un standard émergent : le fichier `/llms.txt` à la racine du site. Il indique 
 
 ## Ce que la méthode donne sur notre propre site
 
-La plupart des guides sur le sujet vous expliquent quoi faire. Aucun ne publie ses résultats. Nous avons appliqué la totalité du manuel sur ce site, et voici ce que la mesure donne — Search Console et analytics à l'appui, sur les 365 derniers jours.
+La plupart des guides sur le sujet vous expliquent quoi faire. Aucun ne publie ses résultats. Nous avons appliqué la totalité du manuel sur ce site, et voici ce que la mesure donne, Search Console et analytics à l'appui, sur les 365 derniers jours.
 
-**Ce qui a été mis en place, et qui est vérifiable publiquement :**
+Ce qui a été mis en place, et qui est vérifiable publiquement :
 
 - Un fichier `llms.txt` et un `llms-full.txt` complets, listant l'entité, les services, la zone géographique et les références
-- Tous les crawlers IA explicitement autorisés dans le `robots.txt` — GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, Applebot-Extended. Testé avec chacun de ces user-agents : réponse 200
+- Tous les crawlers IA explicitement autorisés dans le `robots.txt` : GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, Applebot-Extended. Testé avec chacun de ces user-agents : réponse 200
 - 344 blocs de données structurées JSON-LD, zéro invalide, avec `Organization`, `Person`, `FAQPage` et `sameAs` cohérents
 - Une entité unifiée : une seule adresse, un seul nom, les mêmes coordonnées partout
 - Deux mentions presse indépendantes : [Le Dauphiné Libéré](https://msd-media.com/blog/articles/msd-media-presse-le-dauphine/) et Polytech Annecy-Chambéry
-- Un rendu entièrement lisible sans JavaScript — 1 431 mots visibles côté serveur sur la page d'accueil
+- Un rendu entièrement lisible sans JavaScript : 1 431 mots visibles côté serveur sur la page d'accueil
 
-**Le résultat mesuré :**
+Le résultat mesuré :
 
 | Indicateur | Valeur sur 365 jours |
 |---|---|
-| Sessions venues de ChatGPT | **2** |
-| Sessions venues de Perplexity, Claude, Gemini ou Copilot | **0** |
+| Sessions venues de ChatGPT | 2 |
+| Sessions venues de Perplexity, Claude, Gemini ou Copilot | 0 |
 | Impressions Google sur cet article | 214 |
-| Clics sur cet article | **0** |
-| Résultats enrichis déclenchés (rapport Search Console) | **aucun** |
+| Clics sur cet article | 0 |
+| Résultats enrichis déclenchés (rapport Search Console) | aucun |
 
-Deux visites en un an. Voilà ce que rapporte un socle technique GEO irréprochable quand il est seul.
+Deux visites en un an. Voilà ce que rapporte un socle technique GEO complet quand il est seul.
 
-Ce n'est pas un aveu d'échec, c'est le point que personne ne dit clairement : **la partie technique du GEO est une condition nécessaire, pas suffisante**. Elle vous rend lisible par les modèles. Elle ne vous rend pas citable. Ce qui décide, c'est ce que le reste du web dit de vous — et ça, aucun fichier posé sur votre serveur ne le fabrique.
+Ce résultat montre un point rarement dit clairement : **la partie technique du GEO est une condition nécessaire, pas suffisante**. Elle vous rend lisible par les modèles. Elle ne vous rend pas citable. Ce qui décide, c'est ce que le reste du web dit de vous, et aucun fichier posé sur votre serveur ne le fabrique.
 
 ---
 
@@ -157,11 +157,11 @@ Le test le plus rapide : demandez à ChatGPT de citer les meilleures entreprises
 
 ## Ce qui change entre ChatGPT, Perplexity et Google AI Overviews
 
-**ChatGPT** cite principalement à partir de ses données d'entraînement, sauf activation de la recherche web (OAI-SearchBot) — l'effet d'une nouvelle mention met donc plusieurs mois à se refléter sans navigation active.
+**ChatGPT** cite principalement à partir de ses données d'entraînement, sauf activation de la recherche web (OAI-SearchBot). L'effet d'une nouvelle mention met donc plusieurs mois à se refléter sans navigation active.
 
-**Perplexity** indexe le web en quasi temps réel : une entreprise peut y apparaître beaucoup plus vite qu'dans ChatGPT, à condition que ses sources soient effectivement crawlées et non bloquées par robots.txt.
+**Perplexity** indexe le web en quasi temps réel : une entreprise peut y apparaître beaucoup plus vite que dans ChatGPT, à condition que ses sources soient effectivement crawlées et non bloquées par robots.txt.
 
-**Google AI Overviews** s'appuie sur l'infrastructure de recherche classique de Google (indexation, autorité de domaine, données structurées, Google Business Profile) — c'est le moteur le plus proche du SEO traditionnel des trois.
+**Google AI Overviews** s'appuie sur l'infrastructure de recherche classique de Google (indexation, autorité de domaine, données structurées, Google Business Profile). C'est le moteur le plus proche du SEO traditionnel des trois.
 
 **Google AI Mode**, disponible en France depuis le 22 juillet 2026, transforme la recherche en conversation : l'utilisateur affine sa question par échanges successifs. Il s'appuie sur le même index que les AI Overviews, donc sur les mêmes leviers : un site bien indexé, des réponses directes et une entité clairement identifiée.
 
@@ -191,11 +191,11 @@ ChatGPT avec navigation web active peut citer une entreprise en quelques semaine
 
 ### Comment apparaître dans Perplexity ?
 
-Perplexity indexe le web en temps réel, donc plus vite que ChatGPT — à condition que le site ne bloque pas les crawlers IA dans son robots.txt et que le contenu soit structuré pour l'extraction (réponse directe, données chiffrées, FAQ).
+Perplexity indexe le web en temps réel, donc plus vite que ChatGPT, à condition que le site ne bloque pas les crawlers IA dans son robots.txt et que le contenu soit structuré pour l'extraction (réponse directe, données chiffrées, FAQ).
 
 ### Google AI Overviews peut-il nuire à mon trafic ?
 
-En partie. Les AI Overviews captent des clics sur les requêtes informationnelles. Les requêtes à intention commerciale ("agence web à Strasbourg prix") continuent de générer des clics vers les sites — et être cité dans l'AI Overview sur ces requêtes-là est un avantage, pas un risque.
+En partie. Les AI Overviews captent des clics sur les requêtes informationnelles. Les requêtes à intention commerciale ("agence web à Strasbourg prix") continuent de générer des clics vers les sites. Sur ces requêtes-là, être cité dans l'AI Overview est un avantage, pas un risque.
 
 ### Comment savoir si mon site est cité par ChatGPT ou Perplexity ?
 

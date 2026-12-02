@@ -1,196 +1,122 @@
 ---
 status: "published"
-title: "Prix d'un Site Web à Annecy : Tarifs Réels 2026"
+title: "Combien coûte un site web à Annecy ? Les prix en 2026"
+seoTitle: "Prix d'un site web à Annecy en 2026 : tarifs par projet"
 date: "2026-02-08"
-description: "Ce que coûte réellement un site internet à Annecy selon le type de projet, qui pratique quels tarifs, et comment éviter les mauvaises surprises."
+description: "Prix d'un site web à Annecy en 2026 : 2 500 à 4 500 € pour un site vitrine, 1 500 à 3 500 € pour une landing page, et les coûts récurrents à prévoir."
 image: "https://www.campingsannecy.com/wp-content/uploads/2025/05/vieille-ville-annecy-2-edited.jpg"
 tags: ["site web", "Annecy", "tarifs", "prix", "agence web"]
 slug: "combien-coute-site-web-annecy-2026"
 keyword: "site web Annecy"
-updated: "2026-10-11"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-À Annecy, un site web professionnel coûte souvent entre 2 500 € et 4 500 € pour un site vitrine sérieux, et entre 1 500 € et 3 500 € pour une landing page bien construite. Le prix varie selon le nombre de pages, le niveau de design, le SEO local, le copywriting et la maintenance. Le vrai sujet n'est pas de payer le moins cher, mais d'éviter un site qui ne rapporte rien.
+À Annecy, un site vitrine professionnel coûte le plus souvent entre 2 500 et 4 500 €, et une landing page entre 1 500 et 3 500 €. Une agence facture de 3 000 à 15 000 € selon le projet, un freelance de 1 500 à 6 000 €. Le prix dépend du nombre de pages, du design, du référencement local, de la rédaction des textes et de la maintenance. Ajoutez les coûts récurrents : hébergement, nom de domaine, maintenance. Comparez les devis sur ce qu'ils incluent, pas seulement sur leur total.
 
-!!update **Mise à jour — septembre 2026.** Les repères nationaux permettent de situer un devis annécien. Un site vitrine professionnel coûte entre 800 et 3 000 € chez un freelance, sur la base d'un taux journalier de 300 à 600 €, et entre 3 000 et 8 000 € chez une agence qui intègre le SEO dès la conception ; l'hébergement et la maintenance ajoutent 35 à 500 € par mois ([iPaoo, 2026](https://www.ipaoo.fr/blog/prix-site-vitrine-2026/)). À Annecy, les tarifs se situent dans ces fourchettes, avec une prime fréquente sur les projets liés au tourisme et à l'hôtellerie.
+!!update **Mise à jour de septembre 2026.** Les repères nationaux permettent de situer un devis annécien. Un site vitrine professionnel coûte entre 800 et 3 000 € chez un freelance, sur la base d'un taux journalier de 300 à 600 €, et entre 3 000 et 8 000 € chez une agence qui intègre le SEO dès la conception ; l'hébergement et la maintenance ajoutent 35 à 500 € par mois ([iPaoo, 2026](https://www.ipaoo.fr/blog/prix-site-vitrine-2026/)). À Annecy, les tarifs se situent dans ces fourchettes, avec une prime fréquente sur les projets liés au tourisme et à l'hôtellerie.
 
-Vous voulez créer un site web à Annecy ?  
-Vous vous demandez combien ça coûte vraiment ?
+## Combien coûte un site vitrine ou une landing page à Annecy ?
 
-Entre l'agence qui vous vend du rêve à 10 000€ et le freelance à 800€ sur Fiverr, difficile de s'y retrouver.
+Comptez 2 500 à 4 500 € pour un site vitrine et 1 500 à 3 500 € pour une landing page. Les deux ne répondent pas au même besoin.
 
-Voici les **vrais tarifs** pratiqués à Annecy en 2026.  
-Sans bullshit. Sans frais cachés.
+| Type de site | Fourchette à Annecy | Prix moyen | Ce que c'est | Pour qui |
+|---|---|---|---|---|
+| Site vitrine | 2 500 à 4 500 € | Autour de 3 500 € | 5 à 8 pages, un design professionnel, un formulaire de contact | Artisan ou commerçant local, profession libérale (avocat, architecte, médecin), TPE qui veut être visible sur Google |
+| Landing page | 1 500 à 3 500 € | Autour de 2 000 € | Une seule page, un seul objectif : obtenir une demande | Lancement d'une offre, recherche de contacts qualifiés, test d'un concept avant un site plus large |
 
----
+Le site vitrine présente toute votre activité. La landing page se concentre sur une offre et pousse le visiteur vers une seule action. Notre article sur [le prix d'une landing page en France](https://msd-media.com/blog/articles/combien-coute-landing-page-france-2026/) détaille ce second cas.
 
-## Les 2 types de sites et leurs prix réels
+## Agence, freelance ou outil en ligne : quels écarts de prix ?
 
-### Le site vitrine : 2 500€ - 4 500€
+Une agence annécienne facture 3 000 à 15 000 €, un freelance local 1 500 à 6 000 €, et un outil comme Wix ou Squarespace revient à 150 à 600 € par an, plus votre temps.
 
-C'est le site classique pour présenter votre activité.  
-5-8 pages. Design pro. Formulaire de contact.
+| Option | Prix | Ce que vous y gagnez | Ce que vous y perdez |
+|---|---|---|---|
+| Agence à Annecy | 3 000 à 15 000 € | Une équipe complète (design, développement, SEO), un cadre et une maintenance, des délais tenus | Un prix plus élevé, parfois moins de souplesse |
+| Freelance local | 1 500 à 6 000 € | Des tarifs plus abordables, une relation directe, de la réactivité | Des compétences souvent limitées à un domaine, une disponibilité variable, peu d'engagements écrits |
+| Outil en ligne (Wix, Squarespace) | 150 à 600 € par an, plus votre temps | Un budget minimal, une autonomie totale | Un long apprentissage, un résultat souvent amateur, un SEO limité |
 
-**Prix moyen à Annecy : 3 500€**
+Avant de choisir l'outil en ligne, faites un calcul. Si vous y passez 40 heures et que votre temps vaut 50 € de l'heure, le site vous coûte en réalité 2 000 €, plus l'abonnement. À ce prix, un professionnel devient une option sérieuse.
 
-C'est suffisant si vous êtes :
-- Artisan ou commerçant local
-- Profession libérale (avocat, architecte, médecin)
-- TPE qui veut juste être visible sur Google
+## Quels coûts récurrents faut-il prévoir après la création ?
 
-**Chez MSD Media :** première version en 7 jours, version finale en 21 jours. Nos prix sont publiés sur [la page tarifs](https://msd-media.com/tarifs/).
+Prévoyez l'hébergement, le nom de domaine et la maintenance chaque année, et un budget de référencement local si vous voulez gagner en visibilité.
 
----
+| Poste | Coût sur le marché |
+|---|---|
+| Hébergement | 60 à 600 € par an |
+| Nom de domaine | 12 à 50 € par an |
+| Maintenance | 300 à 2 400 € par an |
+| SEO local à Annecy | 500 à 2 000 € par mois |
 
-### La landing page : 1 500€ - 3 500€
+Demandez à chaque prestataire ce qui est compris dans son prix et ce qui sera facturé ensuite. Chez MSD Media, la maintenance s'appelle [MSD Care](https://msd-media.com/tarifs/msd-care/). C'est une formule mensuelle en option, qui couvre notamment l'hébergement géré, la surveillance et les sauvegardes.
 
-Une seule page. Un seul objectif : convertir.
+## Qu'est-ce qui fait varier le prix d'un site web ?
 
-**Prix moyen à Annecy : 2 000€**
+Quatre choses : les fonctionnalités, le design, le référencement local et les textes.
 
-Parfaite si vous voulez :
-- Lancer une nouvelle offre rapidement
-- Générer des leads qualifiés
-- Tester un concept avant de créer un gros site
+La complexité technique d'abord. Plus vous demandez de fonctionnalités, plus le prix monte. Une page de contact et un système de réservation en ligne ne représentent pas le même travail.
 
-**Chez MSD Media :** première version en 7 jours, version finale en 21 jours, optimisée pour la conversion, pas juste pour faire joli. Prix sur [la page tarifs](https://msd-media.com/tarifs/).
+Le design ensuite. Partir d'un modèle ne coûte rien. Un design conçu pour votre marque ajoute 1 500 à 3 000 € au devis.
 
----
+Le référencement local. Sans lui, votre site reste invisible pour les personnes qui cherchent votre métier à Annecy. Or une recherche locale débouche souvent sur un appel ou une visite dans la journée. Un site que personne ne trouve est une dépense sans retour.
 
-## Agence vs Freelance vs DIY : le vrai du faux
+Les textes enfin. De beaux visuels aident, mais ce sont les textes qui décident le visiteur à vous contacter. Un rédacteur professionnel ajoute 500 à 1 500 € au budget.
 
-### L'agence à Annecy
-**Prix : 3 000€ - 15 000€**
+## En combien de temps un site web est-il rentabilisé ?
 
-✅ Équipe complète (design, dev, SEO)  
-✅ Garanties et maintenance  
-✅ Respect des délais
+Souvent avec quelques clients, selon votre panier moyen. Voici le calcul pour un site vitrine à 3 000 €, un budget d'exemple pris dans la fourchette du marché. Refaites-le avec votre devis réel.
 
-❌ Prix plus élevé  
-❌ Moins de flexibilité parfois
+| Votre activité | Prestation moyenne | Clients nécessaires | Rythme |
+|---|---|---|---|
+| Artisan à Annecy | 800 € | 4 nouveaux clients en un an | Un client par trimestre venu du site |
+| Coach ou consultant | 1 500 € | 2 nouveaux clients | Un client tous les six mois |
 
----
+Ce calcul ne compte que le chiffre d'affaires. Reprenez-le avec votre marge pour obtenir un seuil plus prudent.
 
-### Le freelance local
-**Prix : 1 500€ - 6 000€**
+## Quelles erreurs font payer plus cher ?
 
-✅ Tarifs abordables  
-✅ Relation directe  
-✅ Réactif
+Trois erreurs alourdissent la facture après coup.
 
-❌ Compétences limitées à un domaine  
-❌ Disponibilité variable  
-❌ Peu de garanties
+Choisir le devis le moins cher. Un site à 800 € peut coûter bien davantage au final, entre les bugs, une refonte et le temps perdu.
 
----
+Négliger le référencement local. Sans lui, vous n'apparaissez pas sur Google quand un Annécien cherche votre métier, et le site ne sert qu'à ceux qui vous connaissent déjà.
 
-### Les solutions DIY (Wix, Squarespace)
-**Prix : 150€ - 600€/an + votre temps**
+Oublier la maintenance. Un site qui n'est plus entretenu finit par perdre des positions dans Google, et il devient vulnérable aux attaques.
 
-✅ Budget minimal  
-✅ Autonomie totale
+## Et chez MSD Media ?
 
-❌ 40h d'apprentissage minimum  
-❌ Résultat souvent amateur  
-❌ SEO limité
+MSD Media est une agence web basée à Annecy. Pour un site vitrine comme pour une landing page, vous recevez une première version en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments. Les ajustements sont inclus jusqu'à votre validation. Un site vitrine est livré avec un CMS pour gérer vos textes et vos images vous-même.
 
-**Calcul simple :**  
-Si votre temps vaut 50€/h et que vous passez 40h sur votre site DIY, il vous coûte en réalité 2 000€ + l'abonnement.
+Nos prix sont publiés sur [la page tarifs](https://msd-media.com/tarifs/), et la page [création de site web à Annecy](https://msd-media.com/creation-site-web-annecy/) décrit les étapes d'un projet. Pour un devis adapté à votre activité, [réservez un appel](https://msd-media.com/reserver-un-appel/) en visio.
 
-Autant investir dans du pro dès le départ.
+## Questions fréquentes
 
----
+### Combien coûte un site vitrine à Annecy ?
 
-## Les coûts cachés (à anticiper)
+Entre 2 500 et 4 500 € pour un site de 5 à 8 pages avec un design professionnel et un formulaire de contact, soit environ 3 500 € en moyenne. Le prix monte avec le nombre de fonctionnalités, un design conçu pour votre marque et la rédaction des textes par un professionnel.
 
-Au-delà du prix de création, il y a les coûts récurrents :
+### Quel est le prix d'une landing page à Annecy ?
 
-**Hébergement :** 60€ - 600€/an  
-**Nom de domaine :** 12€ - 50€/an  
-**Maintenance :** 300€ - 2 400€/an  
-**SEO local Annecy :** 500€ - 2 000€/mois (si vous voulez être visible)
+Entre 1 500 et 3 500 €, avec un prix moyen autour de 2 000 €. Une landing page tient en une seule page et vise un seul objectif. Elle convient pour lancer une offre, obtenir des contacts qualifiés ou tester un concept avant de créer un site plus large.
 
-**Chez MSD Media :**  
-un site codé sur mesure s'héberge pour presque rien si vous préférez le gérer vous-même. Pour tout déléguer (hébergement, sauvegardes, petites modifications, suivi SEO), la maintenance passe par [MSD Care](https://msd-media.com/tarifs/#msd-care), une formule mensuelle en option.
+### Vaut-il mieux une agence ou un freelance pour créer un site à Annecy ?
 
----
+Une agence coûte 3 000 à 15 000 € et réunit le design, le développement et le SEO, avec une maintenance. Un freelance coûte 1 500 à 6 000 €, avec une relation directe mais des compétences souvent limitées à un domaine et une disponibilité variable. Le choix dépend de ce que le site doit rapporter et de ce que vous pouvez gérer vous-même.
 
-## Ce qui fait vraiment varier le prix
+### Peut-on créer son site soi-même avec Wix ou Squarespace ?
 
-### 1. La complexité technique
-Plus vous voulez de fonctionnalités, plus ça coûte.  
-Une page de contact ≠ un système de réservation en ligne.
+Oui, pour 150 à 600 € par an. Comptez aussi votre temps : 40 heures à 50 € de l'heure, par exemple, représentent 2 000 €. Le résultat est souvent moins professionnel et le référencement plus limité qu'avec un site réalisé par un prestataire.
 
-### 2. Le design sur-mesure
-Un template coûte 0€.  
-Un design pensé pour votre marque : +1 500€ - 3 000€.
+### Quels sont les coûts annuels d'un site web ?
 
-Mais il convertit 30% mieux.  
-Faites le calcul.
+Prévoyez 60 à 600 € par an pour l'hébergement, 12 à 50 € pour le nom de domaine et 300 à 2 400 € pour la maintenance. Si vous confiez votre référencement local à un prestataire, ajoutez 500 à 2 000 € par mois.
 
-### 3. Le référencement SEO local
-Sans SEO, votre site est invisible.  
-Une recherche locale débouche souvent sur un appel ou une visite dans la journée.
+### En combien de temps un site web est-il rentabilisé ?
 
-Un site pas référencé = de l'argent jeté.
+Cela dépend de votre panier moyen. Pour un site à 3 000 €, un artisan dont la prestation moyenne est de 800 € a besoin de 4 nouveaux clients, soit un par trimestre sur un an. Un consultant à 1 500 € la prestation en a besoin de 2.
 
-### 4. Le copywriting
-Des beaux visuels, c'est bien.  
-Des textes qui vendent, c'est mieux.
+## Sources
 
-Un copywriter pro : +500€ - 1 500€  
-Mais votre taux de conversion monte de 25-50%.
-
----
-
-## Le vrai ROI d'un site web à Annecy
-
-**Exemple de calcul, avec un site vitrine à 3 000 €** (budget illustratif dans la fourchette du marché ; refaites le calcul avec votre devis réel)
-
-**Si vous êtes artisan à Annecy :**  
-Panier moyen : 800€  
-Il vous faut 4 nouveaux clients en 1 an pour rentabiliser.  
-Soit 1 client par trimestre via votre site.
-
-**Si vous êtes coach ou consultant :**  
-Prestation moyenne : 1 500€  
-Il vous faut 2 nouveaux clients.  
-Soit 1 client tous les 6 mois.
-
----
-
-## Les 3 erreurs qui coûtent cher
-
-### ❌ Choisir le moins cher
-Un site à 800€ vous coûtera 2 500€ au final entre les bugs, les refontes et le temps perdu.
-
-### ❌ Négliger le SEO local
-Sans référencement local Annecy, vous êtes invisible sur Google.  
-Autant ne pas avoir de site.
-
-### ❌ Oublier la maintenance
-Un site non maintenu perd ses positions Google en 6-12 mois.  
-Et devient vulnérable aux attaques.
-
----
-
-## Ce qu'il faut retenir
-
-Un site web à Annecy coûte entre 2 000€ et 15 000€ selon vos besoins.  
-Mais le prix n'est pas le plus important.
-
-Ce qui compte :
-- Un site qui **convertit** (pas juste joli)
-- Un référencement local **qui marche**
-- Un prestataire **dispo et réactif**
-
-Chez MSD Media, on fait pas des sites décoratifs.  
-On fait des sites **qui rapportent**.
-
----
-
-Vous voulez un site qui transforme votre trafic en clients ?  
-👉 [Réservez votre appel stratégique gratuit](https://msd-media.com/reserver-un-appel/)
-
----
+- [iPaoo, 2026](https://www.ipaoo.fr/blog/prix-site-vitrine-2026/) : repères nationaux de prix d'un site vitrine chez un freelance et en agence, coût mensuel de l'hébergement et de la maintenance

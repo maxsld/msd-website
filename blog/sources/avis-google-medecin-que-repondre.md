@@ -149,16 +149,16 @@ Oui. L'Ordre rappelle qu'un pseudonyme n'exclut pas l'identification de l'auteur
 
 ## Sources
 
-- [Préserver sa réputation numérique, guide pratique (octobre 2018)](https://affairesjuridiques.aphp.fr/textes/guide-pratique-du-cnom-preserver-sa-reputation-numerique-octobre-2018/) — Conseil national de l'Ordre des médecins, via AP-HP Affaires juridiques
-- [Préserver ma e-réputation](https://www.conseil-national.medecin.fr/medecin/devoirs-droits/preserver-reputation) — Conseil national de l'Ordre des médecins
-- [Article 4, secret professionnel (article R4127-4 du Code de la santé publique)](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-generaux-medecins-art-2-31/article-4-secret-professionnel) — Conseil national de l'Ordre des médecins
-- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056) — Légifrance
-- [Article 226-13 du Code pénal](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417945) — Légifrance
-- [Règlement concernant les contenus ajoutés par les utilisateurs](https://support.google.com/contributionpolicy/answer/7400114?hl=fr) — Google
-- [Signaler des avis inappropriés sur votre fiche d'établissement](https://support.google.com/business/answer/4596773?hl=fr) — Aide Fiche d'établissement Google
-- [Gérer les avis Google sur votre établissement](https://support.google.com/business/workflow/9945796?hl=fr) — Aide Fiche d'établissement Google
-- [Signaler du contenu pour des raisons juridiques](https://support.google.com/legal/answer/3110420?hl=fr) — Aide Demandes légales Google
-- [Avis malveillants, réseaux sociaux : un guide de l'Ordre pour aider les médecins à gérer leur réputation](https://diabetologie-endocrinologie.lequotidiendumedecin.fr/actus-medicales/avis-malveillants-reseaux-sociaux-un-guide-de-lordre-pour-aider-les-medecins-gerer-leur-reputation) — Le Quotidien du Médecin
-- [Un dentiste qui demandait la suppression de sa fiche professionnelle sur Google débouté en référé](https://www.caducee.net/actualite-medicale/14379/un-dentiste-qui-demandait-la-suppression-de-sa-fiche-professionnelle-sur-google-deboute-en-refere.html) — Caducée
-- [Avis négatifs sur Google : un psychiatre débouté face à la firme américaine](https://cardiologie.lequotidiendumedecin.fr/liberal/justice/avis-negatifs-sur-google-un-psychiatre-deboute-face-la-firme-americaine) — Le Quotidien du Médecin
-- [Comment supprimer une fiche Google My Business ?](https://www.simonnetavocat.fr/comment-supprimer-une-fiche-google-my-business/) — Simonnet Avocat
+- [Préserver sa réputation numérique, guide pratique (octobre 2018)](https://affairesjuridiques.aphp.fr/textes/guide-pratique-du-cnom-preserver-sa-reputation-numerique-octobre-2018/), Conseil national de l'Ordre des médecins, via AP-HP Affaires juridiques
+- [Préserver ma e-réputation](https://www.conseil-national.medecin.fr/medecin/devoirs-droits/preserver-reputation), Conseil national de l'Ordre des médecins
+- [Article 4, secret professionnel (article R4127-4 du Code de la santé publique)](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-generaux-medecins-art-2-31/article-4-secret-professionnel), Conseil national de l'Ordre des médecins
+- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056), Légifrance
+- [Article 226-13 du Code pénal](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417945), Légifrance
+- [Règlement concernant les contenus ajoutés par les utilisateurs](https://support.google.com/contributionpolicy/answer/7400114?hl=fr), Google
+- [Signaler des avis inappropriés sur votre fiche d'établissement](https://support.google.com/business/answer/4596773?hl=fr), Aide Fiche d'établissement Google
+- [Gérer les avis Google sur votre établissement](https://support.google.com/business/workflow/9945796?hl=fr), Aide Fiche d'établissement Google
+- [Signaler du contenu pour des raisons juridiques](https://support.google.com/legal/answer/3110420?hl=fr), Aide Demandes légales Google
+- [Avis malveillants, réseaux sociaux : un guide de l'Ordre pour aider les médecins à gérer leur réputation](https://diabetologie-endocrinologie.lequotidiendumedecin.fr/actus-medicales/avis-malveillants-reseaux-sociaux-un-guide-de-lordre-pour-aider-les-medecins-gerer-leur-reputation), Le Quotidien du Médecin
+- [Un dentiste qui demandait la suppression de sa fiche professionnelle sur Google débouté en référé](https://www.caducee.net/actualite-medicale/14379/un-dentiste-qui-demandait-la-suppression-de-sa-fiche-professionnelle-sur-google-deboute-en-refere.html), Caducée
+- [Avis négatifs sur Google : un psychiatre débouté face à la firme américaine](https://cardiologie.lequotidiendumedecin.fr/liberal/justice/avis-negatifs-sur-google-un-psychiatre-deboute-face-la-firme-americaine), Le Quotidien du Médecin
+- [Comment supprimer une fiche Google My Business ?](https://www.simonnetavocat.fr/comment-supprimer-une-fiche-google-my-business/), Simonnet Avocat

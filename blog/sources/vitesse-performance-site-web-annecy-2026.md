@@ -1,221 +1,144 @@
 ---
 status: "published"
-title: "Vitesse d'un Site Web : ce que la Lenteur Coûte"
+title: "Vitesse d'un site web à Annecy : mesurer et corriger la lenteur"
+seoTitle: "Vitesse d'un site web à Annecy : mesurer et corriger"
 date: "2026-04-20"
-description: "Chaque seconde de chargement se paie en clients perdus. Les chiffres, les causes réelles de lenteur et les corrections qui changent tout."
+description: "Vitesse d'un site web à Annecy : les trois mesures de Google, les outils pour tester votre site, les cinq causes de lenteur et l'ordre des corrections."
 image: "https://i0.wp.com/css-tricks.com/wp-content/uploads/2020/11/css-gradient.png"
 tags: ["vitesse site web", "Core Web Vitals", "performance web", "site web Annecy", "agence web Annecy", "SEO Annecy", "MSD Media"]
 slug: "vitesse-performance-site-web-annecy-2026"
 keyword: "vitesse site web Annecy"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-Un site lent coûte des clients parce qu'il augmente les abandons, dégrade l'expérience mobile et affaiblit les conversions. À Annecy comme ailleurs, les visiteurs comparent vite et quittent une page qui tarde à s'afficher. Pour corriger le problème, il faut alléger les images, limiter les scripts, optimiser le chargement mobile et surveiller les Core Web Vitals.
+Un site lent perd des visiteurs avant qu'ils aient lu votre offre, surtout sur mobile, et Google tient compte de la vitesse dans son classement. Pour savoir où vous en êtes, mesurez les trois Core Web Vitals : l'affichage du contenu principal (LCP, bon sous 2,5 secondes), la réactivité (INP, bon sous 200 ms) et la stabilité de la page (CLS, bon sous 0,1). Les causes les plus fréquentes sont les images trop lourdes, l'hébergement, les scripts tiers, les thèmes surchargés et l'absence de cache. Corrigez-les dans cet ordre, en commençant par les images.
 
-Vous avez investi dans un beau site web. Le design est soigné, les textes sont bien écrits, le référencement local est travaillé. Pourtant, les demandes de contact restent rares. La cause est souvent là, invisible au premier regard : votre site charge trop lentement.
+## Pourquoi un site lent vous fait-il perdre des clients ?
 
-À Annecy, sur un marché local compétitif où les entreprises se disputent les mêmes prospects, 2 secondes de différence de chargement peuvent faire basculer une décision. Ce guide vous explique pourquoi la vitesse compte, comment la mesurer, et ce que vous pouvez faire concrètement.
+Parce que le visiteur part avant d'avoir vu ce que vous proposez. Vous pouvez avoir un design soigné, de bons textes et un référencement local travaillé : si la page tarde à s'afficher, les demandes de contact restent rares. La cause ne se voit pas au premier regard.
 
----
+La lenteur joue aussi sur la confiance. Un visiteur ne se dit pas « ce site est mal optimisé ». Il se dit « cette entreprise n'est peut-être pas sérieuse ». À Annecy, une bonne part des recherches locales se fait sur mobile : un touriste cherche un restaurant, un habitant cherche un artisan depuis son canapé. Si votre page met 8 secondes à s'ouvrir, le concurrent affiché juste en dessous n'est qu'à un geste.
 
-## Ce que dit la donnée : l'impact réel de la lenteur sur vos conversions
+Enfin, Google utilise les Core Web Vitals comme signal de classement, y compris pour des requêtes locales comme « plombier Annecy » ou « restaurant bord du lac Annecy ». La vitesse ne remplace pas un bon contenu. À contenu comparable, elle peut faire la différence.
 
-Les chiffres sont sans appel, et ils viennent des sources les plus fiables :
+## Quelles sont les trois mesures de vitesse retenues par Google ?
 
-| Temps de chargement | Impact sur le taux de conversion |
+Google ne mesure pas la vitesse comme une simple durée de chargement. Il suit trois mesures, regroupées sous le nom de Core Web Vitals : le LCP, l'INP et le CLS.
+
+| Mesure | Ce qu'elle mesure | Bon | À améliorer | Mauvais |
+|---|---|---|---|---|
+| LCP (Largest Contentful Paint) | L'affichage du plus grand élément visible | Moins de 2,5 s | 2,5 à 4 s | Plus de 4 s |
+| INP (Interaction to Next Paint) | Le temps de réponse à un clic ou à une saisie | Moins de 200 ms | 200 à 500 ms | Plus de 500 ms |
+| CLS (Cumulative Layout Shift) | Les décalages inattendus de la mise en page | Moins de 0,1 | 0,1 à 0,25 | Plus de 0,25 |
+
+Le LCP mesure le temps nécessaire pour afficher le plus grand élément visible de la page, en général l'image du haut de page, le titre principal ou une vidéo. C'est la mesure la plus proche de ce que ressent le visiteur. Si votre image de couverture met 6 secondes à apparaître, il a déjà décroché.
+
+L'INP, qui a remplacé le FID, mesure le temps de réponse du site quand quelqu'un clique, tape ou interagit, sur toute la durée de la visite. Un formulaire de contact qui met une seconde à réagir donne l'impression d'un outil cassé.
+
+Le CLS mesure les décalages de mise en page : le bouton qui se déplace juste avant que vous appuyiez dessus, le texte qui saute pendant le chargement. Le problème est fréquent sur les sites qui chargent des polices ou des publicités sans leur réserver d'espace.
+
+Notre [guide des Core Web Vitals](https://msd-media.com/blog/articles/core-web-vitals-guide-2026/) revient en détail sur chacune.
+
+## Comment mesurer la vitesse de votre site ?
+
+Avec trois outils gratuits, qui se complètent : un score global, le détail du chargement, puis les données réelles de vos visiteurs.
+
+| Outil | Ce qu'il vous donne |
 |---|---|
-| 1 seconde | Référence (100 %) |
-| 2 secondes | −4,5 % |
-| 3 secondes | −12 % |
-| 5 secondes | −38 % |
-| 10 secondes | −65 % |
+| Google PageSpeed Insights (pagespeed.web.dev) | Un score sur 100 pour mobile et ordinateur, avec le détail des trois Core Web Vitals |
+| GTmetrix (gtmetrix.com) | La cascade de chargement, qui montre quelle ressource ralentit la page |
+| Google Search Console | Les données réelles de vos visiteurs, par type d'appareil |
 
-Source : Google / Deloitte — étude sur 37 sites e-commerce et services.
+Commencez par PageSpeed Insights : entrez l'adresse de votre site et lisez le score mobile. L'outil s'appuie sur les données réelles collectées par Google Chrome auprès de vos visiteurs. Visez 90 ou plus sur mobile. C'est le score le plus difficile à obtenir, et celui qui compte le plus.
 
-Pour un cabinet médical, un artisan ou un hôtel à Annecy qui reçoit 300 visites par mois, passer de 5 secondes à 2 secondes de chargement peut représenter **10 à 15 demandes de contact supplémentaires par mois** sans changer une seule ligne de texte.
+GTmetrix sert ensuite à trouver le coupable. Sa cascade de chargement montre quelle ressource retarde l'affichage, souvent une image non compressée ou un script tiers.
 
-Et ce n'est pas tout : depuis 2021, Google intègre les Core Web Vitals directement dans son algorithme de classement. Un site lent est pénalisé dans les résultats de recherche — y compris pour des requêtes locales comme "plombier Annecy" ou "restaurant bord du lac Annecy".
-
----
-
-## Les Core Web Vitals : les 3 métriques qui définissent la vitesse selon Google
-
-Google ne mesure pas la vitesse comme une simple durée de chargement. Il analyse 3 métriques précises, regroupées sous le nom Core Web Vitals.
-
-### LCP — Largest Contentful Paint (chargement du contenu principal)
-
-Le LCP mesure le temps nécessaire pour afficher le plus grand élément visible de la page — en général une image hero, un titre principal ou une vidéo.
-
-- **Bon** : < 2,5 secondes
-- **À améliorer** : 2,5 – 4 secondes
-- **Mauvais** : > 4 secondes
-
-C'est la métrique la plus directement liée à la perception de vitesse par l'utilisateur. Si votre image de couverture met 6 secondes à s'afficher, votre visiteur a déjà décroché.
-
-### INP — Interaction to Next Paint (réactivité)
-
-Le INP (qui a remplacé le FID en 2024) mesure le temps de réponse de votre site quand un utilisateur clique, tape ou interagit. Il évalue la réactivité globale du site sur toute la session.
-
-- **Bon** : < 200 ms
-- **À améliorer** : 200 – 500 ms
-- **Mauvais** : > 500 ms
-
-Un formulaire de contact qui met 1 seconde à réagir au clic donne une impression d'outil cassé.
-
-### CLS — Cumulative Layout Shift (stabilité visuelle)
-
-Le CLS mesure les décalages de mise en page inattendus — ces moments où un bouton se déplace juste avant que vous appuyiez dessus, ou où le texte saute pendant le chargement.
-
-- **Bon** : < 0,1
-- **À améliorer** : 0,1 – 0,25
-- **Mauvais** : > 0,25
-
-Ce problème est fréquent sur les sites qui chargent des polices web ou des publicités sans réserver l'espace nécessaire.
-
----
-
-## Comment mesurer la vitesse de votre site à Annecy
-
-Mesurer la vitesse de son site avant de l'optimiser demande trois outils gratuits complémentaires : Google PageSpeed Insights pour un score global sur 100, GTmetrix pour une cascade de chargement détaillée qui identifie la ressource qui ralentit le site, et Google Search Console pour les données réelles des visiteurs segmentées par type d'appareil.
-
-### 1. Google PageSpeed Insights (pagespeed.web.dev)
-
-Entrez l'URL de votre site et obtenez un score sur 100 pour mobile et desktop, avec le détail des 3 Core Web Vitals. C'est l'outil de référence, car il utilise les données réelles de Google Chrome collectées sur vos visiteurs.
-
-**Score à viser :** 90+ sur mobile (c'est le plus difficile et le plus important).
-
-### 2. GTmetrix (gtmetrix.com)
-
-Complète PageSpeed avec une cascade de chargement détaillée. Vous voyez exactement quelle ressource ralentit votre site — souvent une image non compressée ou un script tiers.
-
-### 3. Google Search Console
-
-Dans la section "Expérience > Core Web Vitals", vous accédez aux données réelles de vos visiteurs, segmentées par type d'appareil. C'est la source la plus fiable pour savoir comment votre site se comporte vraiment.
-
----
+Dans Google Search Console, la rubrique « Expérience > Core Web Vitals » affiche les données de vos vrais visiteurs, séparées par type d'appareil. C'est la source la plus fiable pour savoir comment le site se comporte en conditions réelles.
 
 !!outil **Testez votre site gratuitement.** Notre [audit express](https://msd-media.com/outils/audit-site/) mesure la vitesse mobile avec Google PageSpeed, vérifie le SEO de la page et sa lisibilité par les IA, puis classe les corrections par priorité.
 
-## Les causes les plus fréquentes de lenteur sur les sites PME à Annecy
+## Qu'est-ce qui ralentit le plus souvent un site de PME ?
 
-Les causes les plus fréquentes de lenteur sur les sites de TPE/PME à Annecy sont, par ordre de fréquence : des images non optimisées (environ 60 % des cas), un hébergement mutualisé bas de gamme, des scripts tiers non contrôlés, des thèmes WordPress surchargés, et l'absence de cache ou de CDN. Corriger ces cinq causes résout la grande majorité des problèmes de performance observés.
+Cinq causes reviennent, à peu près dans cet ordre : des images non optimisées, un hébergement mutualisé d'entrée de gamme, des scripts tiers non contrôlés, un thème WordPress surchargé, et l'absence de cache ou de CDN.
 
-### Images non optimisées (cause n°1 — ~60 % des cas)
+### Les images non optimisées
 
-Une photo prise avec un iPhone en 4K fait 8 à 12 Mo. Chargée telle quelle sur un site web, elle met 15 secondes à s'afficher sur mobile avec une connexion 4G moyenne. La solution : convertir en WebP, redimensionner au format d'affichage réel, utiliser le chargement différé (`lazy loading`).
+C'est la première cause. Une photo prise au smartphone en pleine résolution pèse plusieurs mégaoctets. Chargée telle quelle, elle met de longues secondes à s'afficher sur mobile. Il faut la convertir en WebP, la redimensionner au format réel d'affichage et activer le chargement différé (`lazy loading`).
 
-**Cas réel :** Un hôtel à Annecy-le-Vieux avait 47 photos de 3 Mo chacune sur sa page d'accueil. Score PageSpeed : 21/100. Après optimisation des images seule : 68/100. Gain de temps : +4,2 secondes de LCP.
+### Un hébergement mutualisé d'entrée de gamme
 
-### Hébergement mutualisé bas de gamme (cause n°2)
+Sur un serveur partagé avec de nombreux autres sites, le temps de réponse du serveur (TTFB, Time to First Byte) s'allonge, avant même que le navigateur ait commencé à charger la page. Pour un site professionnel, un VPS ou une offre cloud (Vercel, Cloudflare Pages, OVH Business) est plus adapté.
 
-Un hébergement à 2 €/mois sur un serveur partagé avec 500 autres sites peut faire passer le Time to First Byte (TTFB) à 2-3 secondes — avant même que le navigateur ait commencé à charger quoi que ce soit. Pour un site professionnel, un hébergement VPS ou cloud (Vercel, Cloudflare Pages, OVH Business) est la norme.
+### Les scripts tiers non contrôlés
 
-### Scripts tiers non contrôlés (cause n°3)
+Google Analytics, Facebook Pixel, Hotjar, widgets de réseaux sociaux, chatbot : chaque script tiers ajoute une requête externe. Certains sites en exécutent toute une série avant que le contenu soit visible. Chargez-les de manière asynchrone et différée.
 
-Google Analytics, Facebook Pixel, Hotjar, widget de réseaux sociaux, chatbot — chaque script tiers ajoute une requête externe. Sur certains sites, on comptabilise 12 à 18 scripts tiers qui s'exécutent avant que le contenu soit visible. La solution : charger ces scripts de manière asynchrone et différée.
+### Les thèmes WordPress surchargés
 
-### Thèmes WordPress surchargés (cause n°4)
+Les thèmes polyvalents (Divi, Avada, WPBakery) chargent tout leur CSS et tout leur JavaScript sur chaque page, y compris pour les fonctions que vous n'utilisez pas. Un site construit sur mesure ou un thème minimaliste charge beaucoup moins de code.
 
-Les thèmes WordPress polyvalents (Divi, Avada, WPBakery) chargent l'intégralité de leur CSS et JavaScript sur chaque page, même les fonctionnalités non utilisées. Un thème généraliste peut peser 800 Ko de CSS inutile. Un site construit sur mesure ou avec un thème minimaliste charge 5 à 8 fois moins de code.
+### L'absence de cache et de CDN
 
-### Absence de cache et de CDN (cause n°5)
+Sans cache, chaque visite oblige le serveur à reconstruire la page depuis zéro. Avec un CDN (réseau de distribution de contenu), les fichiers statiques sont servis depuis un serveur proche du visiteur. Cela compte surtout pour ceux qui sont loin de votre hébergement.
 
-Sans cache, chaque visiteur force votre serveur à reconstruire la page depuis zéro. Avec un CDN (réseau de distribution de contenu), les ressources statiques sont servies depuis un serveur proche de l'utilisateur — ce qui compte surtout pour les visiteurs hors de votre zone d'hébergement.
+## Dans quel ordre corriger un site lent ?
 
----
+Commencez par les images : c'est le gain le plus important pour un effort modéré. Viennent ensuite les scripts tiers, l'hébergement, le CLS, puis les fichiers CSS et JavaScript.
 
-## Les gains concrets de l'optimisation : exemples à Annecy
+| Priorité | Chantier | Ce qu'il faut faire |
+|---|---|---|
+| 1 | Images | Convertir en WebP, redimensionner, différer le chargement, précharger l'image principale |
+| 2 | Scripts tiers | Lister, supprimer les inutiles, charger les autres en différé |
+| 3 | Hébergement | Mesurer le TTFB, changer d'offre si besoin, activer un CDN |
+| 4 | CLS | Fixer les dimensions des images, réserver l'espace des éléments chargés après coup |
+| 5 | CSS et JavaScript | Minifier, compresser, retirer le CSS inutilisé |
 
-### Cabinet d'architecture, Annecy-Centre
+Pour les images, le WebP est un format moderne plus léger que le JPEG. Redimensionnez au format d'affichage : inutile de charger une image de 2 400 pixels pour une colonne de 600. Ajoutez `loading="lazy"` aux images situées sous le premier écran, et préchargez l'image principale avec `<link rel="preload">` pour améliorer le LCP.
 
-- **Avant** : LCP 7,2 s — Score mobile 24/100 — Taux de rebond 82 %
-- **Optimisations** : Images WebP, suppression de 6 scripts tiers inutilisés, migration hébergement
-- **Après** : LCP 1,8 s — Score mobile 91/100 — Taux de rebond 54 %
-- **Résultat business** : +3 demandes de contact par semaine
+Pour les scripts tiers, une extension Chrome comme « What Runs » en dresse la liste en quelques secondes. Supprimez ceux qui ne servent pas, chargez les autres en `defer` ou `async`, et ne lancez les scripts d'analyse et de marketing qu'après la première interaction du visiteur.
 
-### Prestataire événementiel, Grand Annecy
+Pour l'hébergement, GTmetrix affiche votre TTFB. S'il est élevé, passez à une offre cloud ou à un VPS, et activez un CDN. La version gratuite de Cloudflare suffit pour la plupart des PME.
 
-- **Avant** : Score mobile 31/100 — Chargement 8 secondes sur 4G
-- **Optimisations** : Refonte avec framework léger, images lazy-loaded, cache Cloudflare
-- **Après** : Score mobile 94/100 — Chargement 1,4 seconde
-- **Résultat business** : Taux de demande de devis multiplié par 2,3 en 6 semaines
+Pour le CLS, indiquez `width` et `height` sur toutes les images dans le HTML, réservez l'espace des polices et des publicités, et n'injectez rien au-dessus du contenu pendant le chargement.
 
----
+Pour le CSS et le JavaScript, activez la minification, qui retire espaces et commentaires, puis la compression Gzip ou Brotli sur le serveur. Un outil comme PurgeCSS élimine le CSS inutilisé.
 
-## Ce qu'il faut faire concrètement pour améliorer la vitesse de votre site
+Ces corrections ont une limite. Si la lenteur vient de la structure du site, par exemple un thème surchargé et des extensions empilées, elles améliorent le score sans régler le fond.
 
-Améliorer la vitesse d'un site passe par un plan d'action priorisé selon l'impact : optimiser les images en premier (ROI maximal, effort modéré), puis auditer et réduire les scripts tiers, améliorer l'hébergement, corriger le CLS, et enfin minifier et regrouper les fichiers CSS/JS. Traiter ces cinq priorités dans cet ordre donne les gains de vitesse les plus rapides pour l'effort le plus faible.
+## Ce que ces corrections ont donné sur deux de nos projets
 
-### Priorité 1 — Optimiser les images (ROI maximal, effort modéré)
+Chaque projet a ses propres mesures, publiées sur sa page de réalisation. En voici deux.
 
-1. Convertir toutes les images en WebP (format moderne 30 à 50 % plus léger que JPEG)
-2. Redimensionner au format d'affichage réel (inutile de charger une image 2400px pour une colonne de 600px)
-3. Activer le lazy loading (`loading="lazy"` sur toutes les images hors ligne de flottaison)
-4. Précharger l'image hero (`<link rel="preload">`) pour améliorer le LCP
+| Projet | Avant | Après |
+|---|---|---|
+| Aristoï Academia (Nice) | PageSpeed mobile 74/100, LCP mobile 14,4 s, page de 31,9 Mo, 18 requêtes tierces | PageSpeed mobile 98/100, LCP mobile 1,5 s, page de 0,61 Mo, 0 requête tierce |
+| Laurence Daien Maestripieri (Annecy) | PageSpeed mobile 54/100, ordinateur 70/100, chargement d'environ 18 s | PageSpeed mobile 82/100, ordinateur 99/100, page utilisable en 4,9 s sur mobile et 1,0 s sur ordinateur |
 
-### Priorité 2 — Auditer et réduire les scripts tiers
+Pour [Aristoï Academia](https://msd-media.com/realisations/aristoi-academia/), les mesures datent du 28 novembre 2026 et la méthode est décrite sur la page. Le poids de la page est passé de 31,9 Mo à 0,61 Mo et les requêtes tierces de 18 à 0 : ce sont les deux premiers chantiers du tableau précédent.
 
-1. Lister tous vos scripts tiers (extensions Chrome comme "What Runs" le font en 30 secondes)
-2. Supprimer ceux qui ne sont pas indispensables
-3. Charger les restants en `defer` ou `async`
-4. Charger les scripts analytiques et marketing après l'interaction utilisateur
+Pour [Laurence Daien Maestripieri](https://msd-media.com/realisations/laurence-daien-maestripieri/), le chargement initial venait surtout des images. Les mesures après intervention datent du 28 novembre 2026. Le score mobile, à 82/100, reste en dessous du score ordinateur : c'est sur mobile que les derniers points sont les plus durs à gagner.
 
-### Priorité 3 — Améliorer l'hébergement
+Si votre site est lent par construction, mieux vaut parfois le reconstruire que multiplier les rustines. Notre page [création de site web à Annecy](https://msd-media.com/creation-site-web-annecy/) décrit comment nous procédons.
 
-1. Vérifier votre TTFB actuel avec GTmetrix (> 600 ms = problème d'hébergement)
-2. Migrer vers un hébergement cloud ou VPS si nécessaire
-3. Activer un CDN (Cloudflare en version gratuite suffit pour la plupart des PME)
+## Questions fréquentes
 
-### Priorité 4 — Corriger le CLS
+### Un site WordPress peut-il atteindre 90/100 sur PageSpeed ?
 
-1. Définir les dimensions explicites de toutes les images (`width` et `height` dans le HTML)
-2. Réserver l'espace pour les éléments chargés dynamiquement (polices, publicités)
-3. Éviter d'injecter du contenu au-dessus du contenu existant pendant le chargement
+Oui, avec les bonnes optimisations, mais c'est plus difficile qu'avec un site sur mesure. Il faut un plugin de cache (WP Rocket, LiteSpeed Cache) et un outil d'optimisation des images (ShortPixel, Imagify). Un thème léger comme GeneratePress ou Kadence remplace avantageusement un constructeur visuel lourd.
 
-### Priorité 5 — Minifier et regrouper les fichiers CSS/JS
+### Combien coûte une optimisation de la vitesse d'un site ?
 
-1. Activer la minification (supprime les espaces et commentaires)
-2. Activer la compression Gzip ou Brotli sur le serveur
-3. Éliminer le CSS inutilisé (outil : PurgeCSS)
+Sur le marché, un audit suivi d'une optimisation ciblée d'un site existant coûte généralement entre 300 € et 800 € selon la complexité. Une refonte complète axée sur la performance se situe entre 1 500 € et 3 500 €. Pour juger du retour, estimez ce que vaut une demande de contact pour vous et combien une page plus rapide vous en ferait gagner.
 
----
+### La vitesse d'un site joue-t-elle sur le référencement local à Annecy ?
 
-## La vitesse, premier filtre de crédibilité pour les PME locales
+Oui. Google utilise les Core Web Vitals comme signal de classement pour tous les types de pages, y compris dans les résultats locaux. À contenu et popularité comparables, le site qui a les meilleures mesures peut prendre l'avantage.
 
-La vitesse d'un site est un signal de confiance implicite pour les visiteurs, au même titre que le design ou la qualité des textes : un site lent donne l'impression que l'entreprise n'est pas sérieuse, même si son contenu est excellent. Un visiteur qui arrive sur un site lent ne pense pas "ce site est mal optimisé", il pense "cette entreprise n'est peut-être pas sérieuse".
+### Quelle différence entre vitesse perçue et vitesse réelle ?
 
-À Annecy, où une grande partie des décisions d'achat locales se font via mobile (un touriste cherche un restaurant, un résident cherche un artisan depuis son canapé), ce filtre est particulièrement fort. Un site qui s'ouvre en moins de 2 secondes inspire confiance. Un site qui tourne en 8 secondes pousse à cliquer sur le concurrent juste en dessous.
+La vitesse perçue est ce que ressent l'utilisateur. Un site peut mettre 3 secondes à charger entièrement et sembler rapide si son contenu principal (LCP) s'affiche en 1,2 seconde. À l'inverse, une page chargée en 1 seconde mais dont les éléments bougent (CLS élevé) paraît lente et peu professionnelle.
 
----
+### Comment tester gratuitement la vitesse de mon site ?
 
-## Ce que propose MSD Media pour l'optimisation de performance à Annecy
-
-Chez MSD Media, nous visons un score PageSpeed **supérieur à 90/100 sur mobile** à la livraison : Carroz Sports et Laurence Daien Maestripieri atteignent 99/100 (mesures d'octobre 2026).
-
-Nous utilisons :
-- Des frameworks modernes (Next.js, Astro) qui génèrent du HTML statique ultra-léger
-- Une pipeline d'optimisation d'images automatisée (WebP, redimensionnement, lazy loading)
-- Un hébergement sur Vercel ou Cloudflare avec CDN global inclus
-- Zéro script tiers non indispensable par défaut
-
-Si votre site actuel est lent et que vous souhaitez un audit gratuit de vos Core Web Vitals avec un plan d'action concret, [contactez-nous directement](/contact/). On mesure, on explique, on propose — sans engagement.
-
----
-
-## Questions fréquentes sur la vitesse de site web à Annecy
-
-**Mon site WordPress peut-il vraiment atteindre 90/100 sur PageSpeed ?**
-
-Oui, avec les bonnes optimisations. Mais c'est plus difficile qu'avec un site sur mesure. Les plugins de cache (WP Rocket, LiteSpeed Cache) et l'optimisation d'images (ShortPixel, Imagify) sont indispensables. Un thème léger (GeneratePress, Kadence) remplace avantageusement les constructeurs visuels lourds.
-
-**Combien coûte une optimisation de performance ?**
-
-Un audit + optimisation ciblée sur un site existant coûte généralement entre 300 € et 800 € selon la complexité. Une refonte complète axée performance, entre 1 500 € et 3 500 €. Le ROI est calculable : si vous avez 500 visites/mois et un taux de conversion de 1 % à 20 € de valeur par lead, gagner 0,5 point de conversion vaut 50 €/mois — soit un retour sur investissement en moins d'un an.
-
-**La vitesse du site impacte-t-elle vraiment le référencement local à Annecy ?**
-
-Oui, directement. Google utilise les Core Web Vitals comme facteur de classement depuis 2021 pour tous les types de pages, y compris les résultats locaux. Deux sites avec le même contenu et les mêmes backlinks verront celui avec les meilleurs Core Web Vitals mieux classé.
-
-**Quelle est la différence entre vitesse perçue et vitesse réelle ?**
-
-La vitesse perçue est ce que l'utilisateur ressent. Un site peut tecnhiquement charger en 3 secondes mais sembler rapide si le contenu principal (LCP) s'affiche en 1,2 seconde. À l'inverse, un site "chargé" en 1 seconde mais qui bouge dans tous les sens (CLS élevé) sera perçu comme lent et peu professionnel.
+Entrez son adresse dans Google PageSpeed Insights pour obtenir un score sur 100 et les trois Core Web Vitals, sur mobile et sur ordinateur. Complétez avec GTmetrix pour voir quelle ressource ralentit la page, puis avec Google Search Console pour les données de vos vrais visiteurs. Regardez d'abord le score mobile.

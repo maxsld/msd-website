@@ -7,162 +7,123 @@ image: "https://msd-media.com/assets/img/stock/photo-1776455569504-47b44afc8662.
 tags: ["agence web", "freelance", "no-code", "création site web", "comparatif", "MSD Media"]
 slug: "agence-web-freelance-nocode-2026"
 keyword: "agence web freelance no-code choisir 2026"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-En 2026, choisissez le no-code si vous devez tester vite avec peu de budget, un freelance si votre besoin est simple et cadré, et une agence si le site doit vraiment générer du chiffre, porter votre image et tenir dans le temps. Le mauvais choix n'est pas une question d'outil : c'est de confier un projet stratégique à une solution qui n'a ni le niveau d'accompagnement, ni la profondeur business nécessaire.
+Le no-code convient pour tester une offre vite, avec peu de budget. Un freelance convient pour un besoin simple et bien cadré, à condition que quelqu'un chez vous pilote le projet. Une agence web convient quand le site doit générer des demandes, porter votre image et durer : elle réunit design, développement, textes et référencement dans un même contrat, pour un prix plus élevé. L'erreur à éviter : confier un projet dont dépend votre chiffre d'affaires à une solution qui n'apporte ni accompagnement ni réflexion commerciale.
 
-Vous avez besoin d'un site web ou d'une landing page. Trois options s'offrent à vous : une agence web, un freelance, ou un outil no-code. Chacune a ses avantages, ses limites et son profil d'utilisateur idéal.
+## No-code, freelance ou agence : quelles différences ?
 
-Ce guide compare honnêtement les trois options pour vous aider à faire le bon choix.
+Les trois options ne vendent pas la même chose. Un outil no-code vous loue une plateforme, et c'est vous qui construisez le site. Un freelance vous vend son temps et une compétence, le plus souvent le développement ou le design. Une agence prend en charge le projet entier : stratégie, design, développement, textes, référencement et livraison.
 
----
-
-## Le no-code : rapide, économique, limité
-
-### Ce que c'est
-
-Le no-code (ou low-code) désigne les plateformes qui permettent de créer un site web sans écrire de code. En 2026, les principaux outils sont :
-
-- **Webflow** — le plus puissant pour les sites pros
-- **Framer** — excellent pour les landing pages modernes
-- **Squarespace** — le plus accessible pour les non-techniques
-- **Wix** — populaire mais limité pour le SEO
-- **Carrd** — ultra-simple pour les landing pages mono-page
-- **Notion + Super** — pour les pages légères
-
-### Avantages
-
-- **Rapidité :** vous pouvez avoir un site en 2-7 jours
-- **Coût :** 0 à 200€/mois selon l'outil
-- **Autonomie :** vous gérez vous-même les mises à jour
-- **Itération facile :** modifier un texte ou une image en 2 clics
-
-### Inconvénients
-
-- **Performances limitées :** les outils no-code génèrent souvent du code peu optimisé
-- **SEO technique bridé :** peu de contrôle sur le code HTML, les schemas, la structure
-- **Design générique :** vous repartez d'un template — votre site ressemble à des milliers d'autres
-- **Abonnement perpétuel :** vous dépendez de la plateforme (si elle disparaît ou augmente ses prix, vous êtes coincé)
-- **Conversion sous-optimale :** sans stratégie de copywriting, les résultats sont limités
-
-### Pour qui
-
-✅ Solopreneur / freelance qui teste une offre
-✅ MVP pour valider une idée rapidement
-✅ Blog personnel ou portfolio simple
-✅ Budget < 200€
-
----
-
-## Le freelance : flexible, mais variable
-
-### Ce que c'est
-
-Un freelance est un développeur ou designer web indépendant, souvent trouvable sur Malt, Upwork, Fiverr ou LinkedIn.
-
-La fourchette de qualité est **extrêmement large** : d'un étudiant à 25€/h à un expert senior à 150€/h.
-
-### Avantages
-
-- **Rapport qualité-prix potentiellement excellent** pour un bon freelance senior
-- **Flexibilité** sur le scope et les technologies
-- **Interlocuteur unique** — pas de bureaucratie
-- **Disponible pour des projets ponctuels**
-
-### Inconvénients
-
-- **Disponibilité imprévisible :** un bon freelance est souvent pris 4-8 semaines
-- **Risque de qualité** : vous ne savez pas toujours ce que vous achetez
-- **Pas de stratégie globale** : un développeur code, mais n'optimise pas pour la conversion
-- **Suivi inexistant** : une fois livré, vous êtes seul
-- **Turnover élevé** : si votre freelance disparaît, vous devez tout recommencer avec quelqu'un d'autre
-
-### Tarifs indicatifs en France (2026)
-
-| Profil | Tarif journalier | Délai landing page |
-|--------|-----------------|-------------------|
-| Junior (0-2 ans) | 150-300€/j | 5-10 jours |
-| Confirmé (3-6 ans) | 300-500€/j | 3-7 jours |
-| Senior (7+ ans) | 500-900€/j | 2-5 jours |
-
-### Pour qui
-
-✅ Projet avec specs techniques très précises
-✅ Startup qui veut une techno spécifique (Next.js, Astro, etc.)
-✅ Mission ponctuelle bien définie
-✅ Vous avez déjà un CTO ou quelqu'un pour gérer
-
----
-
-## L'agence web : expertise complète, prix justifié
-
-### Ce que c'est
-
-Une agence web est une équipe spécialisée qui prend en charge l'ensemble du projet : stratégie, design, développement, copywriting, SEO, livraison.
-
-Les agences varient de la micro-agence (2-3 personnes) à l'agence de taille moyenne (10-50 personnes).
-
-### Avantages
-
-- **Expertise pluridisciplinaire** : design, dev, SEO, copywriting dans une seule équipe
-- **Process rodé** : délais et livrables prédictibles
-- **Stratégie de conversion intégrée** : l'objectif n'est pas "un beau site" mais "un site qui convertit"
-- **Responsabilité** : une agence engage sa réputation
-- **Suivi post-livraison** : corrections, mises à jour, évolutions
-
-### Inconvénients
-
-- **Prix plus élevé** que le no-code ou un freelance junior
-- **Moins de flexibilité sur les technos** (chaque agence a ses outils)
-- **Communication parfois plus formelle**
-
-### Ce que l'agence fait mieux que les autres options
-
-| Compétence | No-code | Freelance | Agence |
-|------------|---------|-----------|--------|
-| Design original | ❌ | ⚠️ | ✅ |
-| SEO technique | ❌ | ⚠️ | ✅ |
-| Copywriting | ❌ | ❌ | ✅ |
-| Stratégie conversion | ❌ | ❌ | ✅ |
-| Délai prévisible | ✅ | ⚠️ | ✅ |
-| Autonomie post-livraison | ✅ | ⚠️ | ✅ |
-| Rapport qualité/prix | ✅ | ✅ | ⚠️ |
-
-### Pour qui
-
-✅ PME qui veut un site professionnel qui convertit
-✅ Lancement d'un nouveau service ou produit
-✅ Site qui doit ranker sur Google ET générer des leads
-✅ Budget >= 900€ pour une landing page, >= 2 500€ pour un site vitrine
-
----
-
-## Le tableau de décision
+Le tableau ci-dessous donne les ordres de grandeur du marché pour chaque option.
 
 | Critère | No-code | Freelance | Agence |
 |---------|---------|-----------|--------|
-| **Budget** | < 500€ | 500-3 000€ | 900€ à 10 000€+ |
-| **Délai** | 1-7 jours | 7-30 jours | 10-45 jours |
-| **Qualité design** | Moyenne | Variable | Élevée |
-| **SEO** | Faible | Moyen | Élevé |
-| **Conversion** | Faible | Faible | Élevée |
-| **Autonomie** | Très haute | Haute | Moyenne |
-| **Risque** | Faible | Élevé | Faible |
-| **ROI potentiel** | Moyen | Variable | Élevé |
+| Budget | Moins de 500 € | 500 à 3 000 € | 900 € à plus de 10 000 € |
+| Délai | 1 à 7 jours | 7 à 30 jours | 10 à 45 jours |
+| Qualité du design | Moyenne | Variable | Élevée |
+| SEO | Faible | Moyen | Élevé |
+| Conversion | Faible | Faible | Élevée |
+| Autonomie | Très haute | Haute | Moyenne |
+| Risque | Faible | Élevé | Faible |
+| Retour sur investissement possible | Moyen | Variable | Élevé |
 
----
+Ce sont des tendances, pas des certitudes. Chez les freelances surtout, la qualité change beaucoup d'un profil à l'autre. Lisez donc ce tableau comme un point de départ, puis regardez dans quel cas vous êtes.
 
-## FAQ
+## Quand le no-code suffit-il ?
 
-**Peut-on combiner les trois options ?**
-Oui. Par exemple : créer un premier site no-code pour tester, puis faire appel à une agence pour la refonte une fois que vous avez validé votre offre et votre marché.
+Le no-code suffit quand vous testez une offre, quand vous lancez une première version pour valider une idée, ou pour un blog personnel et un portfolio simple. C'est aussi la seule option réaliste avec quelques centaines d'euros.
 
-**Quelle option pour un restaurant local ?**
-Pour un restaurant, un outil no-code (Squarespace ou Wix) peut suffire si vous n'avez pas d'ambitions SEO fortes. Si vous voulez ranker sur "restaurant [ville]", une agence locale spécialisée SEO sera plus efficace.
+Le no-code (ou low-code) désigne les plateformes qui permettent de créer un site sans écrire de code. Les plus connues en 2026 : Webflow pour les sites professionnels, Framer pour les landing pages, Squarespace et Wix pour ceux qui ne veulent toucher à aucune technique, Carrd pour une page unique très simple, et Notion associé à Super pour des pages légères.
 
-**Les agences low-cost (< 500€) sont-elles fiables ?**
-Méfiez-vous. À ces prix, vous obtenez généralement un template légèrement modifié sans stratégie réelle. Le prix minimum pour un travail sérieux avec stratégie et SEO est autour de 900-1 000€.
+Ce que vous y gagnez est clair. Le site peut être en ligne en 2 à 7 jours. L'abonnement va de 0 à 200 € par mois selon l'outil. Et vous restez autonome : changer un texte ou une image se fait en quelques clics, sans attendre personne.
 
-**MSD Media, c'est quelle catégorie ?**
-Micro-agence spécialisée landing pages et sites sur mesure. On combine la réactivité d'un freelance senior avec l'expertise complète d'une agence (design, dev, copywriting, SEO, GEO). Première version en 7 jours, version finale en 21 jours. Les prix sont détaillés sur [la page tarifs](https://msd-media.com/tarifs/). [Discutons de votre projet.](https://msd-media.com/reserver-un-appel/)
+Les limites apparaissent quand le site doit travailler pour vous :
+
+- les performances : ces outils produisent souvent un code peu optimisé ;
+- le SEO technique : vous avez peu de contrôle sur le code HTML, les données structurées et la structure des pages ;
+- le design : vous partez d'un modèle, et votre site ressemble à beaucoup d'autres ;
+- la dépendance : vous payez un abonnement sans fin, et si la plateforme ferme ou augmente ses prix, vous êtes coincé ;
+- la conversion : sans travail sur les textes et l'argumentaire, les résultats restent limités.
+
+## Quand choisir un freelance ?
+
+Un freelance est le bon choix pour une mission ponctuelle et bien définie. C'est le cas si vous avez un cahier des charges technique précis, si vous tenez à une technologie particulière (Next.js, Astro ou une autre), et si quelqu'un chez vous peut piloter le projet, un directeur technique par exemple.
+
+Un freelance est un développeur ou un designer indépendant. On le trouve sur Malt, Upwork, Fiverr ou LinkedIn. L'écart de qualité est très large : d'un étudiant à 25 € de l'heure à un expert senior à 150 € de l'heure.
+
+Tarifs indicatifs en France en 2026 :
+
+| Profil | Tarif journalier | Délai pour une landing page |
+|--------|-----------------|-------------------|
+| Junior (0 à 2 ans) | 150 à 300 € par jour | 5 à 10 jours |
+| Confirmé (3 à 6 ans) | 300 à 500 € par jour | 3 à 7 jours |
+| Senior (7 ans et plus) | 500 à 900 € par jour | 2 à 5 jours |
+
+Un bon freelance senior offre souvent un très bon rapport qualité-prix. Il est souple sur le périmètre et sur les technologies, vous parlez à une seule personne, et il accepte les projets ponctuels.
+
+Les risques sont connus. Un bon freelance est souvent réservé plusieurs semaines à l'avance. Vous ne savez pas toujours ce que vous achetez avant de l'avoir vu travailler. Un développeur code, mais il ne s'occupe pas forcément de vos textes ni de la conversion : cette partie reste alors à votre charge. Le suivi après la livraison est rarement prévu. Et si votre freelance arrête son activité, vous repartez de zéro avec quelqu'un d'autre.
+
+Avant de signer, demandez par écrit ce que comprend le devis. Notre guide pour [choisir un prestataire web à Annecy](https://msd-media.com/blog/articles/webdesigner-annecy-ou-agence/) liste les questions à poser, valables pour un indépendant comme pour une agence.
+
+## Quand faut-il passer par une agence web ?
+
+Passez par une agence quand le site doit rapporter des demandes ou des ventes. C'est le cas d'une PME qui veut un site professionnel, du lancement d'un service ou d'un produit, ou d'un site qui doit à la fois se classer dans Google et générer des contacts.
+
+Une agence web est une équipe qui prend en charge tout le projet. Sa taille varie de la micro-agence de 2 ou 3 personnes à l'agence moyenne de 10 à 50 personnes.
+
+Ce que vous payez en plus, ce sont plusieurs métiers réunis (design, développement, référencement, rédaction), un processus rodé qui rend les délais et les livrables prévisibles, et un objectif fixé dès le départ : un site qui convertit, pas seulement un beau site. Une agence engage aussi sa réputation sur chaque projet, et elle assure les corrections et les évolutions après la livraison.
+
+En contrepartie, le prix est plus élevé que le no-code ou qu'un freelance junior. Vous avez moins de liberté sur les technologies, car chaque agence a ses outils. Et la communication est parfois plus formelle.
+
+| Compétence | No-code | Freelance | Agence |
+|------------|---------|-----------|--------|
+| Design original | Non | Variable | Oui |
+| SEO technique | Non | Variable | Oui |
+| Rédaction des textes | Non | Non | Oui |
+| Stratégie de conversion | Non | Non | Oui |
+| Délai prévisible | Oui | Variable | Oui |
+| Autonomie après la livraison | Oui | Variable | Oui |
+| Rapport qualité-prix | Oui | Oui | Variable |
+
+Côté budget, sur le marché, une landing page réalisée en agence se trouve à partir de 900 € environ, et un site vitrine à partir de 2 500 €. En dessous, regardez de près ce qui est réellement livré.
+
+## Et MSD Media, dans quelle catégorie ?
+
+MSD Media est une agence web basée à Annecy, fondée en juin 2025 par Maxens Soldan. Nous réalisons des [landing pages](https://msd-media.com/creation-landing-page/), des sites vitrines et des projets sur mesure. Sur les critères de ce comparatif, voici ce que nous faisons :
+
+- le délai : une première version en 7 jours, la version finale en 21 jours à compter de la réception de vos éléments ;
+- les ajustements : ils sont inclus jusqu'à votre validation ;
+- l'autonomie : un site vitrine est livré avec un CMS pour gérer vous-même vos textes et vos images ;
+- la propriété : le code source, le domaine et les accès vous sont remis dès le règlement du solde ;
+- les rendez-vous : ils se tiennent en visio.
+
+Nous ne sommes pas la bonne réponse à tous les projets. Pour tester une idée avec quelques centaines d'euros, un outil no-code fera l'affaire, et nous vous le dirons. Nos prix sont publiés sur [la page tarifs](https://msd-media.com/tarifs/), et notre fonctionnement est décrit sur la page [agence web à Annecy](https://msd-media.com/agence-web-annecy/). Pour parler de votre projet, [réservez un appel](https://msd-media.com/reserver-un-appel/).
+
+## Questions fréquentes
+
+### Peut-on combiner no-code, freelance et agence ?
+
+Oui. Vous pouvez créer un premier site en no-code pour tester votre offre, puis confier la refonte à une agence une fois l'offre et le marché validés.
+
+### Un freelance junior peut-il réaliser un site vitrine ?
+
+Oui, pour un site simple et bien cadré. Un freelance junior facture en général 150 à 300 € par jour en France. La qualité varie beaucoup à ce niveau d'expérience, et les textes, le référencement et le suivi après la livraison restent souvent à votre charge.
+
+### Combien coûte un freelance pour créer un site web ?
+
+En France en 2026, comptez 150 à 300 € par jour pour un junior, 300 à 500 € pour un profil confirmé et 500 à 900 € pour un senior. Une landing page demande de 2 à 10 jours selon le profil. Le budget d'un projet confié à un freelance se situe le plus souvent entre 500 et 3 000 €.
+
+### Quelle solution choisir pour le site d'un restaurant ?
+
+Un outil no-code comme Squarespace ou Wix peut suffire si vous n'avez pas d'ambition forte sur Google. Si vous voulez apparaître sur une recherche du type « restaurant » suivi du nom de votre ville, une agence locale qui travaille le référencement sera plus efficace.
+
+### Une agence web à moins de 500 € est-elle fiable ?
+
+Méfiez-vous. À ce prix, vous obtenez en général un modèle légèrement modifié, sans vraie stratégie. Sur le marché, un travail sérieux avec stratégie et référencement démarre plutôt autour de 900 à 1 000 €.
+
+### Quelle est l'option la plus rapide pour mettre un site en ligne ?
+
+Le no-code : un site peut être en ligne en 1 à 7 jours. Comptez 7 à 30 jours avec un freelance et 10 à 45 jours avec une agence. Avec un freelance, le délai dépend aussi de sa disponibilité, car les bons profils sont souvent réservés à l'avance.

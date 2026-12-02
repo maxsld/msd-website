@@ -1,67 +1,119 @@
 ---
 status: "published"
-title: "WordPress ou Sur Mesure : Que Choisir en 2026 ?"
+title: "WordPress ou site sur mesure à Annecy : que choisir en 2026 ?"
+seoTitle: "WordPress ou site sur mesure : que choisir en 2026 ?"
 date: "2026-06-28"
-description: "Coût réel, vitesse, sécurité, maintenance : la comparaison honnête entre WordPress et un site codé sur mesure, selon la taille de votre projet."
+description: "WordPress ou site sur mesure : coût, vitesse, sécurité, maintenance et autonomie comparés, avec les cas où WordPress reste le bon choix pour votre projet."
 image: "https://msd-media.com/assets/img/stock/photo-1547658719-da2b51169166.webp"
 tags: ["site web", "Annecy", "WordPress", "comparatif", "création site"]
 slug: "wordpress-vs-site-sur-mesure-annecy-2026"
 keyword: "WordPress vs développement sur mesure Annecy"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-WordPress convient si vous voulez un site administrable, économique et standard. Le sur mesure devient préférable si la performance, la sécurité, le design, le SEO technique ou la conversion sont prioritaires. À Annecy, le bon choix dépend surtout de votre ambition commerciale : simple présence en ligne ou actif digital pensé pour générer des demandes qualifiées.
+WordPress convient si vous publiez du contenu très souvent, si votre budget de départ est serré ou si une équipe technique peut l'entretenir. Un site codé sur mesure convient mieux à une vitrine ou à une landing page qui doit transformer des visiteurs en demandes : il est plus rapide, plus simple à sécuriser, et il n'a pas d'extensions à mettre à jour. Sa limite : un changement de structure passe par un développeur. Les textes et les images restent modifiables par vous si le site est livré avec un CMS.
 
-Vous hésitez entre WordPress et un développement sur mesure pour votre site à Annecy ?
+*Transparence : cet article est écrit par MSD Media, agence web à Annecy, qui conçoit uniquement des sites sur mesure. Nous expliquons pourquoi, et dans quels cas WordPress reste un choix défendable.*
 
-C'est la bonne question à se poser. Et la réponse honnête : **ça dépend de votre projet**, pas de la mode du moment.
+## WordPress ou sur mesure : quelles différences ?
 
-Voici un comparatif sans parti pris commercial — même si, spoiler, MSD Media ne fait que du sur-mesure. Nous vous expliquons pourquoi, et surtout dans quels cas WordPress reste un choix défendable.
+WordPress est un logiciel prêt à l'emploi, que l'on habille avec un thème et que l'on complète avec des extensions. Un site sur mesure est écrit directement en HTML, CSS et JavaScript, sans cette couche logicielle. Presque toutes les différences viennent de là.
 
----
+| Critère | WordPress | Site codé sur mesure |
+|---|---|---|
+| Mise en route | Rapide, avec beaucoup de thèmes et d'extensions disponibles | Tout est conçu et écrit pour le projet |
+| Coût de départ | Plus bas avec un thème générique | Plus élevé |
+| Frais récurrents | Licence de thème premium et extensions payantes à renouveler | Ni licence de thème ni extension payante |
+| Sécurité | Cible fréquente des attaques automatisées, chaque extension est une porte d'entrée possible | Pas d'extension tierce, donc pas de faille liée à une extension |
+| Vitesse | Un thème et une dizaine d'extensions chargent beaucoup de code inutile | Pas de surcouche, des pages plus légères |
+| Maintenance | Mises à jour continues de WordPress, du thème et de chaque extension | Pas d'extensions à suivre |
+| SEO technique | Passe par une extension à configurer | Écrit directement dans le code |
+| Textes et images | Modifiables par vous, sans coder | Modifiables par vous si le site est livré avec un CMS |
 
-## WordPress : ce qui marche, ce qui coince
+## Quels sont les avantages et les limites de WordPress ?
 
-**Ce qui marche :**
-- Mise en route rapide, beaucoup de thèmes et plugins disponibles
-- Coût d'entrée plus bas si vous partez sur un thème générique
-- Vous pouvez modifier des textes et des images vous-même sans coder
+WordPress est rapide à lancer et peu coûteux au départ. Ses limites apparaissent ensuite, sur la sécurité, la vitesse et l'entretien.
 
-**Ce qui coince, surtout à Annecy où la concurrence locale se joue à des détails :**
-- **Sécurité** : WordPress alimente plus de 40% des sites web dans le monde — et c'est exactement pour ça qu'il est la cible n°1 des attaques automatisées. Chaque plugin ajouté est une porte d'entrée potentielle.
-- **Performance** : un thème + 10-15 plugins (formulaire, SEO, cache, sécurité, builder de page) charge énormément de code inutile. Résultat fréquent : score PageSpeed mobile entre 50 et 70/100.
-- **Maintenance continue** : mises à jour de WordPress, du thème, de chaque plugin — sans quoi les failles de sécurité s'accumulent. Ce n'est jamais "fini".
-- **Dépendance** : changer d'hébergeur, de thème ou de développeur devient compliqué une fois que tout est imbriqué dans l'écosystème WordPress.
+Ses avantages sont réels. La mise en route est rapide, avec beaucoup de thèmes et d'extensions disponibles. Le coût d'entrée est plus bas si vous partez d'un thème générique. Vous modifiez vos textes et vos images vous-même, sans coder.
 
-## Développement sur mesure : ce qui change concrètement
+Quatre limites reviennent.
 
-Un site codé en HTML/CSS/JS natif (sans WordPress) élimine la couche logicielle qui pose problème :
+La sécurité. WordPress équipe une très grande part des sites web dans le monde, et c'est pour cette raison qu'il est une cible fréquente des attaques automatisées. Chaque extension ajoutée est une porte d'entrée possible.
 
-- **Zéro plugin, zéro vulnérabilité liée à un plugin tiers** : il n'y a rien à pirater au niveau de l'infrastructure, parce qu'il n'y a pas de serveur WordPress exposé.
-- **Performance maximale** : sans surcouche, un site sur mesure charge généralement en moins d'1,5 seconde, contre 3 à 5 secondes pour un WordPress mal optimisé. Sur mobile, où se joue l'essentiel des recherches locales à Annecy, chaque seconde compte pour le taux de conversion.
-- **SEO technique plus simple à maîtriser** : pas de plugin SEO à configurer, le code est écrit directement pour répondre aux attentes de Google (balises, schema, Core Web Vitals).
-- **Pas d'abonnement caché** : pas de licence de thème premium à renouveler, pas de plugin payant annuel qui s'accumule.
+La performance. Un thème et une dizaine d'extensions (formulaire, SEO, cache, sécurité, constructeur de pages) chargent beaucoup de code dont la page n'a pas besoin. Le score PageSpeed sur mobile s'en ressent souvent.
 
-**La contrepartie honnête** : les changements de structure (nouvelle section, nouvelle fonctionnalité) passent par un développeur. Pour le quotidien, un site vitrine MSD Media inclut un CMS qui vous permet de modifier vous-même vos textes et vos images, sans coder.
+La maintenance. Il faut mettre à jour WordPress, le thème et chaque extension, sans quoi les failles de sécurité s'accumulent. Ce travail ne s'arrête jamais.
 
-## Dans quel cas WordPress reste pertinent
+La dépendance. Une fois le site imbriqué dans son thème et ses extensions, changer d'hébergeur, de thème ou de développeur devient compliqué.
 
-Soyons clairs : WordPress n'est pas "mauvais" en soi. Il reste pertinent si :
-- Vous publiez du contenu très fréquemment vous-même (blog quotidien, e-commerce avec catalogue qui change tout le temps)
-- Votre budget initial est très contraint et vous acceptez le compromis performance/sécurité
-- Vous avez déjà une équipe technique en interne capable de le maintenir sérieusement
+## Que change un site codé sur mesure ?
 
-Si aucun de ces cas ne vous correspond, et que votre site à Annecy doit surtout **convertir un visiteur en client rapidement**, le sur-mesure prend l'avantage sur quasiment tous les critères qui comptent : vitesse, sécurité, SEO local, image de sérieux.
+Un site sur mesure supprime la couche logicielle qui pose ces problèmes. Il n'y a ni thème, ni extension, ni mise à jour à surveiller.
 
-## Le vrai critère de décision
+Côté sécurité, l'absence d'extension tierce supprime les failles liées aux extensions.
 
-La question à vous poser n'est pas "WordPress ou sur mesure", c'est : **est-ce que je vais gérer mon site comme un média (contenu fréquent) ou comme une vitrine commerciale (conversion) ?**
+Côté vitesse, la page ne charge que ce dont elle a besoin. Un site sur mesure s'affiche en général nettement plus vite qu'un WordPress mal optimisé. Sur mobile, où se font beaucoup de recherches locales, cette vitesse pèse sur le nombre de visiteurs qui vont jusqu'au formulaire. Notre article sur [ce que coûte la lenteur d'un site web](https://msd-media.com/blog/articles/vitesse-performance-site-web-annecy-2026/) détaille ce lien.
 
-- Média / blog très actif → WordPress peut se justifier, à condition d'investir dans la maintenance.
-- Vitrine, landing page, génération de leads à Annecy → le sur-mesure élimine les frictions de performance et de sécurité qui freinent la conversion.
+Côté référencement, il n'y a pas d'extension SEO à configurer. Les balises, les données structurées et les Core Web Vitals sont traités directement dans le code.
 
-Chez MSD Media, on ne propose que du sur-mesure parce que c'est ce qui correspond à 90% des projets qu'on accompagne à Annecy : des entreprises qui veulent un site rapide, fiable, qui convertit — pas une usine à gérer.
+Côté budget, vous n'avez ni licence de thème premium à renouveler, ni extensions payantes qui s'additionnent chaque année.
 
----
+La contrepartie existe. Ajouter une section ou une fonctionnalité passe par un développeur. Pour le quotidien, tout dépend de ce que livre le prestataire : sans outil d'édition, la moindre correction de texte repasse par lui. Posez la question avant de signer.
 
-**Vous hésitez encore entre les deux options pour votre projet à Annecy ?** [Réservez un appel découverte gratuit](https://msd-media.com/reserver-un-appel/) : nous regardons votre besoin concret et nous vous disons honnêtement ce qui convient, même si la réponse n'est pas "sur mesure".
+## Dans quels cas WordPress reste-t-il le bon choix ?
+
+WordPress n'est pas mauvais en soi. Il reste le bon choix dans trois cas :
+
+- vous publiez vous-même du contenu très souvent : un blog quotidien, ou une boutique en ligne dont le catalogue change sans cesse ;
+- votre budget de départ est très serré, et vous acceptez le compromis sur la performance et la sécurité ;
+- vous avez en interne une équipe technique capable de l'entretenir sérieusement.
+
+Si aucun de ces cas n'est le vôtre, et que votre site doit surtout transformer un visiteur en client, le sur mesure prend l'avantage sur la vitesse, la sécurité, le référencement local et l'image de sérieux.
+
+## Comment trancher pour votre projet ?
+
+Demandez-vous comment vous allez utiliser le site : comme un média, avec du contenu publié en continu, ou comme une vitrine commerciale, dont le rôle est d'obtenir des demandes.
+
+| Votre usage | Ce qui convient | À quelle condition |
+|---|---|---|
+| Média ou blog très actif | WordPress peut se justifier | Prévoir un budget de maintenance |
+| Vitrine, landing page, recherche de contacts | Le sur mesure | Vérifier comment vous modifierez vos textes et vos images |
+
+Dans le second cas, le sur mesure retire les problèmes de performance et de sécurité qui freinent la conversion.
+
+## Pourquoi nous travaillons en sur mesure chez MSD Media
+
+Nous ne proposons que du sur mesure parce que les entreprises que nous accompagnons attendent d'abord un site rapide et fiable, qui amène des demandes, sans logiciel à entretenir.
+
+Nous traitons la question de l'autonomie dès le départ. Un site vitrine MSD Media inclut un CMS : vous modifiez vos textes et vos images vous-même, sans coder. Seuls les changements de structure passent par un développeur. Sur la dépendance, le code source, le nom de domaine et les accès vous sont remis dès le règlement du solde. Si vous préférez tout déléguer après la mise en ligne, la maintenance passe par [MSD Care](https://msd-media.com/tarifs/msd-care/), en option.
+
+Un exemple de ce que donne cette approche : sur le site vitrine sur mesure d'[Aristoï Academia](https://msd-media.com/realisations/aristoi-academia/), cabinet de conseil à Nice, le score PageSpeed mobile est passé de 74 à 98/100 et le poids de la page de 31,9 Mo à 0,61 Mo (mesures du 28 novembre 2026, méthode détaillée sur la page de la réalisation).
+
+La page [création de site web à Annecy](https://msd-media.com/creation-site-web-annecy/) décrit notre façon de travailler. Si vous hésitez encore, [réservez un appel](https://msd-media.com/reserver-un-appel/) en visio : nous regardons votre besoin et nous vous disons ce qui convient, même si la réponse n'est pas le sur mesure.
+
+## Questions fréquentes
+
+### WordPress est-il moins sécurisé qu'un site sur mesure ?
+
+Il est plus exposé. WordPress équipe une très grande part des sites, ce qui en fait une cible fréquente des attaques automatisées, et chaque extension ajoutée est une porte d'entrée possible. Un site sur mesure n'a pas d'extension tierce, donc pas de faille de ce type. Un WordPress mis à jour sérieusement reste une option correcte.
+
+### Un site sur mesure est-il plus rapide qu'un site WordPress ?
+
+En général, oui. Un WordPress charge le code de son thème et de ses extensions, même quand la page n'en a pas besoin. Un site sur mesure ne charge que ce qui sert, ce qui se voit surtout sur mobile.
+
+### Peut-on modifier soi-même un site codé sur mesure ?
+
+Oui pour les textes et les images, si le site est livré avec un CMS. C'est le cas d'un site vitrine MSD Media. Les changements de structure, comme une nouvelle section ou une nouvelle fonctionnalité, passent par un développeur.
+
+### WordPress coûte-t-il moins cher qu'un site sur mesure ?
+
+Au départ, oui, surtout avec un thème générique. Il faut ensuite compter les licences de thème premium, les extensions payantes à renouveler et la maintenance continue. Comparez le coût sur plusieurs années, pas seulement le premier devis.
+
+### Dans quels cas choisir WordPress ?
+
+Quand vous publiez vous-même du contenu très souvent, quand votre budget de départ est très serré, ou quand vous avez une équipe technique pour l'entretenir. En dehors de ces cas, un site sur mesure convient mieux à une vitrine ou à une landing page qui doit obtenir des demandes.
+
+### Peut-on changer facilement de thème ou de prestataire avec WordPress ?
+
+Pas toujours. Une fois le site imbriqué dans son thème et ses extensions, changer d'hébergeur, de thème ou de développeur devient compliqué. Avant de signer, demandez quelles extensions seront installées et qui en assurera les mises à jour.

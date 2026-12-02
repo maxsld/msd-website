@@ -12,7 +12,11 @@ category: "Entrepreneuriat"
 
 # Ce que le coaching avec Maxime Sciare m'a débloqué en tant que dirigeant d'agence
 
-Diriger [MSD Media](https://msd-media.com/), c'est prendre des dizaines de décisions structurantes pour sa boîte par semaine, souvent seul. Le risque, ce n'est pas de manquer d'idées, c'est de ne plus voir ses propres angles morts.
+## Réponse courte
+
+J'ai fait deux séances de coaching avec Maxime Sciare, coach professionnel, à plusieurs mois d'écart. La première m'a fait découvrir un blocage que je ne voyais pas, la crainte du jugement des autres, et m'a donné le courage de lancer MSD Media. La seconde, à un moment où ma vie personnelle était bousculée, m'a rendu ma vision d'entrepreneur et mon énergie. Sa méthode repose sur l'écoute et les questions, pas sur une liste d'actions à cocher. Je le recommande, et je sponsorise son spectacle L'Impulsion LIVE.
+
+Diriger [MSD Media](https://msd-media.com/), c'est prendre des dizaines de décisions structurantes pour sa boîte par semaine, souvent seul. On ne manque pas d'idées. Le risque, c'est de ne plus voir ses propres angles morts.
 
 Avec [Maxime Sciare](https://maximesciare.com/), coach professionnel, j'ai fait ce travail-là à deux reprises, à plusieurs mois d'écart. Deux fois où je suis reparti avec bien plus qu'un plan d'action : la première, le courage de lancer mon agence malgré le regard des autres. La seconde, une vision retrouvée et l'énergie qui va avec, celle qui m'a permis de la faire tourner à plein régime jusqu'à travailler aujourd'hui avec des entreprises multinationales.
 

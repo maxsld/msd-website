@@ -104,7 +104,7 @@ Pour une agence, l'intérêt tient à l'espace multi-clients : tous les sites so
 | Rapports à votre marque | Oui, avec résumé rédigé | Oui, PDF mensuels | Oui, illimités | Oui |
 | Modèle de prix | Forfait par équipe | Par site client + forfait annuel | Complément d'abonnement | Par client |
 
-La lecture est assez nette. Pour une agence qui veut **vendre un service exécuté** sous son nom, Sedestral couvre le plus de terrain, Sorank reste plus simple à refacturer site par site. Pour une agence qui garde l'exécution en interne et cherche surtout **des données et des rapports**, SE Ranking et AgencyAnalytics font très bien le travail, à moindre coût.
+La lecture est assez nette. Pour une agence qui veut vendre un service exécuté sous son nom, Sedestral couvre le plus de terrain, Sorank reste plus simple à refacturer site par site. Pour une agence qui garde l'exécution en interne et cherche surtout des données et des rapports, SE Ranking et AgencyAnalytics font très bien le travail, à moindre coût.
 
 ## Quel logiciel choisir selon votre agence
 

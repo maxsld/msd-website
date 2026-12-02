@@ -1,152 +1,144 @@
 ---
 status: "published"
-title: "Ranker sur ChatGPT et Google avec une Seule Page"
+title: "Landing page : être classé sur Google et cité par ChatGPT"
+seoTitle: "Landing page visible sur Google et ChatGPT : la structure"
 date: "2026-04-09"
-description: "Comment structurer une landing page pour qu'elle satisfasse à la fois l'algorithme de Google et les moteurs de réponse génératifs."
+description: "Une seule landing page peut se classer sur Google et être citée par ChatGPT. Les sept sections à prévoir, les données structurées et les réglages techniques."
 image: "https://msd-media.com/assets/img/maxens-soldan-fondateur-ceo-msd-media-annecy.webp"
 tags: ["landing page", "ChatGPT", "SEO", "GEO", "conversion", "MSD Media"]
 slug: "landing-page-chatgpt-google"
 keyword: "landing page ChatGPT Google ranking 2026 structure"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-Une landing page peut ranker sur Google et être comprise par ChatGPT si elle combine une structure SEO propre avec des réponses explicites. Il faut une promesse claire, des sections bien nommées, des preuves, des données structurées, des FAQ utiles et un contenu assez précis pour être cité par une IA sans perdre sa force commerciale.
+Une seule landing page peut se classer sur Google et être reprise par ChatGPT : vous n'avez pas besoin de deux contenus. Les deux lisent en grande partie les mêmes signaux : une structure nette, des réponses directes, des preuves, des données structurées et une identité d'entreprise cohérente. Sept sections suffisent : un titre qui répond à la requête, une courte FAQ placée tôt, des réalisations chiffrées, un process, des prix, le balisage JSON-LD et une prise de rendez-vous. La structure augmente vos chances, mais personne ne peut promettre une position ni une citation.
 
-La plupart des gens pensent que SEO et GEO nécessitent des contenus séparés. C'est faux. Une landing page bien construite peut simultanément :
-- Ranker sur Google pour des requêtes commerciales locales
-- Être citée par ChatGPT quand un prospect demande "quelle agence web à [ville] ?"
-- Convertir les visiteurs en leads qualifiés
+## Faut-il une page pour Google et une autre pour ChatGPT ?
 
-Voici la structure exacte.
-
----
-
-## Pourquoi la même page peut servir SEO et GEO
-
-### Les signaux communs
-
-Certains signaux bénéficient à la fois au SEO et au GEO :
+Non. On entend souvent que le SEO et le GEO, c'est-à-dire l'optimisation pour les moteurs de réponse comme ChatGPT, demandent des contenus séparés. C'est faux : la plupart des signaux servent aux deux.
 
 | Signal | Impact SEO | Impact GEO |
 |--------|-----------|-----------|
-| Contenu structuré (H2, listes) | Lecture sémantique de Google | Extraction facile par les LLMs |
-| FAQ avec réponses directes | Featured snippets | Citations directes dans les réponses IA |
-| Données structurées schema.org | Rich results | Source fiable pour les LLMs |
-| Autorité et cohérence de l'entité | Ranking global | Crédibilité pour être cité |
-| Contenu chiffré et précis | Pertinence | Citabilité (les IA adorent les chiffres) |
+| Contenu structuré (H2, listes) | Lecture sémantique de Google | Extraction facile par les modèles de langage |
+| FAQ avec réponses directes | Extraits mis en avant dans les résultats | Citations directes dans les réponses IA |
+| Données structurées schema.org | Résultats enrichis | Source fiable pour les modèles de langage |
+| Autorité et cohérence de l'entité | Classement global | Crédibilité pour être cité |
+| Contenu chiffré et précis | Pertinence | Passages faciles à citer |
 
-### La différence principale
+La différence tient à ce que chacun demande en plus. Le SEO veut des mots-clés ciblés et des liens internes. Le GEO veut une identité d'entité forte et des mentions sur d'autres sites. Une bonne landing page sert les deux, et garde son troisième rôle : transformer le visiteur en demande de contact. Pour le volet IA seul, voyez notre méthode pour [apparaître dans ChatGPT et Perplexity](https://msd-media.com/blog/articles/apparaitre-chatgpt-perplexity-google-ia/).
 
-Le SEO nécessite des mots-clés ciblés et une structure de liens internes. Le GEO nécessite une identité d'entité forte et des mentions tierces. Mais une bonne landing page peut servir les deux.
+!!outil **Testez votre site gratuitement.** Notre outil [ChatGPT peut-il lire mon site ?](https://msd-media.com/outils/chatgpt-peut-il-lire-mon-site/) vérifie en 10 secondes si les robots de ChatGPT, Claude, Perplexity et Gemini ont accès à vos pages, et ce qui les gêne.
 
----
+## Dans quel ordre construire la page ?
 
-## La structure optimale en 2026
+En sept sections, de la réponse à la prise de rendez-vous.
 
-### Section 1 : Hero — répondre à la requête principale immédiatement
+| Ordre | Section | Ce qu'elle apporte |
+|---|---|---|
+| 1 | Hero | Un H1 qui reprend la requête et y répond, avec promesse, preuve et bouton |
+| 2 | Mini-FAQ | Des réponses courtes et chiffrées, placées tôt dans la page |
+| 3 | Réalisations | Des exemples avec leur adresse, un résultat mesuré, un témoignage nommé |
+| 4 | Process | Des étapes numérotées, avec leurs délais |
+| 5 | Tarifs | Des prix affichés, pour les requêtes « prix » et « tarif » |
+| 6 | Données structurées | Organization, LocalBusiness, FAQPage et WebPage en JSON-LD |
+| 7 | Appel final | Un bouton et un agenda de réservation intégré |
 
-Votre H1 doit contenir le mot-clé principal ET une réponse directe à la question que se pose votre prospect.
+Les sections qui suivent détaillent ces points. La septième tient en une ligne : terminez par un bouton et un système de réservation intégré, comme Cal.com ou Calendly, pour que le visiteur prenne rendez-vous sans passer par un formulaire.
 
-❌ Mauvais : "Bienvenue chez MSD Media"
-✅ Bon : "Agence web à Strasbourg – Landing pages et sites sur mesure livrés en 21 jours"
+## Que doit dire le haut de la page ?
 
-Ajoutez immédiatement sous le titre :
-- La promesse principale (chiffrée si possible)
-- Une preuve sociale (note Trustpilot, nombre de clients)
-- Un CTA clair
+Le haut de la page répond à la requête, tout de suite. Le H1 contient le mot-clé principal et une réponse directe à la question que se pose le prospect. « Bienvenue chez MSD Media » ne répond à rien. « Agence web à Strasbourg : landing pages et sites sur mesure » dit le lieu et le service.
 
-### Section 2 : FAQ au-dessus de la ligne de flottaison
+Sous le titre, ajoutez la promesse principale, chiffrée si possible, une preuve sociale comme une note d'avis ou un nombre de clients, et un bouton clair.
 
-C'est contre-intuitif, mais placer une mini-FAQ dans les premiers 500 mots de votre page augmente dramatiquement les chances d'apparition dans les AI Overviews ET dans les réponses ChatGPT.
+Placez ensuite une mini-FAQ dans les 500 premiers mots. C'est contre-intuitif sur une page de vente, mais une réponse courte placée tôt est plus facile à reprendre, dans les AI Overviews de Google comme dans une réponse de ChatGPT. Voici le format, sur une question de délai :
 
-Format idéal :
+> Combien de temps pour créer une landing page ? MSD Media livre une première version en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments. Les ajustements sont inclus jusqu'à votre validation.
 
-**Combien coûte une landing page à Strasbourg ?**
-Une landing page sur mesure à Strasbourg coûte entre 300 € et 3 500 € selon la complexité, le copywriting et l'intégration. MSD Media livre des landing pages sur mesure en 21 jours (voir nos [tarifs](https://msd-media.com/tarifs/)).
+Sur une question de prix, donnez une fourchette du marché et ce qui la fait varier :
 
-**Combien de temps pour créer une landing page ?**
-MSD Media livre une première version en 7 jours et la version finale en 21 jours calendaires. Les révisions sont illimitées jusqu'à validation.
+> Combien coûte une landing page à Strasbourg ? Une landing page sur mesure à Strasbourg coûte entre 300 € et 3 500 € selon la complexité, le copywriting et l'intégration.
 
-Ces réponses directes, chiffrées et signées de votre nom d'entreprise sont exactement ce que les IA extraient pour leurs réponses.
+Ces réponses sont directes, chiffrées, et la première porte le nom de l'entreprise. Ce sont les passages qu'une IA peut extraire tels quels.
 
-### Section 3 : Réalisations avec données concrètes
+## Quelles preuves, quel process et quels prix afficher ?
 
-Les IA et Google valorisent les preuves concrètes. Ne dites pas "nous créons de belles landing pages". Montrez :
-- Des exemples avec URLs
-- Des métriques ("taux de conversion passé de 1,2% à 4,8%")
-- Des témoignages clients avec nom et entreprise
+Des faits vérifiables, des étapes numérotées et, si vous le pouvez, vos prix.
 
-### Section 4 : Process détaillé
+Google comme les IA donnent plus de poids à un fait précis qu'à une formule. « Nous créons de belles landing pages » ne prouve rien. Montrez des exemples avec leur adresse, un résultat mesuré avec sa période, et des témoignages qui donnent le nom et l'entreprise du client.
 
-Un process structuré en étapes numérotées est ultra-citable par les IA :
+Le process se présente en étapes numérotées. Le nôtre en compte quatre :
 
-1. Appel découverte (30 min) — comprendre votre offre et votre cible
-2. Brief et maquette (J+2) — wireframe validé avec vous
-3. Développement (J+3 à J+12) — intégration complète
-4. Révisions et mise en ligne (J+13-14)
+1. Brief et lancement : un appel en visio pour comprendre votre offre et votre cible.
+2. Maquette et textes : vous validez la maquette avant le développement.
+3. Développement de la page.
+4. Livraison : mise en ligne, puis ajustements jusqu'à votre validation.
 
-Les LLMs adorent les listes numérotées avec des détails temporels ou chiffrés.
+La première version arrive en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments. Une liste numérotée avec des délais se cite facilement, parce que chaque ligne se comprend seule.
 
-### Section 5 : Tarifs transparents
+Reste la question des prix. Les afficher divise, mais les requêtes qui contiennent « prix » ou « tarif » viennent de personnes proches de la décision. Une page qui publie ses prix peut leur répondre, une page qui les cache ne le peut pas. Les nôtres sont sur [la page tarifs](https://msd-media.com/tarifs/).
 
-Afficher vos prix est controversé mais très efficace pour le SEO local ET le GEO. Les requêtes avec "prix" ou "tarif" ont une forte intention commerciale et les IA citent volontiers les prestataires qui affichent leurs prix.
+## Quelles données structurées ajouter ?
 
-### Section 6 : Données structurées JSON-LD
+Quatre types, en JSON-LD dans le `<head>` de la page :
 
-Dans le `<head>` de la page, implémentez :
-- `Organization` avec tous les champs
-- `LocalBusiness` avec l'adresse et `areaServed`
-- `FAQPage` reprenant les questions de la section 2
-- `WebPage` avec description et breadcrumb
+- `Organization`, avec tous les champs renseignés ;
+- `LocalBusiness`, avec l'adresse et la zone desservie (`areaServed`) ;
+- `FAQPage`, qui reprend les questions de la mini-FAQ ;
+- `WebPage`, avec la description et le fil d'Ariane.
 
-### Section 7 : CTA final et booking direct
+Balisez uniquement ce qui est visible sur la page. Pour comprendre ce que les IA font de ce balisage, lisez notre article sur [schema.org et les données structurées](https://msd-media.com/blog/articles/schema-org-donnees-structurees-ia/).
 
-Terminez par un CTA fort avec un système de booking intégré (Cal.com, Calendly). Les IA de type Perplexity peuvent désormais générer des liens d'action directement dans leurs réponses — avoir un lien de booking public facilite cette intégration.
+## Quels réglages techniques comptent ?
 
----
+Trois : les Core Web Vitals, l'affichage mobile et le poids de la page.
 
-## Les éléments techniques à ne pas négliger
+Google utilise les Core Web Vitals comme signal de classement. Les seuils à viser :
 
-### Core Web Vitals
+- LCP (Largest Contentful Paint) sous 2,5 secondes ;
+- INP sous 200 millisecondes ;
+- CLS sous 0,1.
 
-Google intègre les Core Web Vitals comme signal de ranking. Cibles 2026 :
-- LCP (Largest Contentful Paint) < 2,5s
-- FID / INP < 200ms
-- CLS < 0,1
+Les recherches locales se font souvent sur téléphone. Le texte doit se lire sans zoom, les boutons rester accessibles au pouce et le formulaire rester simple.
 
-Une landing page avec de bonnes performances ranke mieux sur Google ET est chargée plus rapidement par les crawlers IA.
+Pour la vitesse, trois réglages : des images au format WebP, l'attribut `defer` sur les scripts non critiques et `rel="preload"` sur les ressources du haut de page.
 
-### Mobile-first
+## Comment nous appliquons cette structure sur notre page Strasbourg
 
-La majorité des recherches locales se font sur mobile. Votre landing page doit être parfaitement responsive — texte lisible sans zoom, CTA accessibles au pouce, formulaire simple.
+Notre page [agence web à Strasbourg](https://msd-media.com/agence-web-strasbourg/) reprend la plupart de ces points :
 
-### Vitesse de chargement
+- un H1 avec la ville et le service ;
+- les balisages LocalBusiness et FAQPage ;
+- un process en quatre étapes avec ses délais ;
+- la réservation Cal.com intégrée.
 
-Utilisez WebP pour les images, `defer` sur les scripts non-critiques, et `rel="preload"` sur les ressources above-the-fold. Une page qui charge en moins de 2 secondes convertit 2x mieux qu'une page à 4 secondes.
+Un écart avec ce qui précède : la FAQ y est placée en fin de page, pas dans les 500 premiers mots.
 
----
+Si vous voulez cette base pour votre activité, voyez notre offre de [création de landing page](https://msd-media.com/creation-landing-page/).
 
-## Exemple : la page agence web Strasbourg de MSD Media
+## Questions fréquentes
 
-Notre page [agence-web-strasbourg](https://msd-media.com/agence-web-strasbourg/) intègre toutes ces pratiques :
-- H1 avec ville + service + promesse
-- Schema LocalBusiness + FAQPage
-- FAQ au-dessus de la ligne de flottaison
-- Process en 4 étapes avec délais
-- Booking Cal.com intégré
+### Faut-il une page pour le SEO et une autre pour le GEO ?
 
----
+Non, une seule page bien structurée suffit. Ce qui aide Google (mots-clés, structure, liens) aide aussi les IA, qui cherchent un contenu structuré, chiffré et rattaché à une entreprise identifiée.
 
-## FAQ
+### Une landing page longue se classe-t-elle mieux qu'une courte ?
 
-**Faut-il une page séparée pour le SEO et une pour le GEO ?**
-Non. Une seule page bien structurée suffit. Le contenu SEO-friendly (mots-clés, structure, liens) est aussi GEO-friendly (structuré, chiffré, avec identité d'entité forte).
+Pour le référencement local, une page complète, avec FAQ, témoignages et process, se classe en général mieux qu'une page courte. Pour les IA, la structure compte plus que la longueur : des sections nettes et des réponses directes.
 
-**Les landing pages longues ou courtes rankent mieux ?**
-Pour le SEO local, une page de 1 500 à 3 000 mots avec FAQ, témoignages et process complet ranke généralement mieux qu'une page courte. Pour le GEO, la structure importe plus que la longueur.
+### Peut-on classer une landing page sur Google sans blog ?
 
-**Peut-on faire ranker une landing page sans blog ?**
-Oui, sur des requêtes commerciales locales. "Agence web Strasbourg" est une requête où une page de service peut ranker sans blog si elle est bien optimisée et dispose de quelques backlinks locaux.
+Oui, sur des requêtes commerciales locales. Sur une requête comme « agence web Strasbourg », une page de service peut se classer sans blog si elle est bien optimisée et reçoit quelques liens de sites locaux.
 
-**MSD Media peut-il créer ce type de landing page ?**
-C'est exactement notre spécialité. Chaque site MSD Media est optimisé pour ranker sur Google ET être cité par les IA. [Réservez un appel de 30 minutes.](https://msd-media.com/reserver-un-appel/)
+### Comment faire citer sa landing page par ChatGPT ?
+
+Donnez des réponses courtes, chiffrées et signées du nom de votre entreprise, placées tôt dans la page. Ajoutez les données structurées Organization, LocalBusiness et FAQPage, et des preuves vérifiables. Aucune méthode n'assure la citation : elle rend seulement la page plus facile à reprendre.
+
+### Faut-il afficher ses prix pour être cité par les IA ?
+
+Ce n'est pas obligatoire, mais c'est utile. Les requêtes avec « prix » ou « tarif » viennent de personnes proches de la décision, et seule une page qui publie ses prix peut leur répondre directement.
+
+### MSD Media crée-t-elle ce type de landing page ?
+
+Oui. Nous créons des landing pages sur mesure, structurées pour être lues par Google et par les IA, avec une première version en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments. Nous ne promettons ni position sur Google ni citation par une IA.

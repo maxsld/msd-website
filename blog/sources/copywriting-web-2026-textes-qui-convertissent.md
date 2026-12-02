@@ -1,248 +1,184 @@
 ---
 status: "published"
-title: "Copywriting Web : Écrire des Textes qui Vendent"
+title: "Copywriting web : écrire des textes qui convertissent"
+seoTitle: "Copywriting web : écrire des textes qui convertissent"
 date: "2026-04-22"
-description: "Les principes de copywriting qui font vraiment convertir une page web en 2026, avec des avant/après concrets tirés de projets réels."
+description: "Copywriting web : pourquoi vos textes ne convertissent pas, trois plans d'écriture (PAS, AIDA, BAB), l'ordre d'une page et ce que l'IA change en 2026."
 image: "https://i0.wp.com/css-tricks.com/wp-content/uploads/2020/11/css-gradient.png"
 tags: ["copywriting web", "textes qui convertissent", "rédaction web", "landing page", "conversion", "MSD Media"]
 slug: "copywriting-web-2026-textes-qui-convertissent"
 keyword: "copywriting web 2026"
+updated: "2026-12-01"
 ---
 ## Réponse courte
 
-Un bon copywriting web en 2026 dit rapidement à qui s'adresse l'offre, quel problème elle résout, pourquoi elle est crédible et quelle action faire ensuite. Les textes qui convertissent ne cherchent pas à impressionner : ils clarifient, rassurent, prouvent et guident. Si le visiteur doit deviner votre valeur, il partira avant de remplir le formulaire.
+Un texte de site qui convertit dit vite à qui s'adresse l'offre, quel problème elle règle, pourquoi on peut y croire et quoi faire ensuite. Il parle du lecteur avant de parler de l'entreprise, remplace le jargon et les superlatifs par des faits, et se termine par un appel à l'action qui annonce ce que le visiteur va recevoir. En 2026, il doit aussi répondre directement aux questions, parce que Google AI Overviews, ChatGPT et Perplexity résument la page avant le clic. Un bon texte ne sauve pas une offre mal définie.
 
-La plupart des sites web ne convertissent pas parce qu'ils sont moches. Ils ne convertissent pas parce que leurs textes ne font pas leur travail.
+## Pourquoi les textes d'un site ne convertissent-ils pas ?
 
-Un design impeccable avec des textes vagues génère peu de leads. Un design ordinaire avec des textes précis, directs et centrés sur le lecteur génère des clients. Ce n'est pas une hypothèse — c'est ce que l'analyse de centaines de pages A/B testées démontre depuis 20 ans.
+Pour trois raisons, le plus souvent : ils parlent de l'entreprise au lieu du problème du visiteur, ils emploient un jargon vide, et ils présentent l'offre sans nommer le problème. Un design soigné ne compense pas un texte vague.
 
-En 2026, le copywriting web évolue : Google AI Overviews, ChatGPT et Perplexity résument votre contenu avant même que le visiteur clique. Ça change les règles. Ce guide couvre à la fois les fondamentaux intemporels et les adaptations nécessaires pour cette nouvelle réalité.
+### Ils parlent de l'entreprise, pas du client
 
----
+Beaucoup de sites de PME commencent par une variante de « Bienvenue sur notre site. Nous sommes une entreprise fondée en [année] qui propose [liste de services]. » Ce texte répond à « Qui êtes-vous ? », une question que le visiteur ne se pose pas. Il laisse de côté la sienne : « Pouvez-vous résoudre mon problème ? » Chaque ligne doit faire avancer le lecteur vers l'action, pas l'informer sur l'entreprise.
 
-## Pourquoi la plupart des textes de sites web ne convertissent pas
+### Ils utilisent un jargon qui éloigne
 
-La plupart des textes de sites web ne convertissent pas pour trois raisons : ils parlent de l'entreprise au lieu de répondre au problème du visiteur, ils utilisent un jargon professionnel qui ne veut rien dire ("solutions à valeur ajoutée", "approche holistique"), et ils gomment toute tension en présentant l'offre sans jamais nommer le problème ni son urgence.
+« Solutions à valeur ajoutée », « approche holistique », « expertise pluridisciplinaire » : ces formules passent pour du remplissage et entament la confiance. Un test simple : montrez le titre de votre page d'accueil à quelqu'un qui ne connaît pas votre secteur. S'il ne peut pas dire en cinq secondes ce que vous faites et pour qui, le titre est à réécrire.
 
-### L'erreur la plus fréquente : parler de soi plutôt que du client
+### Ils gomment toute tension
 
-Ouvrez 10 sites de PME au hasard. 8 commenceront par une variante de "Bienvenue sur notre site. Nous sommes une entreprise fondée en [année] qui propose [liste de services]."
+Une demande naît de l'écart entre un problème réel et une solution crédible. Si la page ne nomme ni le problème du prospect ni la raison de le régler maintenant, il n'a aucune raison d'agir.
 
-Ce texte répond à une question que le visiteur ne se pose pas : "Qui êtes-vous ?" Il ne répond pas à la question qu'il se pose vraiment : "Est-ce que vous pouvez résoudre mon problème ?"
+### Un exemple d'avant/après
 
-La règle d'or du copywriting : **chaque ligne de texte doit faire avancer le lecteur vers l'action souhaitée, pas informer sur l'entreprise.**
+Prenons la page d'accueil d'une société de conseil en ressources humaines pour PME.
 
-### Le jargon professionnel qui éloigne
+Avant :
 
-"Solutions à valeur ajoutée", "approche holistique", "expertise pluridisciplinaire", "accompagnement sur-mesure"... Ces formules ne veulent rien dire pour le lecteur. Elles sont perçues comme du remplissage — et elles érodent la confiance.
+> Bienvenue chez HR Partners. Nous accompagnons les entreprises dans leurs démarches RH avec une approche personnalisée et des solutions adaptées à vos besoins.
 
-Un test simple : montrez votre titre de page d'accueil à quelqu'un qui ne connaît pas votre secteur. En 5 secondes, peut-il dire exactement ce que vous faites et pour qui ? Si non, votre copywriting doit changer.
+Après :
 
-### L'absence de tension
+> Recrutez les bons profils en moins de 3 semaines, sans cabinet coûteux. Pour les PME de 10 à 100 collaborateurs qui en ont assez de payer un cabinet de recrutement au prix fort pour un résultat incertain.
 
-La conversion naît de la tension entre un problème réel et une solution crédible. Les sites qui ne convertissent pas ont gommé toute tension — ils présentent leur offre sans jamais nommer le problème que le prospect cherche à résoudre, ni l'urgence de le résoudre maintenant.
+L'offre n'a pas changé. Le point de vue, si : la cible, le délai et l'alternative coûteuse sont nommés, et le visiteur se reconnaît en une phrase.
 
----
+## PAS, AIDA, Before-After-Bridge : quel plan d'écriture choisir ?
 
-## Les frameworks de copywriting qui fonctionnent en 2026
+Choisissez selon la longueur de la page. Un plan d'écriture, ou « framework », est un ordre de construction qui oblige à penser dans le bon ordre.
 
-Un framework est un plan de construction de page qui guide l'écriture. Ce ne sont pas des recettes magiques — c'est une structure qui force à penser dans le bon ordre.
+| Plan | Étapes | Quand l'utiliser |
+|---|---|---|
+| PAS | Problème, agitation, solution | Pages d'atterrissage courtes |
+| AIDA | Attention, intérêt, désir, action | Pages plus longues |
+| Before-After-Bridge | Avant, après, passerelle | Landing pages de services, B2C ou B2B |
 
-### Le framework PAS (Problem – Agitation – Solution)
+### PAS : problème, agitation, solution
 
-C'est le framework le plus ancien et le plus efficace pour les pages d'atterrissage courtes.
+On nomme le problème avec les mots du lecteur. On le rend concret en montrant ce qu'il en coûte de ne pas le régler. On présente ensuite l'offre comme la réponse.
 
-1. **Problem** : Nommer le problème précisément, avec les mots du lecteur
-2. **Agitation** : Rendre le problème concret — les conséquences de ne pas le résoudre
-3. **Solution** : Présenter l'offre comme la réponse naturelle au problème
+Un exemple fictif, pour le site d'un artisan :
 
-**Exemple appliqué à un site d'artisan :**
+> Vous cherchez un plombier à Lyon disponible rapidement, sans attendre deux semaines et sans mauvaise surprise sur la facture. Un dégât des eaux qui attend, ce sont des réparations plus lourdes. Chez Durand Plomberie, nous intervenons sous 4 heures, avec un devis fixe avant le début des travaux.
 
-*"Vous cherchez un plombier à Lyon disponible rapidement, sans attendre 2 semaines et sans mauvaise surprise sur la facture.*
+### AIDA : attention, intérêt, désir, action
 
-*Un dégât des eaux non traité dans les 48 heures peut tripler les dégâts et vous coûter 3 fois plus cher en réparations.*
+C'est un classique de la publicité. Le titre accroche sur le problème ou sur le résultat, pas sur l'entreprise. Le texte montre ensuite que vous comprenez la situation du lecteur, apporte les preuves et les bénéfices, puis se termine par un appel à l'action clair.
 
-*Chez Durand Plomberie, on intervient sous 4 heures avec devis fixe avant le démarrage des travaux."*
+### Before-After-Bridge : avant, après, passerelle
 
-### Le framework AIDA (Attention – Intérêt – Désir – Action)
+On décrit la situation actuelle du prospect, avec ce qu'elle a d'inconfortable, puis celle qu'il souhaite. L'offre relie les deux. Ce plan oblige à penser en résultats : écrivez « un site qui génère des demandes pendant que vous dormez » plutôt que « une refonte de site web ».
 
-Classique de la publicité, adapté au web pour les pages plus longues.
+## Dans quel ordre construire une page qui convertit ?
 
-- **Attention** : Un titre qui accroche sur le problème ou le résultat (pas sur l'entreprise)
-- **Intérêt** : Développer le contexte, montrer qu'on comprend la situation du lecteur
-- **Désir** : Preuves sociales, bénéfices concrets, résultats mesurables
-- **Action** : CTA clair, sans ambiguïté, sans friction
+Dans cet ordre : un titre principal qui porte le message, un sous-titre qui précise, des bénéfices concrets, des preuves vérifiables, puis un appel à l'action. Chaque élément prépare le suivant.
 
-### Le framework Before-After-Bridge
+### Le titre principal (H1)
 
-Idéal pour les landing pages de services B2C ou B2B :
-
-- **Before** : Décrire la situation actuelle du prospect (avec friction, inconfort, perte)
-- **After** : Décrire la situation souhaitée (résultat, tranquillité, gain)
-- **Bridge** : L'offre qui relie les deux
-
-**Ce que ce framework force à faire :** penser en résultats, pas en features. Vous ne vendez pas "une refonte de site web" — vous vendez "un site qui génère des demandes pendant que vous dormez".
-
----
-
-## La structure d'une page qui convertit
-
-L'ordre qui maximise la conversion sur une page web est : titre principal (H1) porteur du message central, sous-titre qui qualifie le prospect, bénéfices concrets (pas des features), preuve sociale vérifiable, puis un CTA clair. Chaque élément prépare le suivant — inverser cet ordre dilue l'impact du message et fait fuir le lecteur avant qu'il n'atteigne l'action.
-
-### 1. Le titre principal (H1) — La décision se prend ici
-
-Votre H1 est lu par presque tous vos visiteurs. Votre contenu sous le premier écran est lu par 20 %. Le titre doit donc contenir à lui seul le message central.
-
-Un bon H1 répond en une phrase à : qui, pour qui, et quel résultat.
+C'est le texte le plus lu de la page, et beaucoup de visiteurs ne vont pas plus loin que le premier écran. Il doit donc porter le message à lui seul et répondre en une phrase à trois questions : qui, pour qui, quel résultat.
 
 | Version faible | Version forte |
 |---|---|
-| "Agence web créative" | "Sites web qui génèrent des clients — pas juste du trafic" |
-| "Cabinet de coaching" | "Retrouvez votre clarté professionnelle en 90 jours" |
-| "Photographe professionnel" | "Des photos de mariage dont vous vous souviendrez dans 30 ans" |
+| « Agence web créative » | « Des sites web qui génèrent des clients, pas seulement du trafic » |
+| « Cabinet de coaching » | « Retrouvez votre clarté professionnelle en 90 jours » |
+| « Photographe professionnel » | « Des photos de mariage dont vous vous souviendrez dans 30 ans » |
 
-### 2. Le sous-titre — Préciser et qualifier
+### Le sous-titre
 
-Le sous-titre amplifie le H1 avec un détail concret : localisation, délai, preuve, différenciation. Il filtre les prospects qualifiés et dissuade les prospects non pertinents — ce qui est une bonne chose.
+Il complète le H1 avec un détail concret : un lieu, un délai, une preuve, une différence. Il retient les prospects qui correspondent et écarte les autres.
 
-### 3. Les bénéfices — Pas les features
+### Les bénéfices, pas les caractéristiques
 
-La distinction feature/bénéfice est au cœur du copywriting.
+Une caractéristique décrit ce que vous faites. Un bénéfice décrit ce que le client y gagne.
 
-- **Feature** : "Nous utilisons Next.js et Tailwind CSS"
-- **Bénéfice** : "Votre site charge en moins de 1,5 seconde sur mobile"
+- Caractéristique : « Nous utilisons Next.js et Tailwind CSS. » Bénéfice : « Votre site charge en moins de 1,5 seconde sur mobile. »
+- Caractéristique : « Rédaction de contenu incluse. » Bénéfice : « Vous recevez une page prête à lancer, sans avoir à écrire une ligne. »
 
-- **Feature** : "Rédaction de contenu incluse"
-- **Bénéfice** : "Vous recevez une page prête à lancer — sans avoir à écrire une ligne"
+Pour chaque caractéristique de votre offre, demandez-vous : « Et donc, qu'est-ce que cela change pour mon client ? »
 
-Pour chaque feature de votre offre, posez-vous la question : "Et donc, qu'est-ce que ça change concrètement pour mon client ?"
+### La preuve sociale
 
-### 4. La preuve sociale — Le levier de confiance n°1
+Les prospects ont l'habitude des faux avis et des promesses gonflées. Seules comptent les preuves précises et vérifiables :
 
-En 2026, la confiance en ligne est plus difficile à obtenir que jamais. Les prospects sont habitués aux faux avis, aux promesses inflationnistes et aux cas clients fictifs. Les preuves sociales qui fonctionnent sont celles qui sont précises et vérifiables :
+- des témoignages avec un nom complet, une photo et une entreprise, pas « Jean, entrepreneur » ;
+- des chiffres précis, avec la période mesurée, plutôt que « résultats impressionnants » ;
+- des logos de clients connus dans votre secteur ;
+- des captures de résultats réels : statistiques, avis Google, positions dans Google.
 
-- Témoignages avec nom complet, photo et entreprise (pas "Jean, entrepreneur")
-- Chiffres spécifiques : "+40 % de demandes de contact en 6 semaines" plutôt que "résultats impressionnants"
-- Logos de clients reconnaissables dans votre secteur
-- Screenshots de résultats réels (analytics, avis Google, ranking SEO)
+### L'appel à l'action (CTA)
 
-### 5. Le CTA — L'erreur la plus coûteuse
-
-Le Call-to-Action est l'élément qui déclenche l'action. Et c'est là que la plupart des sites perdent des clients avec des formulations trop génériques.
+C'est souvent là que la page perd des demandes, avec une formule trop générale. La règle : le bouton décrit ce que le visiteur reçoit, pas ce qu'il fait.
 
 | CTA faible | CTA fort |
 |---|---|
-| "Nous contacter" | "Obtenir mon audit gratuit" |
-| "En savoir plus" | "Voir comment ça fonctionne (3 min)" |
-| "Demander un devis" | "Recevoir une estimation en 24h" |
+| « Nous contacter » | « Recevoir l'analyse de mon site » |
+| « En savoir plus » | « Voir comment ça fonctionne (3 min) » |
+| « Demander un devis » | « Recevoir une estimation en 24 h » |
 
-La règle : le CTA doit décrire ce que le visiteur **reçoit**, pas ce qu'il **fait**.
+L'emplacement des boutons et la longueur du formulaire sont traités dans notre article sur le [taux de conversion d'un site web](https://msd-media.com/blog/articles/ameliorer-taux-conversion-site-web/).
 
----
+## Qu'est-ce que l'IA change au copywriting en 2026 ?
 
-## Le copywriting à l'ère de l'IA : ce qui change en 2026
+Trois choses : Google AI Overviews résume votre contenu avant le clic, ChatGPT et Perplexity recommandent des prestataires à partir de ce qu'ils lisent sur le web, et un texte court ne suffit plus à lui seul.
 
-En 2026, trois changements majeurs affectent le copywriting web : Google AI Overviews résume le contenu avant le clic, ChatGPT et Perplexity recommandent directement des prestataires à partir du contenu web, et le texte court seul ne suffit plus — il doit être complété par du contenu de profondeur structuré. Ignorer ces évolutions revient à écrire uniquement pour des visiteurs humains, alors qu'une part croissante du trafic passe désormais par un résumé généré par IA.
+### Google résume votre page avant le clic
 
-### Google AI Overviews résume votre contenu avant le clic
-
-Depuis mi-2024, Google affiche des résumés générés par IA en haut des résultats pour de nombreuses requêtes. Votre texte peut être cité dans ces résumés — ou ignoré.
-
-Pour être cité, votre contenu doit :
-- Répondre directement aux questions en quelques phrases (pas après 3 paragraphes d'introduction)
-- Utiliser des structures claires : listes, définitions, tableaux
-- Donner des chiffres et des faits précis que l'IA peut extraire facilement
+Google affiche des résumés générés par IA en haut des résultats pour de nombreuses requêtes. Votre texte peut y être cité, ou ignoré. Pour être cité, répondez à la question en quelques phrases au début de la section, pas après trois paragraphes d'introduction. Utilisez des listes, des définitions et des tableaux. Donnez des chiffres et des faits précis, faciles à extraire.
 
 ### ChatGPT et Perplexity recommandent des prestataires
 
-De plus en plus d'utilisateurs demandent directement à ChatGPT "quelle est la meilleure agence web à Strasbourg ?" ou "qui peut m'aider à créer une landing page ?". Ces moteurs génératifs se basent sur le contenu web pour formuler leurs réponses.
+Des utilisateurs leur demandent directement « quelle est la meilleure agence web à Strasbourg ? » ou « qui peut m'aider à créer une landing page ? ». Ces outils s'appuient sur le contenu du web pour répondre. Pour y apparaître, mentionnez explicitement votre localisation et vos types de clients, décrivez ce qui vous différencie avec des termes précis, et faites-vous citer sur d'autres sites : presse, annuaires, partenaires. Notre guide pour [apparaître dans ChatGPT, Perplexity et Google](https://msd-media.com/blog/articles/apparaitre-chatgpt-perplexity-google-ia/) détaille la méthode.
 
-Pour apparaître dans ces réponses, votre copywriting doit :
-- Mentionner explicitement votre localisation et vos types de clients
-- Décrire ce qui vous différencie avec des termes précis (pas des superlatifs)
-- Être cité ou mentionné sur d'autres sites de référence (presse, annuaires, partenaires)
+### Le texte court ne suffit plus
 
-### Le contenu court ne suffit plus
+Deux types de texte se complètent. Le copywriting de conversion, court et tourné vers l'action, s'adresse aux visiteurs prêts à décider. Le contenu de fond, long et structuré, répond aux questions de ceux qui ne le sont pas encore.
 
-En 2026, les pages qui performent le mieux combinent copywriting de conversion (court, direct, orienté action) et contenu informatif de profondeur (long, structuré, répondant à des questions réelles). Les deux sont complémentaires : le copywriting convertit les visiteurs prêts à décider, le contenu de profondeur attire et éduque ceux qui ne sont pas encore prêts.
+## Quels textes réécrire en premier ?
 
----
+Quatre textes, dans cet ordre. Inutile de tout réécrire d'un coup.
 
-## Les textes à optimiser en priorité sur votre site
+1. Le premier écran de la page d'accueil : c'est ce que voient tous les visiteurs qui arrivent par l'accueil. Soignez le titre, le sous-titre et le bouton principal.
+2. La page de service principale : si vous avez plusieurs services, commencez par celui qui génère le plus de revenus. Sa page répond à quatre questions, dans l'ordre : quel est le problème, comment vous le résolvez, quelles preuves montrent que cela marche, comment démarrer.
+3. La page contact ou devis : elle est trop souvent réduite à un formulaire brut. Quelques lignes suffisent à rassurer, par exemple « Nous répondons sous 24 h ouvrées » ou « Premier échange sans engagement ».
+4. Les titres et les meta descriptions : la balise title est un texte de copywriting. C'est elle qui décide si le prospect clique sur votre résultat dans Google ou sur le suivant.
 
-Quatre pages concentrent l'essentiel de l'impact, dans cet ordre de priorité : la section hero de la page d'accueil (vue par 100 % des visiteurs), la page du service qui génère le plus de revenus, la page contact/devis, puis les balises title et meta description qui déterminent le clic depuis Google. Inutile de tout réécrire d'un coup — commencez par ces quatre pages.
+Pour ce dernier point, vous pouvez tester un titre et une description avec notre outil gratuit [Aperçu Google](https://msd-media.com/outils/apercu-google/), qui simule l'affichage dans les résultats sur ordinateur et sur mobile.
 
-### 1. La page d'accueil — Section hero
+## Quelles règles d'écriture appliquer à chaque texte ?
 
-C'est la première chose que voit 100 % de vos visiteurs. Le titre, le sous-titre et le CTA principal au-dessus de la ligne de flottaison méritent un soin particulier. Un A/B test sur ce seul élément peut doubler votre taux de conversion.
+Cinq règles tiennent quel que soit l'algorithme du moment.
 
-### 2. La page de service principale
+1. Écrivez pour une personne, pas pour un public. Imaginez un lecteur précis : son âge, sa situation, son problème, ses objections probables. Un texte écrit pour tout le monde ne parle à personne.
+2. Commencez par la conclusion. Sur le web, on parcourt avant de lire. Mettez l'information principale en premier, comme dans un article de presse (la pyramide inversée).
+3. Faites des phrases courtes. Quand une phrase s'allonge, coupez-la en deux.
+4. Remplacez les superlatifs par des faits. « Meilleur », « exceptionnel », « unique », « incontournable » ne disent rien, parce que tout le monde les emploie. Mettez à la place une donnée vérifiable : un délai, un résultat mesuré, un nombre d'avis.
+5. Testez avant de conclure. Le bon texte est celui que les chiffres valident, pas celui que vous trouvez le plus élégant.
 
-Si vous avez plusieurs services, identifiez celui qui génère le plus de revenus et concentrez-vous sur sa page en premier. Cette page doit répondre à 4 questions dans l'ordre : Quel est le problème ? Comment le résolvez-vous ? Quelles sont les preuves que ça marche ? Comment démarrer ?
+Pour tester, Google Optimize n'existe plus, mais des outils comme VWO, AB Tasty ou Optimizely permettent de comparer deux versions d'un titre ou d'un bouton. Changez un seul élément à la fois, sinon vous ne saurez pas ce qui a fait la différence.
 
-### 3. La page contact / devis
+## Comment nous travaillons les textes chez MSD Media
 
-Trop souvent réduite à un formulaire brut. Une page contact avec quelques lignes de texte ("Nous répondons sous 24h ouvrées", "Pas d'engagement, premier échange gratuit") augmente le taux de soumission de 20 à 40 %.
+MSD Media est une agence web d'Annecy, fondée en juin 2025. Le copywriting orienté conversion fait partie de notre offre de [création de landing page](https://msd-media.com/creation-landing-page/), au même titre que le design, le développement et le SEO on-page. Les textes sont rédigés après un échange avec vous, puis validés ensemble, et vous validez la maquette avant le développement.
 
-### 4. Les titres et meta descriptions (SEO)
+Nous livrons une première version en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments. Les ajustements sont inclus jusqu'à votre validation.
 
-Votre balise title est un texte de copywriting : elle détermine si le prospect clique dans les résultats Google ou passe au suivant. Une meta description bien écrite peut faire passer votre CTR de 3 % à 8 % sur la même position de classement.
+Deux faits publiés sur nos pages de réalisation, à la place d'un superlatif : « 3 rendez-vous générés le jour du lancement » pour l'[Agence 3XL](https://msd-media.com/realisations/agence-3xl/), et « +350 bêta-testeurs inscrits en 1 semaine après la mise en ligne » pour Nation Startup. Ce sont les résultats de deux projets, pas une promesse pour le vôtre.
 
----
+## Questions fréquentes
 
-## Les 5 règles du copywriting web qui restent vraies en 2026
+### Qu'est-ce que le copywriting web ?
 
-Cinq règles restent vraies quel que soit l'algorithme en place : écrire pour une personne précise plutôt qu'un public vague, commencer par la conclusion (pyramide inversée), utiliser des phrases de 12 à 15 mots maximum, éliminer les adjectifs superlatifs au profit de données chiffrées, et tester chaque décision au lieu de la trancher à l'instinct.
+C'est l'écriture des textes d'un site dans le but d'obtenir une action : une demande de contact, une réservation, un achat. Un bon texte dit à qui s'adresse l'offre, quel problème elle règle, pourquoi elle est crédible et quoi faire ensuite. Il se distingue d'un texte de présentation, qui informe sur l'entreprise sans guider le lecteur.
 
-### Règle 1 — Écrire pour une personne, pas pour un public
+### Comment écrire un bouton d'appel à l'action qui fonctionne ?
 
-Imaginez une personne précise en train de lire votre texte : âge, situation, problème spécifique, objections probables. Écrivez pour elle. Un texte écrit pour "tous" ne parle à personne.
+Décrivez ce que le visiteur reçoit, pas ce qu'il fait. « Recevoir une estimation en 24 h » est plus précis que « Demander un devis », et « Voir comment ça fonctionne (3 min) » plus engageant que « En savoir plus ». Placez ce bouton dès le premier écran.
 
-### Règle 2 — Commencer par la conclusion
+### Comment tester ses textes en A/B, et avec quels outils ?
 
-Sur le web, les lecteurs scannent avant de lire. Mettez l'information la plus importante en premier — pas en dernier. Le style journalistique (pyramide inversée) est plus efficace que le style académique (introduction → développement → conclusion).
+Créez deux versions d'un même élément, par exemple un titre ou un bouton, et comparez leurs résultats avec un outil comme VWO, AB Tasty ou Optimizely. Google Optimize n'existe plus. Ne changez qu'un élément à la fois, en commençant par le premier écran de la page d'accueil.
 
-### Règle 3 — Utiliser des phrases courtes
+### Comment écrire pour être cité par ChatGPT et Google AI Overviews ?
 
-La longueur moyenne d'une phrase efficace sur le web : 12 à 15 mots. Au-delà de 20 mots, le lecteur décroche. Coupez les longues phrases en deux. C'est plus direct. C'est plus lisible. Ça convertit mieux.
-
-### Règle 4 — Éliminer les adjectifs superlatifs
-
-"Meilleur", "exceptionnel", "unique", "incontournable" — ces mots ne signifient rien parce que tout le monde les utilise. Remplacez-les par des données : "+37 % de conversion en moyenne", "livré en 21 jours", "9 clients sur 10 recommandent".
-
-### Règle 5 — Tester avant de conclure
-
-Le meilleur copywriting est celui que les données valident, pas celui que vous trouvez le plus élégant. Google Optimize est mort, mais des outils comme VWO, AB Tasty ou Optimizely permettent de tester deux versions d'un titre ou d'un CTA. Même un test simple (100 visiteurs par variante) donne des indications précieuses.
-
----
-
-## Exemple concret : avant/après sur une page d'accueil
-
-Voici un cas réel (PME de services B2B, France, secteur conseil RH) :
-
-**Avant :**
-> "Bienvenue chez HR Partners. Nous accompagnons les entreprises dans leurs démarches RH avec une approche personnalisée et des solutions adaptées à vos besoins."
-
-**Après :**
-> "Recrutez les bons profils en moins de 3 semaines — sans cabinet coûteux."
-> *"Pour les PME de 10 à 100 collaborateurs qui en ont assez de payer 15 % du salaire annuel à un cabinet de recrutement pour un résultat incertain."*
-
-**Pourquoi c'est mieux :** la cible, le délai et l'alternative coûteuse sont nommés, le visiteur se reconnaît en une phrase.
-
-La réécriture n'a pas changé l'offre. Elle a changé le cadrage : du point de vue de l'entreprise au point de vue du prospect.
-
----
-
-## Copywriting et MSD Media : notre approche
-
-Chez MSD Media, tous nos projets incluent la rédaction des textes — pas en option, en standard. Parce que livrer un design sans copywriting, c'est livrer une voiture sans moteur.
-
-Notre process :
-1. **Entretien client** (30 min) : on comprend vos clients, vos résultats passés, vos objections terrain
-2. **Recherche mots-clés** : on identifie les formulations que vos prospects utilisent réellement
-3. **Rédaction** : on applique les frameworks ci-dessus à chaque section de chaque page
-4. **Révision** : une itération sur vos retours, puis livraison finale
-
-Le résultat : un site dont les textes ont été pensés pour convertir avant d'être mis en forme.
-
-Si vous souhaitez un audit de vos textes actuels — titre, H1, CTA, page service principale — [contactez-nous](/contact/). On vous dit ce qui bloque et ce qu'on ferait différemment. Gratuit, sans engagement.
+Répondez à chaque question en quelques phrases, au début de la section, et structurez avec des listes, des définitions et des tableaux. Mentionnez votre localisation et vos types de clients. Cherchez aussi à être cité sur d'autres sites : presse, annuaires, partenaires.

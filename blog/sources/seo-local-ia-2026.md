@@ -37,7 +37,7 @@ Google a déployé les AI Overviews sur une large partie des requêtes locales. 
 3. Local Pack
 4. Résultats organiques
 
-L'AI Overview capte une partie des clics — mais les entreprises citées dans l'AI Overview bénéficient d'une visibilité accrue.
+L'AI Overview capte une partie des clics, mais les entreprises citées dans l'AI Overview bénéficient d'une visibilité accrue.
 
 ### ChatGPT et Perplexity comme alternatives à Google
 
@@ -59,7 +59,7 @@ Points clés pour 2026 :
 - **Questions/réponses** : répondez à TOUTES les questions, même les anciennes
 - **Photos** : minimum 20 photos récentes, organisées par catégorie
 
-**Objectif cible :** 4,6+ étoiles, 50+ avis, profil 100% complété.
+Objectif cible : 4,6+ étoiles, 50+ avis, profil 100% complété.
 
 ### 2. La cohérence NAP partout sur le web
 
@@ -73,7 +73,7 @@ NAP = Name, Address, Phone. Les IA locales vérifient que ces trois informations
 
 Une incohérence (numéro différent sur Pages Jaunes, adresse ancienne sur un annuaire) affaiblit la confiance des IA dans votre entité.
 
-**Action :** Auditez votre NAP avec un outil comme Moz Local ou BrightLocal et corrigez toutes les incohérences.
+Action : auditez votre NAP avec un outil comme Moz Local ou BrightLocal et corrigez toutes les incohérences.
 
 ### 3. Contenu local expert et citable
 
@@ -97,7 +97,7 @@ Les avis clients sont devenus un signal GEO fort. Les IA citent préférentielle
 
 Plateformes prioritaires pour la France : Google, Trustpilot, Pages Jaunes.
 
-**Stratégie d'acquisition d'avis :** envoyez un SMS/email automatique après chaque prestation avec un lien direct vers votre page Google. Le taux de conversion est 3x supérieur à une demande orale.
+Stratégie d'acquisition d'avis : envoyez un SMS/email automatique après chaque prestation avec un lien direct vers votre page Google. Le taux de conversion est 3x supérieur à une demande orale.
 
 ### 5. Données structurées LocalBusiness
 
@@ -144,7 +144,7 @@ Implémentez le schema LocalBusiness sur votre page principale et vos pages de s
 ## FAQ
 
 **Le SEO local est-il mort avec les IA ?**
-Non. Le SEO local est plus important que jamais — les IA s'appuient sur les signaux SEO locaux pour générer leurs réponses. La différence : il faut maintenant optimiser pour apparaître DANS les réponses IA, pas seulement en dessous.
+Non. Le SEO local est plus important que jamais : les IA s'appuient sur les signaux SEO locaux pour générer leurs réponses. La différence : il faut maintenant optimiser pour apparaître DANS les réponses IA, pas seulement en dessous.
 
 **Les petites villes sont-elles moins impactées ?**
 Dans les petites villes, la concurrence pour apparaître dans les AI Overviews est moindre. C'est une opportunité : avec peu d'efforts, vous pouvez dominer les réponses IA pour votre secteur dans votre ville.

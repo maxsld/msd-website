@@ -22,7 +22,7 @@ Ce guide clarifie chaque concept, explique leurs différences, et vous aide à d
 
 ### Définition
 
-Le **SEO (Search Engine Optimization)** est l'ensemble des techniques visant à améliorer le positionnement d'un site dans les résultats organiques des moteurs de recherche — principalement Google.
+Le **SEO (Search Engine Optimization)** est l'ensemble des techniques visant à améliorer le positionnement d'un site dans les résultats organiques des moteurs de recherche, principalement Google.
 
 Il repose sur trois piliers :
 - **Technique** : vitesse, structure HTML, indexabilité, mobile-first
@@ -36,7 +36,7 @@ Il repose sur trois piliers :
 - Les requêtes conversationnelles longues (type "quelle est la meilleure agence web pour une PME qui veut tripler ses leads") progressent
 - Les Core Web Vitals restent un signal de classement
 
-**Le SEO est toujours essentiel.** Google concentre encore la très grande majorité des recherches web en France. Ne l'abandonnez pas.
+Le SEO est toujours essentiel. Google concentre encore la très grande majorité des recherches web en France. Ne l'abandonnez pas.
 
 ---
 
@@ -60,9 +60,9 @@ Contrairement au SEO, le GEO ne vise pas un lien dans une liste de résultats. I
 
 ### Ce que le GEO n'est pas
 
-- Ce n'est pas "payer pour apparaître dans ChatGPT" — il n'existe pas de publicité dans les réponses IA (encore)
-- Ce n'est pas uniquement du SEO appliqué aux IA — les signaux sont différents
-- Ce n'est pas réservé aux grandes entreprises — les PME locales peuvent très bien ranker en GEO
+- Ce n'est pas "payer pour apparaître dans ChatGPT" : il n'existe pas de publicité dans les réponses IA (encore)
+- Ce n'est pas uniquement du SEO appliqué aux IA : les signaux sont différents
+- Ce n'est pas réservé aux grandes entreprises : les PME locales peuvent très bien ranker en GEO
 
 ---
 
@@ -78,13 +78,13 @@ L'AEO précède le GEO conceptuellement : il est né avec la montée des feature
 
 | | AEO | GEO |
 |--|-----|-----|
-| **Cible** | Featured snippets Google, assistants vocaux | ChatGPT, Perplexity, Gemini |
-| **Format** | Réponse courte extraite d'une page | Réponse synthétisée de plusieurs sources |
-| **Signal principal** | Structure HTML, balises | Autorité de l'entité, cohérence multi-sources |
-| **Ancienneté** | ~2016 | ~2023 |
-| **Mesure** | Position 0, taux d'apparition en featured snippet | Fréquence de citation dans les réponses IA |
+| Cible | Featured snippets Google, assistants vocaux | ChatGPT, Perplexity, Gemini |
+| Format | Réponse courte extraite d'une page | Réponse synthétisée de plusieurs sources |
+| Signal principal | Structure HTML, balises | Autorité de l'entité, cohérence multi-sources |
+| Ancienneté | ~2016 | ~2023 |
+| Mesure | Position 0, taux d'apparition en featured snippet | Fréquence de citation dans les réponses IA |
 
-**Point commun :** les deux bénéficient d'un contenu bien structuré avec FAQ, titres clairs et réponses directes.
+Point commun : les deux bénéficient d'un contenu bien structuré avec FAQ, titres clairs et réponses directes.
 
 ---
 
@@ -110,7 +110,7 @@ Ces trois approches se renforcent mutuellement. Un site bien optimisé pour le S
 
 **Vous êtes dans un secteur à forte recherche vocale (restaurant, médecin, artisan) :** Priorisez AEO avec des réponses directes aux questions fréquentes.
 
-**Vous êtes une agence/prestataire B2B :** GEO en priorité — vos prospects posent des questions à ChatGPT avant de chercher sur Google.
+**Vous êtes une agence/prestataire B2B :** GEO en priorité : vos prospects posent des questions à ChatGPT avant de chercher sur Google.
 
 ---
 
@@ -118,12 +118,12 @@ Ces trois approches se renforcent mutuellement. Un site bien optimisé pour le S
 
 | Critère | SEO | AEO | GEO |
 |---------|-----|-----|-----|
-| **Objectif** | Ranker dans Google | Obtenir featured snippets | Être cité par les IA |
-| **Délai de résultat** | 3-6 mois | 2-4 mois | 1-6 mois |
-| **Mesurable facilement** | Oui (Search Console) | Oui (Search Console) | Difficilement |
-| **Budget requis** | Moyen-élevé | Faible-moyen | Moyen |
-| **Indispensable en 2026** | Oui | Selon secteur | De plus en plus |
-| **Durabilité** | Élevée | Moyenne | En construction |
+| Objectif | Ranker dans Google | Obtenir featured snippets | Être cité par les IA |
+| Délai de résultat | 3-6 mois | 2-4 mois | 1-6 mois |
+| Mesurable facilement | Oui (Search Console) | Oui (Search Console) | Difficilement |
+| Budget requis | Moyen-élevé | Faible-moyen | Moyen |
+| Indispensable en 2026 | Oui | Selon secteur | De plus en plus |
+| Durabilité | Élevée | Moyenne | En construction |
 
 ---
 

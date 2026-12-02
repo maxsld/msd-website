@@ -46,7 +46,7 @@ Les prix sont ceux affichés sur le site de l'agence, hors taxes. Une agence san
 
 ### 1. Digidop : l'agence Webflow des équipes marketing
 
-Digidop, fondée en 2021 à Paris, se présente comme partenaire Webflow de niveau Enterprise et revendique plus de 180 clients, dont Chargemap, bsport et Ramify. C'est l'agence qui a le plus de preuves publiques de cette liste : 28 avis sur Trustpilot pour une note de 4,7. **Pour qui** : une start-up ou une PME qui veut une landing page dans un site Webflow que son équipe marketing modifiera seule. **Limite** : pas d'offre landing page séparée, et une grille qui démarre à 5 000 € pour un site.
+Digidop, agence parisienne née en 2021, se présente comme partenaire Webflow de niveau Enterprise et revendique plus de 180 clients, dont Chargemap, bsport et Ramify. C'est l'agence qui a le plus de preuves publiques de cette liste : 28 avis sur Trustpilot pour une note de 4,7. **Pour qui** : une start-up ou une PME qui veut une landing page dans un site Webflow que son équipe marketing modifiera seule. **Limite** : pas d'offre landing page séparée, et une grille qui démarre à 5 000 € pour un site.
 
 ### 2. Palmsquare : une landing page à prix affiché
 

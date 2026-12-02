@@ -12,7 +12,7 @@ keyword: "MSD Media Le Dauphiné"
 
 MSD Media a fait l'objet d'un portrait dans Le Dauphiné Libéré, ce qui renforce la crédibilité locale de l'agence et de son fondateur Maxens Soldan. Cet article presse confirme l'ancrage annécien de MSD Media et donne un signal de confiance supplémentaire aux entreprises qui cherchent une agence web spécialisée dans les sites et landing pages orientés conversion.
 
-**MSD Media** fait l'objet d'un portrait dans **Le Dauphiné Libéré**, qui consacre un article à l'agence web annécienne fondée par l'étudiant-entrepreneur **Maxens Soldan**. Une reconnaissance presse pour une agence qui, en moins d'un an, s'est imposée comme une référence locale en création de sites web et de landing pages orientées conversion.
+MSD Media fait l'objet d'un portrait dans Le Dauphiné Libéré, qui consacre un article à l'agence web annécienne fondée par l'étudiant-entrepreneur Maxens Soldan. Une reconnaissance presse pour une agence qui, en moins d'un an, s'est spécialisée dans la création de sites web et de landing pages orientées conversion.
 
 > Retrouvez l'article complet sur le site du Dauphiné Libéré : [« MSD Media, l'agence web qui veut transformer les visiteurs en clients »](https://www.ledauphine.com/economie/2026/06/04/msd-media-l-agence-web-qui-veut-transformer-les-visiteurs-en-clients)
 
@@ -20,9 +20,9 @@ MSD Media a fait l'objet d'un portrait dans Le Dauphiné Libéré, ce qui renfor
 
 ## Une agence née à Annecy, racontée par la presse régionale
 
-Le quotidien régional revient sur la genèse de **MSD Media**, fondée à l'été 2025 à Annecy. L'agence est spécialisée dans la création de **sites web** et de **landing pages**, ces pages d'atterrissage conçues pour convertir un visiteur en prospect ou client. Un positionnement clair, que Le Dauphiné Libéré décrit comme la spécialité que maîtrise totalement son fondateur.
+Le quotidien régional revient sur la genèse de MSD Media, fondée en juin 2025 à Annecy. L'agence est spécialisée dans la création de sites web et de landing pages, ces pages d'atterrissage conçues pour convertir un visiteur en prospect ou client. Un positionnement clair, que Le Dauphiné Libéré décrit comme la spécialité que maîtrise totalement son fondateur.
 
-Particularité soulignée par l'article : Maxens Soldan conjugue à plein temps sa formation d'ingénieur en 5e année **Informatique, Données, Usages** à Polytech Annecy-Chambéry et le développement de son agence, le tout depuis Munich où il a passé plusieurs mois.
+Particularité soulignée par l'article : Maxens Soldan conjugue à plein temps sa formation d'ingénieur en 5e année Informatique, Données, Usages à Polytech Annecy-Chambéry et le développement de son agence, le tout depuis Munich où il a passé plusieurs mois.
 
 > « C'est un rythme à tenir, c'est ce qui me motive. »
 
@@ -34,7 +34,7 @@ L'article retrace l'origine du projet : un hackathon organisé à Polytech, où 
 
 > « L'idée de créer MSD Media, je l'ai eue en participant à un hackathon organisé à Polytech. On a gagné plusieurs prix en créant un [...] »
 
-Cette victoire initiale a été le point de départ d'un projet devenu une agence structurée, avec des clients réels et des résultats mesurables — bien loin du simple projet étudiant.
+Cette victoire initiale a été le point de départ d'un projet devenu une agence structurée, avec des clients réels et des résultats mesurables, bien loin du simple projet étudiant.
 
 ---
 
@@ -48,7 +48,7 @@ Le secret de cette progression, selon le fondateur interrogé par le journal : u
 
 > « Aujourd'hui, je partage mon temps entre les cours, les projets clients et le développement de l'agence, avec une volonté forte : atteindre une indépendance financière avant la fin de mes études. »
 
-Une feuille de route assumée, avec un objectif clairement énoncé dans l'article : faire de MSD Media **« la meilleure agence web d'Annecy »**.
+Une feuille de route assumée, avec un objectif clairement énoncé dans l'article : faire de MSD Media « la meilleure agence web d'Annecy ».
 
 ---
 
@@ -58,7 +58,7 @@ L'article détaille également la méthode de travail de MSD Media, centrée sur
 
 > « Notre force, c'est que 100 % de nos clients sont satisfaits, les avis Google en attestent. Et nous sommes déjà référencés comme premier site de landing page en France. Je mise tout sur la rapidité, l'efficacité et la performance. On peut livrer un site en 21 jours. La priorité, c'est de comprendre la boîte avant de la vendre sur le web. On est là pour aider les start-up, entrepreneurs et équipes marketing à optimiser leur présence en ligne et obtenir des résultats concrets, avec un accompagnement qui va de la conception au développement de sites clairs, efficaces et pensés pour une promesse simple : transformer les visiteurs en clients. »
 
-Cette approche — comprendre l'entreprise avant de la mettre en ligne, livrer en 21 jours, viser la conversion plutôt que l'esthétique seule — est précisément ce qui distingue MSD Media des agences web classiques, comme le souligne l'article.
+Comprendre l'entreprise avant de la mettre en ligne, livrer en 21 jours, viser la conversion plutôt que l'esthétique seule : selon l'article, c'est ce qui distingue MSD Media des agences web classiques.
 
 ---
 
@@ -72,7 +72,7 @@ L'article conclut sur les prochaines étapes annoncées par le fondateur : faire
 
 ## Pourquoi cette reconnaissance presse compte
 
-Une couverture par un média régional comme **Le Dauphiné Libéré** confirme l'ancrage local de MSD Media et la crédibilité de son fondateur sur son marché historique, Annecy et la Haute-Savoie. C'est aussi la preuve qu'un projet d'étudiant-entrepreneur, mené avec rigueur et discipline, peut se transformer en agence reconnue, avec des clients allant de la PME locale à la multinationale.
+Une couverture par un média régional comme Le Dauphiné Libéré confirme l'ancrage local de MSD Media et la crédibilité de son fondateur sur son marché historique, Annecy et la Haute-Savoie. C'est aussi la preuve qu'un projet d'étudiant-entrepreneur, mené avec rigueur et discipline, peut se transformer en agence reconnue, avec des clients allant de la PME locale à la multinationale.
 
 Pour en savoir plus sur le parcours complet de Maxens Soldan et la vision derrière MSD Media, retrouvez l'article dédié : [Qui est Maxens Soldan ? Fondateur & CEO de MSD Media](https://msd-media.com/blog/articles/maxens-soldan/).
 
@@ -80,10 +80,10 @@ Pour en savoir plus sur le parcours complet de Maxens Soldan et la vision derri�
 
 ## Travailler avec MSD Media
 
-MSD Media accompagne start-up, entrepreneurs, coachs et PME à Annecy et en France dans la création de sites web et de landing pages pensées pour convertir. Chaque projet démarre par un appel gratuit pour comprendre votre activité avant de la mettre en ligne, avec une livraison en 21 jours.
+MSD Media accompagne start-up, entrepreneurs, coachs et PME à Annecy et en France dans la création de sites web et de landing pages pensées pour convertir. Chaque projet démarre par un appel en visio pour comprendre votre activité avant de la mettre en ligne. Nous livrons une première version en 7 jours et la version finale en 21 jours à compter de la réception de vos éléments.
 
 **Découvrir MSD Media :** [https://msd-media.com](https://msd-media.com)
-**Réserver un appel gratuit :** [https://msd-media.com/reserver-un-appel/](https://msd-media.com/reserver-un-appel/)
+**Réserver un appel :** [https://msd-media.com/reserver-un-appel/](https://msd-media.com/reserver-un-appel/)
 
 ---
 

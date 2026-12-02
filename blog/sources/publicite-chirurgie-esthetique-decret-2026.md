@@ -36,9 +36,9 @@ Les médecins qui pratiquent la médecine esthétique en cabinet, par exemple de
 
 Le décret interdit trois catégories de communications commerciales en faveur d'une installation de chirurgie esthétique ([Auché-Hedou Avocats](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/)) :
 
-- les communications **déloyales**, au sens du code de la consommation ;
-- les communications qui **portent atteinte à la santé publique** ;
-- les communications **susceptibles d'inciter des mineurs** à recourir à la chirurgie esthétique.
+- les communications déloyales, au sens du code de la consommation ;
+- les communications qui portent atteinte à la santé publique ;
+- les communications susceptibles d'inciter des mineurs à recourir à la chirurgie esthétique.
 
 Par prudence, évitez les formulations qui promettent un résultat ou qui mêlent esthétique et soin : « Résultat naturel garanti » ou « Rhinoplastie pour respirer mieux et retrouver confiance ». Préférez une phrase qui informe : « Une rhinoplastie modifie la forme du nez ; le résultat définitif s'apprécie après plusieurs mois. »
 
@@ -97,9 +97,9 @@ Nous avons conçu pour Merz Aesthetics les landing pages françaises de Radiesse
 
 Sur le site d'une clinique ou d'un chirurgien, nous appliquons trois règles :
 
-- **Relire chaque phrase contre les trois interdits du décret** : déloyauté, santé publique, mineurs.
-- **Remplacer la promesse par le déroulé** : ce qui se passe, combien de temps, quels risques.
-- **Séparer clairement les pages** de la clinique et celles du chirurgien, pour que chacune suive son régime.
+- Relire chaque phrase contre les trois interdits du décret : déloyauté, santé publique, mineurs.
+- Remplacer la promesse par le déroulé : ce qui se passe, combien de temps, quels risques.
+- Séparer clairement les pages de la clinique et celles du chirurgien, pour que chacune suive son régime.
 
 Le texte final est toujours validé par le praticien avant publication. Pour les autres spécialités esthétiques, notre page [site web pour la médecine esthétique](https://msd-media.com/site-web-medecine-esthetique/) rassemble nos guides.
 
@@ -127,10 +127,10 @@ Non. Il vise les installations de chirurgie esthétique titulaires d'une autoris
 
 ## Sources
 
-- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.lemondedudroit.fr/affaires/295-consommation/105929-communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique.html) — Le Monde du Droit
-- [Chirurgie esthétique : publication du décret encadrant les communications commerciales](https://www.vigier-avocats.com/chirurgie-esthetique-publication-du-decret-encadrant-les-communications-commerciales/) — Vigier Avocats
-- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/) — Auché-Hedou Avocats
-- [Chirurgie esthétique : les publicités incitatives pour les mineurs interdites](https://www.vidal.fr/actualites/38364-chirurgie-esthetique-les-publicites-incitatives-pour-les-mineurs-interdites.html) — Vidal
-- [Chirurgie esthétique : encadrement de la pub et autorisations à 7 ans](https://www.lofficieldesmetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/) — L'Officiel des métiers
-- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056) — Légifrance
-- [Publicité en médecine et chirurgie esthétiques : quelles limites ?](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/publicite-en-medecine-et-chirurgie-esthetiques-pieges-a-eviter) — MACSF
+- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.lemondedudroit.fr/affaires/295-consommation/105929-communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique.html), Le Monde du Droit
+- [Chirurgie esthétique : publication du décret encadrant les communications commerciales](https://www.vigier-avocats.com/chirurgie-esthetique-publication-du-decret-encadrant-les-communications-commerciales/), Vigier Avocats
+- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/), Auché-Hedou Avocats
+- [Chirurgie esthétique : les publicités incitatives pour les mineurs interdites](https://www.vidal.fr/actualites/38364-chirurgie-esthetique-les-publicites-incitatives-pour-les-mineurs-interdites.html), Vidal
+- [Chirurgie esthétique : encadrement de la pub et autorisations à 7 ans](https://www.lofficieldesmetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/), L'Officiel des métiers
+- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056), Légifrance
+- [Publicité en médecine et chirurgie esthétiques : quelles limites ?](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/publicite-en-medecine-et-chirurgie-esthetiques-pieges-a-eviter), MACSF

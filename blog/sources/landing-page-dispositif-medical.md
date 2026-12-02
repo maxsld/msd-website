@@ -86,10 +86,10 @@ La méthode, pas tous les blocs. Une page de laboratoire et le site d'un cabinet
 
 Ce qui se transpose bien :
 
-- **Définir l'acte avant d'en annoncer le résultat**, surtout quand l'effet est progressif.
-- **Citer les données cliniques du produit utilisé**, avec leur source et leurs limites.
-- **Une FAQ sur les questions qui précèdent le rendez-vous** : durée, douleur, suites, déroulé.
-- **Une seule action claire** à la fin : la prise de rendez-vous.
+- Définir l'acte avant d'en annoncer le résultat, surtout quand l'effet est progressif.
+- Citer les données cliniques du produit utilisé, avec leur source et leurs limites.
+- Une FAQ sur les questions qui précèdent le rendez-vous : durée, douleur, suites, déroulé.
+- Une seule action claire à la fin : la prise de rendez-vous.
 
 Ce qui ne se transpose pas : les témoignages et les avant/après. Pour un médecin, l'article R4127-19-1 du Code de la santé publique exclut les témoignages de tiers de sa communication. Et d'après la MACSF, la chambre disciplinaire nationale de l'Ordre cite régulièrement les photos avant/après comme un procédé publicitaire. Nous détaillons ces points dans notre article sur [ce que le site d'un médecin esthétique peut afficher](https://msd-media.com/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/).
 

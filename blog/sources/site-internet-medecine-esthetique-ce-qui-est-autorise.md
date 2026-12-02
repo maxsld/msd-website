@@ -21,13 +21,13 @@ Le [décret n° 2026-891 du 23 septembre 2026](https://www.vigier-avocats.com/ch
 
 Le décret définit trois types de communication interdites :
 
-- celles qui sont **déloyales** ;
-- celles qui sont **préjudiciables à la santé publique** ;
-- celles qui, par leur caractère, leur présentation ou leur objet, sont **de nature à inciter des mineurs** à recourir à la chirurgie esthétique.
+- celles qui sont déloyales ;
+- celles qui sont préjudiciables à la santé publique ;
+- celles qui, par leur caractère, leur présentation ou leur objet, sont de nature à inciter des mineurs à recourir à la chirurgie esthétique.
 
 La sanction vise l'établissement lui-même : son autorisation peut être retirée lorsqu'une telle communication est faite en sa faveur. Le même texte porte de cinq à sept ans la durée des autorisations délivrées ou renouvelées à compter de son entrée en vigueur ([Auché-Hedou Avocats](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/)).
 
-Point essentiel : ce décret concerne les **installations de chirurgie esthétique**, c'est-à-dire les cliniques autorisées. Il ne s'applique pas au cabinet d'un médecin qui pratique des injections. Celui-ci reste soumis au code de déontologie médicale, qui est plus strict sur plusieurs points.
+Attention au périmètre : ce décret concerne les **installations de chirurgie esthétique**, c'est-à-dire les cliniques autorisées. Il ne s'applique pas au cabinet d'un médecin qui pratique des injections. Celui-ci reste soumis au code de déontologie médicale, qui est plus strict sur plusieurs points.
 
 ## Un médecin esthétique a-t-il le droit de promouvoir son cabinet sur internet ?
 
@@ -41,7 +41,7 @@ Ces informations portent notamment sur trois sujets :
 
 Le même [article R4127-19-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056) fixe quatre limites. La communication doit être loyale et honnête. Elle ne doit pas faire appel à des témoignages de tiers. Elle ne doit pas reposer sur des comparaisons avec d'autres médecins ou établissements. Elle ne doit pas inciter à un recours inutile à des actes de prévention ou de soins. Enfin, elle ne doit pas porter atteinte à la dignité de la profession, ni induire le public en erreur.
 
-En pratique, la frontière passe entre **informer** et **vendre**. « Nous réalisons des injections d'acide hyaluronique pour les rides d'expression, après une consultation préalable » informe. « Retrouvez 10 ans de moins en une séance » vend, et promet un résultat.
+En pratique, la frontière passe entre informer et vendre. « Nous réalisons des injections d'acide hyaluronique pour les rides d'expression, après une consultation préalable » informe. « Retrouvez 10 ans de moins en une séance » vend, et promet un résultat.
 
 ## Peut-on publier des photos avant/après sur le site d'un médecin esthétique ?
 
@@ -95,7 +95,7 @@ Un point ne se discute pas, quel que soit l'établissement : l'injection d'acide
 
 ## Que doit afficher le site d'un médecin esthétique pour inspirer confiance ?
 
-Dans un contexte où des injectrices non médecins se présentent comme des professionnelles, votre site doit d'abord prouver que vous êtes médecin. Tout ce qui suit relève de l'information autorisée par l'article R4127-19-1 :
+Des injectrices non médecins se présentent comme des professionnelles : votre site doit d'abord prouver que vous êtes médecin. Tout ce qui suit relève de l'information autorisée par l'article R4127-19-1 :
 
 - **Votre identité et votre qualification** : nom, spécialité, diplômes et formations en médecine esthétique, avec l'établissement qui les a délivrés.
 - **Votre numéro RPPS.** Le patient peut le vérifier en quelques secondes sur l'[Annuaire santé](https://annuaire.esante.gouv.fr/). C'est la preuve la plus simple à donner et la plus difficile à imiter.
@@ -153,13 +153,13 @@ En cherchant son nom ou son numéro RPPS sur l'Annuaire santé (annuaire.esante.
 
 ## Sources
 
-- [Décret n° 2020-1662 du 22 décembre 2020 relatif à la communication professionnelle des médecins](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042731060) — Légifrance
-- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056) — Légifrance
-- [Article 19-1, communication professionnelle](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-generaux-medecins-art-2-31/article-19-1-communication-professionnelle) — Conseil national de l'Ordre des médecins
-- [Arrêté du 30 mai 2018 relatif à l'information des personnes destinataires de soins](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037032490) — Légifrance
-- [Décision n° 2025-899 DC du 30 décembre 2025](https://www.conseil-constitutionnel.fr/decision/2025/2025899DC.htm) — Conseil constitutionnel
-- [Question écrite sur la régulation de la médecine esthétique](https://www.senat.fr/questions/base/2026/qSEQ26051113S.html) — Sénat
-- [Chirurgie esthétique : publication du décret encadrant les communications commerciales](https://www.vigier-avocats.com/chirurgie-esthetique-publication-du-decret-encadrant-les-communications-commerciales/) — Vigier Avocats
-- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/) — Auché-Hedou Avocats
-- [Publicité en médecine et chirurgie esthétiques : quelles limites ?](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/publicite-en-medecine-et-chirurgie-esthetiques-pieges-a-eviter) — MACSF
-- [Médecins et publicité : jurisprudence récente de la Chambre disciplinaire nationale](https://www.gyneco-online.com/juridique/medecins-et-publicite-rappel-du-droit-opposable-en-france-et-dans-lunion-europeenne) — Gynéco Online
+- [Décret n° 2020-1662 du 22 décembre 2020 relatif à la communication professionnelle des médecins](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042731060), Légifrance
+- [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056), Légifrance
+- [Article 19-1, communication professionnelle](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-generaux-medecins-art-2-31/article-19-1-communication-professionnelle), Conseil national de l'Ordre des médecins
+- [Arrêté du 30 mai 2018 relatif à l'information des personnes destinataires de soins](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037032490), Légifrance
+- [Décision n° 2025-899 DC du 30 décembre 2025](https://www.conseil-constitutionnel.fr/decision/2025/2025899DC.htm), Conseil constitutionnel
+- [Question écrite sur la régulation de la médecine esthétique](https://www.senat.fr/questions/base/2026/qSEQ26051113S.html), Sénat
+- [Chirurgie esthétique : publication du décret encadrant les communications commerciales](https://www.vigier-avocats.com/chirurgie-esthetique-publication-du-decret-encadrant-les-communications-commerciales/), Vigier Avocats
+- [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/), Auché-Hedou Avocats
+- [Publicité en médecine et chirurgie esthétiques : quelles limites ?](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/publicite-en-medecine-et-chirurgie-esthetiques-pieges-a-eviter), MACSF
+- [Médecins et publicité : jurisprudence récente de la Chambre disciplinaire nationale](https://www.gyneco-online.com/juridique/medecins-et-publicite-rappel-du-droit-opposable-en-france-et-dans-lunion-europeenne), Gynéco Online

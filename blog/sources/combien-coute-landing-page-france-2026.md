@@ -12,7 +12,7 @@ updated: "2026-10-28"
 ---
 ## Réponse courte
 
-Une landing page coûte entre **0 et 500 €** en no-code (Carrd, Webflow, Leadpages), **300 à 1 200 €** chez un freelance junior, **800 à 2 500 €** dans une agence spécialisée, **2 500 à 6 000 €** en agence intermédiaire et **6 000 à 15 000 € et plus** en agence haut de gamme. L'écart s'explique par trois postes : le copywriting, le design sur mesure et la stratégie de conversion. Chez MSD Media, une landing page sur mesure est livrée en 21 jours ; nos prix sont détaillés sur la [page tarifs](https://msd-media.com/tarifs/).
+Une landing page coûte entre **0 et 500 €** en no-code (Carrd, Webflow, Leadpages), **300 à 1 200 €** chez un freelance junior, **800 à 2 500 €** dans une agence spécialisée, **2 500 à 6 000 €** en agence intermédiaire et **6 000 à 15 000 € et plus** en agence haut de gamme. L'écart s'explique par trois postes : le copywriting, le design sur mesure et la stratégie de conversion. Chez MSD Media, la version finale d'une landing page sur mesure est prête en 21 jours à compter de la réception de vos éléments ; nos prix sont détaillés sur la [page tarifs](https://msd-media.com/tarifs/).
 
 | Prestataire | Prix d'une landing page | Pour qui |
 |-------------|-------------------------|----------|
@@ -26,48 +26,48 @@ Toutes ces options ont du sens selon votre situation. Le détail de chaque nivea
 
 ---
 
-Pour un projet accompagné, découvrez notre offre de [création de landing page sur mesure](https://msd-media.com/creation-landing-page/) : copywriting, design, développement mobile et SEO on-page, livrée en 21 jours.
+Pour un projet accompagné, découvrez notre offre de [création de landing page sur mesure](https://msd-media.com/creation-landing-page/) : copywriting, design, développement mobile et SEO on-page, version finale en 21 jours à compter de la réception de vos éléments.
 
 ## Les 5 grandes options et leurs prix
 
 ### Option 1 : Template / No-code (0 à 500€)
 
-**Outils concernés :** Webflow, Carrd, Leadpages, Unbounce (free tier), Notion + Super
+Outils concernés : Webflow, Carrd, Leadpages, Unbounce (free tier), Notion + Super
 
-**Ce que vous obtenez :**
+Ce que vous obtenez :
 - Un template pré-conçu à personnaliser
 - Hébergement inclus
 - Éditeur visuel sans code
 
-**Ce que vous n'obtenez pas :**
+Ce que vous n'obtenez pas :
 - Design sur mesure
 - Copywriting optimisé
 - SEO technique avancé
 - Performance maximale
 
-**Pour qui :** solopreneur qui teste une offre, MVP d'une startup, premier site d'un freelance. Budget très limité.
+Pour qui : solopreneur qui teste une offre, MVP d'une startup, premier site d'un freelance. Budget très limité.
 
-**Tarif mensuel :** 0 à 79€/mois (abonnement outil)
+Tarif mensuel : 0 à 79€/mois (abonnement outil)
 
 ---
 
 ### Option 2 : Freelance junior (300 à 1 200€)
 
-**Profil :** étudiant ou junior avec 0-2 ans d'expérience, souvent trouvé sur Malt ou Fiverr
+Profil : étudiant ou junior avec 0-2 ans d'expérience, souvent trouvé sur Malt ou Fiverr
 
-**Ce que vous obtenez :**
+Ce que vous obtenez :
 - Design custom basique
 - Intégration d'un template modifié
 - Délai généralement 2-4 semaines
 
-**Ce que vous n'obtenez pas :**
+Ce que vous n'obtenez pas :
 - Copywriting (vous fournissez les textes)
 - Stratégie de conversion
 - Suivi et optimisation
 
-**Risques :** disponibilité aléatoire, qualité variable, peu de garanties
+Risques : disponibilité aléatoire, qualité variable, peu de garanties
 
-**Tarif indicatif :** 300 à 1 200€ selon complexité
+Tarif indicatif : 300 à 1 200€ selon complexité
 
 ---
 
@@ -75,51 +75,51 @@ Pour un projet accompagné, découvrez notre offre de [création de landing page
 
 C'est la zone où se positionne MSD Media.
 
-**Ce que vous obtenez :**
+Ce que vous obtenez :
 - Design sur mesure (pas de template)
 - Copywriting inclus ou co-construit
 - SEO technique implémenté
 - Schema markup, meta tags, vitesse optimisée
-- Livraison en 21 jours
+- Version finale en 21 jours, à compter de la réception de vos éléments
 - Révisions incluses
 
-**Ce que vous n'obtenez pas :**
+Ce que vous n'obtenez pas :
 - A/B testing intégré
 - Animations complexes
 
-**Pour qui :** PME, artisan, professionnel libéral, e-commerce en croissance
+Pour qui : PME, artisan, professionnel libéral, e-commerce en croissance
 
-**Tarif MSD Media :** voir la page tarifs, livraison en 21 jours ([détail de l'offre landing page](https://msd-media.com/creation-landing-page/))
+Tarif MSD Media : voir la page tarifs, version finale en 21 jours ([détail de l'offre landing page](https://msd-media.com/creation-landing-page/))
 
 ---
 
 ### Option 4 : Agence web — gamme intermédiaire (2 500 à 6 000€)
 
-**Ce que vous obtenez :**
+Ce que vous obtenez :
 - Design premium avec animations GSAP / Framer
 - Copywriting expert
 - Stratégie de conversion (heat maps, user journey)
 - Intégrations CRM / marketing automation
 - Formation et documentation
 
-**Pour qui :** entreprise en croissance avec budget marketing établi, SaaS, e-commerce avec AOV élevé
+Pour qui : entreprise en croissance avec budget marketing établi, SaaS, e-commerce avec AOV élevé
 
-**Tarif indicatif :** 2 500 à 6 000€
+Tarif indicatif : 2 500 à 6 000€
 
 ---
 
 ### Option 5 : Agence haut de gamme (6 000 à 15 000€+)
 
-**Ce que vous obtenez :**
+Ce que vous obtenez :
 - Direction artistique originale
 - Copywriting stratégique senior
 - A/B testing au lancement
 - Analytics avancés
 - Accompagnement 3-6 mois post-lancement
 
-**Pour qui :** scale-up, levée de fonds imminente, produit premium, lancement national
+Pour qui : scale-up, levée de fonds imminente, produit premium, lancement national
 
-**Tarif indicatif :** 6 000 à 15 000€+
+Tarif indicatif : 6 000 à 15 000€+
 
 ---
 
@@ -141,7 +141,7 @@ C'est la zone où se positionne MSD Media.
 
 Le bon indicateur n'est pas le prix de la page, mais ce qu'elle rapporte. Une landing page à 2 000 € qui apporte un seul client à 3 000 € est remboursée dès le premier mois.
 
-**Exemple de calcul :**
+Exemple de calcul :
 - Produit : formation en ligne à 997 €
 - Trafic mensuel : 500 visiteurs
 - Taux de conversion : 3 %, soit 15 ventes par mois
@@ -159,7 +159,7 @@ Avant de signer, posez ces questions :
 1. **Le copywriting est-il inclus ?** Si vous devez écrire les textes vous-même, c'est 40% du travail de conversion en moins.
 2. **Quel est votre délai de livraison ?** Une agence sérieuse peut livrer en 10-21 jours.
 3. **Combien de révisions sont incluses ?** Minimum 2-3 séries de révisions sans frais supplémentaires.
-4. **Qui s'occupe du SEO technique ?** Meta tags, schema, vitesse — c'est essentiel.
+4. **Qui s'occupe du SEO technique ?** Meta tags, schema, vitesse : ce travail doit être prévu.
 5. **Avez-vous des exemples dans mon secteur ?**
 
 ---
@@ -172,9 +172,9 @@ Avant de signer, posez ces questions :
 | Site vitrine | voir les tarifs | 21 jours | Jusqu'à 10 pages, SEO technique complet, blog, CMS, optimisation pour les IA |
 | Sur-mesure et refonte | sur devis | selon le périmètre | E-commerce, multilingue, intégrations API |
 
-Le détail des formules est sur notre page tarifs. Pour démarrer sans budget, notre [template de landing page gratuit](https://msd-media.com/template-landing-page/) reprend la structure que nous utilisons en agence.
+Le détail des formules est sur notre page tarifs. Les délais sont indicatifs et courent à compter de la réception de vos éléments. Pour démarrer sans budget, notre [template de landing page gratuit](https://msd-media.com/template-landing-page/) reprend la structure que nous utilisons en agence.
 
-[Réserver un appel pour discuter de votre projet →](https://msd-media.com/reserver-un-appel/)
+[Réserver un appel pour discuter de votre projet](https://msd-media.com/reserver-un-appel/)
 
 ---
 

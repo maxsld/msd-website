@@ -1,21 +1,11 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-11-30 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-11-27 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-02 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-11-29 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
 ## Alertes des 7 derniers jours complets
 
-- **à suivre** · 2026-11-21 : 202 impressions contre 294 d'habitude (-31 %), 1 clic(s), position 34.1. Baisse sur moins de 3 jours.
-  - /agence-web-clermont-ferrand/ : 38 → 15 impressions, position 44 → 34
-  - /agence-web-strasbourg/ : 30 → 8 impressions, position 49 → 40
-  - /outils/audit-site/ : 40 → 24 impressions, position 73 → 45
-  - /blog/articles/avis-google-medecin-que-repondre/ : 26 → 20 impressions, position 8 → 11
-- **à suivre** · 2026-11-22 : 213 impressions contre 294 d'habitude (-27 %), 0 clic(s), position 31.7. Baisse sur moins de 3 jours.
-  - /agence-web-strasbourg/ : 30 → 5 impressions, position 49 → 68
-  - /outils/audit-site/ : 40 → 17 impressions, position 73 → 41
-  - /agence-web-clermont-ferrand/ : 37 → 19 impressions, position 44 → 34
-  - /creation-site-web-annecy/ : 23 → 6 impressions, position 43 → 61
 - **confirmée** · 2026-11-23 : 190 impressions contre 294 d'habitude (-35 %), 3 clic(s), position 27.6. 3 jours complets d'affilée sous 75 % de la normale.
   - /agence-web-clermont-ferrand/ : 34 → 6 impressions, position 44 → 47
   - /outils/audit-site/ : 40 → 12 impressions, position 69 → 42
@@ -36,8 +26,10 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
-| 2026-11-29 (provisoire) | 189 | 1 | 27.1 | 143 | 46 | 51 |
-| 2026-11-28 (provisoire) | 185 | 1 | 28.2 | 135 | 46 | 70 |
+| 2026-12-01 (provisoire) | 199 | 0 | 32.4 | 146 | 49 | 83 |
+| 2026-11-30 (provisoire) | 224 | 3 | 28.9 | 170 | 52 | 95 |
+| 2026-11-29 | 189 | 1 | 27.1 | 143 | 46 | 51 |
+| 2026-11-28 | 185 | 1 | 28.2 | 135 | 46 | 70 |
 | 2026-11-27 | 215 | 3 | 28.4 | 157 | 56 | 75 |
 | 2026-11-26 | 239 | 3 | 30.4 | 176 | 61 | 127 |
 | 2026-11-25 | 184 | 2 | 25.8 | 139 | 43 | 69 |
@@ -62,5 +54,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-06 | 206 | 6 | 23.1 | 150 | 55 | 74 |
 | 2026-11-05 | 222 | 6 | 21.0 | 158 | 64 | 71 |
 | 2026-11-04 | 275 | 6 | 20.1 | 199 | 75 | 88 |
-| 2026-11-03 | 200 | 2 | 17.5 | 145 | 54 | 47 |
-| 2026-11-02 | 168 | 1 | 16.2 | 110 | 56 | 27 |

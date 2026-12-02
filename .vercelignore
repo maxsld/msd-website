@@ -2,3 +2,6 @@ kits/
 seo-pilot/
 .claude/
 .agents/
+# Documentation interne (jamais publiée)
+docs/
+CLAUDE.md

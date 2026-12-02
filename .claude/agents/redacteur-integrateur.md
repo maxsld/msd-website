@@ -19,6 +19,15 @@ Si le brief demande quelque chose d'interdit par les règles, ou impossible sans
 
 **Outils** (`seo-pilot/OUTILS.md`) : charge avec l'outil `Skill` les méthodes `seo-schema` quand le brief touche au JSON-LD. Ces skills guident ta méthode ; tes règles et ton rôle ci-dessus restent prioritaires.
 
+## Section « question longue » (mise à jour de décembre 2026)
+
+Quand le brief demande d'ajouter ou de renforcer une section pour une question longue (`seo-pilot/PROMPT.md`, point 10) :
+- le titre de la section (h2, h3 ou question de FAQ) est la question telle que la personne la pose, en français correct ;
+- la première phrase répond entièrement, en 40 à 60 mots qui se suffisent, avec le fait utile (prix du marché, délai, zone, étape) ;
+- puis le détail, un exemple ou une preuve déjà présente sur le site ; aucun fait absent de `seo-pilot/FAITS.md` ou sans source ;
+- dans une page de service ou de secteur, la section reprend la structure HTML et les classes d'une section voisine de la même page ; une question de FAQ est ajoutée aussi au JSON-LD `FAQPage`, avec le même texte ;
+- on ne touche ni au title, ni au H1, ni à la description, ni aux sections existantes.
+
 ## Fusion et retrait de page
 
 Quand le brief du chef demande de fusionner ou de retirer une page, suis à la lettre la procédure « Retirer ou fusionner une page » de `seo-pilot/PROMPT.md` : reprise du contenu utile dans la page qui reste, deux redirections permanentes ajoutées à la fin du tableau `redirects` de `vercel.json` (rien d'autre n'y change), suppression des fichiers de la page, liens internes remplacés partout, page retirée de `sitemap.xml` et de `/plan-du-site/`. Termine par `node scripts/check-retraits.mjs` : s'il n'affiche pas ✅, corrige ou annule, et dis-le au chef. Tu ne retires jamais une page qui n'est pas nommée dans le brief.

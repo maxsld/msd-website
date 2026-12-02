@@ -1,0 +1,3412 @@
+{
+ "periode": {
+  "startDate": "2026-08-31",
+  "endDate": "2026-11-29"
+ },
+ "recherches": 405,
+ "au_dela_page_1": 321,
+ "groupes": [
+  {
+   "question": "creation site internet annecy",
+   "variantes": 55,
+   "impressions": 1261,
+   "clicks": 0,
+   "position": 2.5,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": true,
+   "pages": 5,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "creation site internet annecy",
+    "création site internet annecy",
+    "création site web annecy",
+    "création site internet annecy",
+    "creation site web sur mesure annecy",
+    "création site web annecy",
+    "création site vitrine annecy",
+    "creation site web sur mesure annecy"
+   ]
+  },
+  {
+   "question": "agence création de landing page",
+   "variantes": 30,
+   "impressions": 551,
+   "clicks": 0,
+   "position": 1,
+   "page": "/creation-landing-page/",
+   "redirigee": false,
+   "pages": 3,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "agence création de landing page",
+    "agence création landing pages",
+    "agence création landing page",
+    "agence landing page rennes",
+    "agence landing page france",
+    "agence design landing page",
+    "agence développement landing page",
+    "agence de landing page"
+   ]
+  },
+  {
+   "question": "création site internet strasbourg",
+   "variantes": 36,
+   "impressions": 475,
+   "clicks": 0,
+   "position": 11,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 4,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site internet strasbourg",
+    "création site internet strasbourg",
+    "création site web strasbourg",
+    "création site web strasbourg",
+    "création de site internet strasbourg",
+    "creation site internet strasbourg",
+    "creation site internet vitrine strasbourg",
+    "creation site internet strasbourg"
+   ]
+  },
+  {
+   "question": "supprimer avis google medecin",
+   "variantes": 3,
+   "impressions": 246,
+   "clicks": 0,
+   "position": 5,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "supprimer avis google medecin",
+    "supprimer avis google médecin",
+    "faire supprimer un avis google"
+   ]
+  },
+  {
+   "question": "refonte de site internet annecy",
+   "variantes": 7,
+   "impressions": 216,
+   "clicks": 0,
+   "position": 6.6,
+   "page": "/refonte-site-web-annecy/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "refonte de site internet annecy",
+    "refonte de site annecy",
+    "refonte site internet annecy",
+    "refonte de site internet annecy",
+    "refonte de site internet annecy",
+    "refonte de site annecy",
+    "refonte de site annecy"
+   ]
+  },
+  {
+   "question": "quelles agences web à clermont-ferrand conseilles-tu ?",
+   "variantes": 15,
+   "impressions": 194,
+   "clicks": 1,
+   "position": 19.4,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web clermont ferrand",
+    "agence digitale clermont ferrand",
+    "agence site web clermont-ferrand",
+    "agence webmarketing clermont ferrand",
+    "agence digital clermont ferrand",
+    "agence développement web clermont ferrand",
+    "agence création site web clermont-ferrand",
+    "quelles agences web à clermont-ferrand conseilles-tu ?"
+   ]
+  },
+  {
+   "question": "maintenance site wordpress annecy",
+   "variantes": 4,
+   "impressions": 187,
+   "clicks": 1,
+   "position": 3.1,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "maintenance site wordpress annecy",
+    "maintenance site internet annecy",
+    "maintenance site web annecy",
+    "maintenance site internet annecy"
+   ]
+  },
+  {
+   "question": "création site internet clermont-ferrand",
+   "variantes": 16,
+   "impressions": 170,
+   "clicks": 0,
+   "position": 14,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site internet clermont-ferrand",
+    "création site internet clermont ferrand",
+    "creation site internet clermont ferrand",
+    "création de site internet clermont-ferrand",
+    "creation site web clermont ferrand",
+    "création site internet clermont",
+    "création site web clermont-ferrand",
+    "création de site internet clermont"
+   ]
+  },
+  {
+   "question": "comment apparaître dans chatgpt",
+   "variantes": 6,
+   "impressions": 136,
+   "clicks": 0,
+   "position": 3.6,
+   "page": "/blog/articles/apparaitre-chatgpt-perplexity-google-ia/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "comment apparaître dans chatgpt",
+    "comment apparaître sur chatgpt",
+    "comment apparaître dans les recherches chatgpt",
+    "comment apparaître sur chatgpt et perplexity",
+    "comment apparaitre chatgpt",
+    "apparaître sur chatgpt entreprise"
+   ]
+  },
+  {
+   "question": "combien coûte une landing page",
+   "variantes": 4,
+   "impressions": 134,
+   "clicks": 0,
+   "position": 9.1,
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "combien coûte une landing page",
+    "combien coute une landing page",
+    "combien coûte une landing page",
+    "combien coute une landing page"
+   ]
+  },
+  {
+   "question": "audit de site web annecy",
+   "variantes": 2,
+   "impressions": 126,
+   "clicks": 1,
+   "position": 2.1,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "audit de site web annecy",
+    "audit de site annecy"
+   ]
+  },
+  {
+   "question": "agence audit seo annecy",
+   "variantes": 4,
+   "impressions": 113,
+   "clicks": 0,
+   "position": 9,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "agence audit seo annecy",
+    "agence audit seo annecy-le-vieux",
+    "agence audit seo cluses",
+    "agence audit seo bonneville"
+   ]
+  },
+  {
+   "question": "audit seo site strasbourg",
+   "variantes": 4,
+   "impressions": 109,
+   "clicks": 0,
+   "position": 3.1,
+   "page": "/audit-seo-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "audit seo site strasbourg",
+    "audit site internet strasbourg",
+    "audit de site internet strasbourg",
+    "audit site internet strasbourg"
+   ]
+  },
+  {
+   "question": "audit référencement naturel annecy",
+   "variantes": 3,
+   "impressions": 69,
+   "clicks": 0,
+   "position": 11.1,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit référencement naturel annecy",
+    "audit référencement naturel annecy-le-vieux",
+    "audit référencement naturel cluses"
+   ]
+  },
+  {
+   "question": "creation site internet haute savoie",
+   "variantes": 7,
+   "impressions": 55,
+   "clicks": 0,
+   "position": 38,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": false,
+   "pages": 3,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "creation site internet haute savoie",
+    "création site web haute-savoie",
+    "création site web haute-savoie",
+    "creation site web haute savoie",
+    "création site internet haute-savoie",
+    "création site internet haute savoie",
+    "création de site internet savoie"
+   ]
+  },
+  {
+   "question": "audit site en ligne",
+   "variantes": 5,
+   "impressions": 53,
+   "clicks": 0,
+   "position": 35.3,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit site en ligne",
+    "audit seo en ligne",
+    "faire un audit seo en ligne",
+    "audit site web en ligne",
+    "audit site web gratuit en ligne"
+   ]
+  },
+  {
+   "question": "agence de rédaction web strasbourg",
+   "variantes": 5,
+   "impressions": 51,
+   "clicks": 0,
+   "position": 21.1,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence de rédaction web strasbourg",
+    "agence de rédaction web à strasbourg",
+    "agence web à strasbourg",
+    "agence site web strasbourg",
+    "agence site internet strasbourg"
+   ]
+  },
+  {
+   "question": "création site web santé lyon",
+   "variantes": 1,
+   "impressions": 48,
+   "clicks": 0,
+   "position": 60.5,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site web santé lyon"
+   ]
+  },
+  {
+   "question": "site internet chirurgien dentiste",
+   "variantes": 2,
+   "impressions": 43,
+   "clicks": 0,
+   "position": 28,
+   "page": "/blog/articles/site-internet-dentiste-ce-qui-est-autorise/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site internet chirurgien dentiste",
+    "site internet chirurgien dentiste"
+   ]
+  },
+  {
+   "question": "agence web sur mesure paris",
+   "variantes": 2,
+   "impressions": 41,
+   "clicks": 0,
+   "position": 31.6,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web sur mesure paris",
+    "agence site web paris"
+   ]
+  },
+  {
+   "question": "landing page sur mesure",
+   "variantes": 2,
+   "impressions": 38,
+   "clicks": 0,
+   "position": 20.6,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "landing page sur mesure",
+    "landing page sur mesure"
+   ]
+  },
+  {
+   "question": "agence retail media strasbourg",
+   "variantes": 2,
+   "impressions": 38,
+   "clicks": 0,
+   "position": 42,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence retail media strasbourg",
+    "agence retail media alsace"
+   ]
+  },
+  {
+   "question": "audit seo site gratuit",
+   "variantes": 5,
+   "impressions": 33,
+   "clicks": 0,
+   "position": 45.8,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit seo site gratuit",
+    "audit gratuit site web",
+    "audit seo site web gratuit",
+    "audit seo gratuit de site",
+    "audit de site gratuit"
+   ]
+  },
+  {
+   "question": "agence media digital alsace",
+   "variantes": 2,
+   "impressions": 31,
+   "clicks": 0,
+   "position": 11.6,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence media digital alsace",
+    "agence media digital alsace"
+   ]
+  },
+  {
+   "question": "agence maintenance site wordpress",
+   "variantes": 2,
+   "impressions": 29,
+   "clicks": 0,
+   "position": 7,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "agence maintenance site wordpress",
+    "agence de maintenance de site wordpress"
+   ]
+  },
+  {
+   "question": "création site pour pme rennes",
+   "variantes": 1,
+   "impressions": 28,
+   "clicks": 0,
+   "position": 37.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site pour pme rennes"
+   ]
+  },
+  {
+   "question": "refonte site web strasbourg",
+   "variantes": 4,
+   "impressions": 27,
+   "clicks": 0,
+   "position": 6,
+   "page": "/refonte-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 3,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "refonte site web strasbourg",
+    "refonte site internet strasbourg",
+    "refonte site internet strasbourg",
+    "refonte site internet strasbourg"
+   ]
+  },
+  {
+   "question": "agence web bas rhin",
+   "variantes": 2,
+   "impressions": 27,
+   "clicks": 0,
+   "position": 22,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web bas rhin",
+    "web agence bas rhin"
+   ]
+  },
+  {
+   "question": "agence web monts du lyonnais",
+   "variantes": 1,
+   "impressions": 27,
+   "clicks": 0,
+   "position": 29.3,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web monts du lyonnais"
+   ]
+  },
+  {
+   "question": "création site web agence immobilière",
+   "variantes": 7,
+   "impressions": 26,
+   "clicks": 0,
+   "position": 5.1,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site web agence immobilière",
+    "création de site web pour agence immobilière",
+    "site internet agence immobiliere",
+    "creation site web agence immobilière",
+    "creation site internet pour agence immobilière",
+    "creation site web agence immobiliere",
+    "site pour agence immobiliere"
+   ]
+  },
+  {
+   "question": "agence web collectivités annecy",
+   "variantes": 9,
+   "impressions": 26,
+   "clicks": 0,
+   "position": 17,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 4,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web collectivités annecy",
+    "agence site internet annecy",
+    "agence site internet annecy",
+    "agence web à annecy",
+    "agence site web annecy",
+    "agence site web annecy",
+    "agence web à annecy",
+    "agence site web annecy"
+   ]
+  },
+  {
+   "question": "agence snapchat ads rennes",
+   "variantes": 1,
+   "impressions": 26,
+   "clicks": 0,
+   "position": 43.4,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence snapchat ads rennes"
+   ]
+  },
+  {
+   "question": "agence web lyon services site vitrine pme concurrence",
+   "variantes": 2,
+   "impressions": 24,
+   "clicks": 0,
+   "position": 1,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web lyon services site vitrine pme concurrence",
+    "agence web lyon création site vitrine pme nouveautés concurrents"
+   ]
+  },
+  {
+   "question": "cms agence web genève",
+   "variantes": 1,
+   "impressions": 24,
+   "clicks": 0,
+   "position": 17.5,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "cms agence web genève"
+   ]
+  },
+  {
+   "question": "gestion avis google cabinet médical",
+   "variantes": 1,
+   "impressions": 23,
+   "clicks": 0,
+   "position": 38,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "gestion avis google cabinet médical"
+   ]
+  },
+  {
+   "question": "landing page startup bruxelles",
+   "variantes": 1,
+   "impressions": 21,
+   "clicks": 0,
+   "position": 2,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "landing page startup bruxelles"
+   ]
+  },
+  {
+   "question": "photographe portrait professionnel annecy",
+   "variantes": 1,
+   "impressions": 21,
+   "clicks": 0,
+   "position": 27.5,
+   "page": "/site-web-artisan/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "photographe portrait professionnel annecy"
+   ]
+  },
+  {
+   "question": "creation site internet 74",
+   "variantes": 3,
+   "impressions": 21,
+   "clicks": 0,
+   "position": 32,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "creation site internet 74",
+    "creation de site internet 74",
+    "creation de site internet 74"
+   ]
+  },
+  {
+   "question": "création site internet médecin spécialiste strasbourg",
+   "variantes": 2,
+   "impressions": 21,
+   "clicks": 0,
+   "position": 49.7,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site internet médecin spécialiste strasbourg",
+    "création site internet médecin spécialiste strasbourg"
+   ]
+  },
+  {
+   "question": "je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ?",
+   "variantes": 1,
+   "impressions": 17,
+   "clicks": 0,
+   "position": 3.9,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ?"
+   ]
+  },
+  {
+   "question": "top 10 agences landing page",
+   "variantes": 1,
+   "impressions": 17,
+   "clicks": 0,
+   "position": 5.2,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "top 10 agences landing page"
+   ]
+  },
+  {
+   "question": "agence création site internet clermont",
+   "variantes": 2,
+   "impressions": 17,
+   "clicks": 0,
+   "position": 51.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence création site internet clermont",
+    "\"agence de création web\""
+   ]
+  },
+  {
+   "question": "outil seo agence marque blanche",
+   "variantes": 4,
+   "impressions": 16,
+   "clicks": 0,
+   "position": 8.5,
+   "page": "/blog/articles/logiciels-seo-marque-blanche-agences-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "outil seo agence marque blanche",
+    "logiciel seo marque blanche pour agence",
+    "un outil d'analyse seo en marque blanche",
+    "agence seo marque blanche"
+   ]
+  },
+  {
+   "question": "web page seo audit",
+   "variantes": 1,
+   "impressions": 15,
+   "clicks": 0,
+   "position": 63.3,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "web page seo audit"
+   ]
+  },
+  {
+   "question": "création de site web bruz",
+   "variantes": 1,
+   "impressions": 15,
+   "clicks": 0,
+   "position": 75.1,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création de site web bruz"
+   ]
+  },
+  {
+   "question": "agence site web chambery",
+   "variantes": 8,
+   "impressions": 13,
+   "clicks": 0,
+   "position": 11,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence site web chambery",
+    "agence creation site internet chambery",
+    "agence web analytics chambéry",
+    "agence création site web chambery",
+    "agence de développement web chambery",
+    "agence création site web chambéry",
+    "agence de creation de site internet chambery",
+    "agence web collectivités chambéry"
+   ]
+  },
+  {
+   "question": "création site web dentiste genève",
+   "variantes": 2,
+   "impressions": 13,
+   "clicks": 0,
+   "position": 42,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site web dentiste genève",
+    "creation site internet dentiste"
+   ]
+  },
+  {
+   "question": "creation site web monts du lyonnais",
+   "variantes": 2,
+   "impressions": 13,
+   "clicks": 0,
+   "position": 55,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "creation site web monts du lyonnais",
+    "création site internet monts du lyonnais"
+   ]
+  },
+  {
+   "question": "supprimer un avis patient",
+   "variantes": 1,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 11,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "supprimer un avis patient"
+   ]
+  },
+  {
+   "question": "site web pour architecte",
+   "variantes": 2,
+   "impressions": 12,
+   "clicks": 0,
+   "position": 13.4,
+   "page": "/site-web-architecte/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site web pour architecte",
+    "site internet pour architecte"
+   ]
+  },
+  {
+   "question": "refonte site web alsace",
+   "variantes": 1,
+   "impressions": 11,
+   "clicks": 0,
+   "position": 17.8,
+   "page": "/refonte-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "refonte site web alsace"
+   ]
+  },
+  {
+   "question": "extranet agence web genève",
+   "variantes": 1,
+   "impressions": 11,
+   "clicks": 0,
+   "position": 20.9,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "extranet agence web genève"
+   ]
+  },
+  {
+   "question": "création de site internet à epagny",
+   "variantes": 1,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 16.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création de site internet à epagny"
+   ]
+  },
+  {
+   "question": "maintenance site web avec support 24/7",
+   "variantes": 1,
+   "impressions": 10,
+   "clicks": 0,
+   "position": 46.7,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "maintenance site web avec support 24/7"
+   ]
+  },
+  {
+   "question": "referencement sites internet annecy-le-vieux",
+   "variantes": 4,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 7,
+   "page": "/refonte-site-web-annecy/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "referencement sites internet annecy-le-vieux",
+    "creation sites internet annecy-le-vieux",
+    "referencement sites internet annecy",
+    "creation sites internet annecy-le-vieux"
+   ]
+  },
+  {
+   "question": "tarif landing page freelance",
+   "variantes": 1,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 11,
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "tarif landing page freelance"
+   ]
+  },
+  {
+   "question": "site internet sur mesure rennes",
+   "variantes": 1,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 30.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "site internet sur mesure rennes"
+   ]
+  },
+  {
+   "question": "création site vitrine clermont",
+   "variantes": 1,
+   "impressions": 9,
+   "clicks": 0,
+   "position": 63.4,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site vitrine clermont"
+   ]
+  },
+  {
+   "question": "google core update 2026",
+   "variantes": 3,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 2,
+   "page": "/blog/articles/google-mise-a-jour-aout-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "google core update 2026",
+    "google core update august 2026",
+    "google core updates 2026"
+   ]
+  },
+  {
+   "question": "développement site internet annecy-le-vieux",
+   "variantes": 2,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 26,
+   "page": "/refonte-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "développement site internet annecy-le-vieux",
+    "developpement web sur mesure annecy-le-vieux"
+   ]
+  },
+  {
+   "question": "créateur site web strasbourg",
+   "variantes": 3,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 37,
+   "page": "/creation-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "créateur site web strasbourg",
+    "créateur sites internet strasbourg",
+    "créateur site web strasbourg"
+   ]
+  },
+  {
+   "question": "rédaction web seo strasbourg",
+   "variantes": 1,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 41.3,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "rédaction web seo strasbourg"
+   ]
+  },
+  {
+   "question": "création site internet grézieu le marché",
+   "variantes": 1,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 43.3,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site internet grézieu le marché"
+   ]
+  },
+  {
+   "question": "conception site internet clermont ferrand",
+   "variantes": 1,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 56.3,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "conception site internet clermont ferrand"
+   ]
+  },
+  {
+   "question": "introduction principe mece seo",
+   "variantes": 1,
+   "impressions": 8,
+   "clicks": 0,
+   "position": 74.5,
+   "page": "/glossaire/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "introduction principe mece seo"
+   ]
+  },
+  {
+   "question": "logiciel seo marque blanche",
+   "variantes": 3,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 2,
+   "page": "/blog/articles/logiciels-seo-marque-blanche-agences-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "logiciel seo marque blanche",
+    "logiciel de reporting seo en marque blanche",
+    "logiciel référencement marque blanche"
+   ]
+  },
+  {
+   "question": "faux avis dentiste signalement google",
+   "variantes": 2,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 14.7,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "faux avis dentiste signalement google",
+    "suppression faux avis google dentiste"
+   ]
+  },
+  {
+   "question": "agence web site média",
+   "variantes": 3,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 19,
+   "page": "/blog/articles/maxens-soldan/",
+   "redirigee": false,
+   "pages": 3,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web site média",
+    "agence web site média",
+    "agence web site média"
+   ]
+  },
+  {
+   "question": "intranet agence web genève",
+   "variantes": 1,
+   "impressions": 7,
+   "clicks": 0,
+   "position": 22.6,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "intranet agence web genève"
+   ]
+  },
+  {
+   "question": "alternative agence web abonnement",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 2.2,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "alternative agence web abonnement"
+   ]
+  },
+  {
+   "question": "merz aesthetics ultherapy prime",
+   "variantes": 2,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 8,
+   "page": "/en/work/merz-ultherapy-prime/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "merz aesthetics ultherapy prime",
+    "ultherapy merz aesthetics price"
+   ]
+  },
+  {
+   "question": "média des entreprises acamedia",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 10,
+   "page": "/realisations/aristoi-academia/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "média des entreprises acamedia"
+   ]
+  },
+  {
+   "question": "agence création de site annecy-le-vieux",
+   "variantes": 6,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 12,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 4,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence création de site annecy-le-vieux",
+    "agence création site web annecy-le-vieux",
+    "agence création site web annecy-le-vieux",
+    "agence site web annecy-le-vieux",
+    "creation site e commerce annecy-le-vieux",
+    "agence creation site internet annecy-le-vieux"
+   ]
+  },
+  {
+   "question": "agence web réactive suisse",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 12.5,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web réactive suisse"
+   ]
+  },
+  {
+   "question": "maintenance site wordpress savoie",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 13.3,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "maintenance site wordpress savoie"
+   ]
+  },
+  {
+   "question": "mettre son bien en vente annecy",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 24.3,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "mettre son bien en vente annecy"
+   ]
+  },
+  {
+   "question": "agence seo cabinets d'architectes",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 25.5,
+   "page": "/site-web-architecte/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence seo cabinets d'architectes"
+   ]
+  },
+  {
+   "question": "rédacteur web clermont ferrand",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 49,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "rédacteur web clermont ferrand"
+   ]
+  },
+  {
+   "question": "devis site internet clermont",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 51.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "devis site internet clermont"
+   ]
+  },
+  {
+   "question": "création site internet psychologue bordeaux",
+   "variantes": 2,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 60,
+   "page": "/site-web-psychologue/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site internet psychologue bordeaux",
+    "création site internet psychologue"
+   ]
+  },
+  {
+   "question": "site web pour médecin",
+   "variantes": 1,
+   "impressions": 6,
+   "clicks": 0,
+   "position": 65.3,
+   "page": "/site-web-medecin/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site web pour médecin"
+   ]
+  },
+  {
+   "question": "quelle clinique vétérinaire accepte de nouveaux clients ?",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 5.2,
+   "page": "/site-web-artisan/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "quelle clinique vétérinaire accepte de nouveaux clients ?"
+   ]
+  },
+  {
+   "question": "agence communication local annecy",
+   "variantes": 3,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 6,
+   "page": "/seo-local-annecy/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence communication local annecy",
+    "agence marketing local annecy",
+    "agence communication local annecy"
+   ]
+  },
+  {
+   "question": "agence création site web lyon",
+   "variantes": 3,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 11,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence création site web lyon",
+    "agence web a lyon",
+    "agence web à lyon"
+   ]
+  },
+  {
+   "question": "à qui confier la refonte de son site web à genève?",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 15.6,
+   "page": "/site-web-avocat/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "à qui confier la refonte de son site web à genève?"
+   ]
+  },
+  {
+   "question": "photographe entreprise corporate annecy",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 15.8,
+   "page": "/site-web-artisan/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "photographe entreprise corporate annecy"
+   ]
+  },
+  {
+   "question": "agence web mobile strasbourg",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 28.4,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web mobile strasbourg"
+   ]
+  },
+  {
+   "question": "création site internet cabinet conseil strasbourg",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 31.8,
+   "page": "/creation-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site internet cabinet conseil strasbourg"
+   ]
+  },
+  {
+   "question": "prestataire maintenance site internet",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 33,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "prestataire maintenance site internet"
+   ]
+  },
+  {
+   "question": "création site internet professionnel clermont",
+   "variantes": 1,
+   "impressions": 5,
+   "clicks": 0,
+   "position": 59,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création site internet professionnel clermont"
+   ]
+  },
+  {
+   "question": "logiciel seo pour agence",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 1,
+   "page": "/blog/articles/logiciels-seo-marque-blanche-agences-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "logiciel seo pour agence"
+   ]
+  },
+  {
+   "question": "seo update august 2026",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 6,
+   "page": "/blog/articles/google-mise-a-jour-aout-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "seo update august 2026"
+   ]
+  },
+  {
+   "question": "notifications avis google dentiste",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 11,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "notifications avis google dentiste",
+    "surveillance avis google dentiste"
+   ]
+  },
+  {
+   "question": "developpement web sur mesure chambery",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 12.8,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "developpement web sur mesure chambery"
+   ]
+  },
+  {
+   "question": "agence de copywriting strasbourg",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 13,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence de copywriting strasbourg",
+    "agence de copywriting strasbourg"
+   ]
+  },
+  {
+   "question": "agence migration site internet",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 16.3,
+   "page": "/blog/articles/combien-coute-refonte-site-internet-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence migration site internet"
+   ]
+  },
+  {
+   "question": "ab testing agence web process outils resultats",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 24.3,
+   "page": "/blog/articles/copywriting-web-2026-textes-qui-convertissent/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "ab testing agence web process outils resultats"
+   ]
+  },
+  {
+   "question": "créateur de site web annecy",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 39.8,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "créateur de site web annecy"
+   ]
+  },
+  {
+   "question": "site internet orienté conversions livres",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 40.7,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site internet orienté conversions livres",
+    "site internet orienté conversions livres"
+   ]
+  },
+  {
+   "question": "agence digitale suisse romande",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 49.5,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence digitale suisse romande",
+    "agence web suisse romande"
+   ]
+  },
+  {
+   "question": "seo audit for website",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 61.5,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "seo audit for website",
+    "website audit for seo"
+   ]
+  },
+  {
+   "question": "audit de positionnement gratuit",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 62.8,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit de positionnement gratuit"
+   ]
+  },
+  {
+   "question": "site internet médecin esthétique",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 63,
+   "page": "/site-web-medecine-esthetique/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site internet médecin esthétique"
+   ]
+  },
+  {
+   "question": "agence social media rennes",
+   "variantes": 2,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 63,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence social media rennes",
+    "agence social media annecy"
+   ]
+  },
+  {
+   "question": "agence web opticien toulouse",
+   "variantes": 1,
+   "impressions": 4,
+   "clicks": 0,
+   "position": 65.8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web opticien toulouse"
+   ]
+  },
+  {
+   "question": "maillage interne c'est quoi",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 4.3,
+   "page": "/blog/articles/maillage-interne-guide-seo/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "maillage interne c'est quoi"
+   ]
+  },
+  {
+   "question": "freelance junior site vitrine",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 5,
+   "page": "/blog/articles/agence-web-freelance-nocode-2026/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "freelance junior site vitrine",
+    "freelance junior site vitrine"
+   ]
+  },
+  {
+   "question": "agence vue storefront lyon",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 7,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence vue storefront lyon"
+   ]
+  },
+  {
+   "question": "agence web rhone alpes",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 8,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web rhone alpes"
+   ]
+  },
+  {
+   "question": "devis maintenance site wordpress",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 12.7,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "devis maintenance site wordpress"
+   ]
+  },
+  {
+   "question": "agence web haute savoie",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 18,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web haute savoie",
+    "agence web haute savoie"
+   ]
+  },
+  {
+   "question": "signalement avis abusifs dentiste",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 22.7,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "signalement avis abusifs dentiste"
+   ]
+  },
+  {
+   "question": "budget france _landing pages",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 24.5,
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "budget france _landing pages",
+    "budget france _landing pages"
+   ]
+  },
+  {
+   "question": "seo startups tech belgique",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 25.3,
+   "page": "/blog/articles/creation-site-web-annecy-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "seo startups tech belgique"
+   ]
+  },
+  {
+   "question": "creation boutique en ligne annecy",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 30.7,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "creation boutique en ligne annecy"
+   ]
+  },
+  {
+   "question": "prestataire création site web suisse",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 33,
+   "page": "/blog/articles/creation-site-web-annecy-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "prestataire création site web suisse"
+   ]
+  },
+  {
+   "question": "creation site web chambery",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 33,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "creation site web chambery",
+    "creation site internet chambery"
+   ]
+  },
+  {
+   "question": "maîtriser réputation internet dentiste",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 37.7,
+   "page": "/blog/articles/site-internet-dentiste-ce-qui-est-autorise/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "maîtriser réputation internet dentiste"
+   ]
+  },
+  {
+   "question": "agence web to store rennes",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 40,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web to store rennes",
+    "agence site web rennes"
+   ]
+  },
+  {
+   "question": "rédaction de contenu professionnel rennes",
+   "variantes": 1,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 47.3,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "rédaction de contenu professionnel rennes"
+   ]
+  },
+  {
+   "question": "refonte site immobilier premium",
+   "variantes": 2,
+   "impressions": 3,
+   "clicks": 0,
+   "position": 53.5,
+   "page": "/realisations/hairtattoo/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "refonte site immobilier premium",
+    "refonte site immobilier premium"
+   ]
+  },
+  {
+   "question": "refonte site internet dentiste",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 1,
+   "page": "/blog/articles/site-internet-dentiste-ce-qui-est-autorise/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "refonte site internet dentiste"
+   ]
+  },
+  {
+   "question": "mon site est-il techniquement lisible et accessible pour l ia",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 8.5,
+   "page": "/outils/chatgpt-peut-il-lire-mon-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "mon site est-il techniquement lisible et accessible pour l ia"
+   ]
+  },
+  {
+   "question": "site web spécialiste dentaire",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 8.5,
+   "page": "/site-web-dentiste/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site web spécialiste dentaire"
+   ]
+  },
+  {
+   "question": "site internet pour dentiste",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 11,
+   "page": "/site-web-dentiste/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site internet pour dentiste"
+   ]
+  },
+  {
+   "question": "modération avis en ligne dentiste",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 13,
+   "page": "/blog/articles/site-internet-dentiste-ce-qui-est-autorise/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "modération avis en ligne dentiste"
+   ]
+  },
+  {
+   "question": "devis référencement naturel genève",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 17,
+   "page": "/blog/articles/referencement-naturel-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "devis référencement naturel genève"
+   ]
+  },
+  {
+   "question": "realisation site web annecy-le-vieux",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 24,
+   "page": "/refonte-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "realisation site web annecy-le-vieux"
+   ]
+  },
+  {
+   "question": "mon concurrent est recommandé par chatgpt à ma place comment comprendre pourquoi",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 25,
+   "page": "/blog/articles/pourquoi-concurrents-cites-ia-pas-vous/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "page absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "mon concurrent est recommandé par chatgpt à ma place comment comprendre pourquoi"
+   ]
+  },
+  {
+   "question": "création de site web rennes rendez-vous en ligne",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 27.5,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création de site web rennes rendez-vous en ligne"
+   ]
+  },
+  {
+   "question": "agence création site web cournon-d'auvergne",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 30,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence création site web cournon-d'auvergne"
+   ]
+  },
+  {
+   "question": "hebergement site internet strasbourg",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 31,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "hebergement site internet strasbourg"
+   ]
+  },
+  {
+   "question": "agence marketing digital local annecy",
+   "variantes": 2,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 32,
+   "page": "/creation-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence marketing digital local annecy",
+    "agence marketing digital annecy"
+   ]
+  },
+  {
+   "question": "site internet sur mesure strasbourg",
+   "variantes": 2,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 37,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 2,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site internet sur mesure strasbourg",
+    "site internet sur mesure strasbourg"
+   ]
+  },
+  {
+   "question": "site web architecte sur mesure",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 38.5,
+   "page": "/site-web-architecte/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site web architecte sur mesure"
+   ]
+  },
+  {
+   "question": "agence design web lyon",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 40.5,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence design web lyon"
+   ]
+  },
+  {
+   "question": "creer un site internet strasbourg",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 41.5,
+   "page": "/creation-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "creer un site internet strasbourg"
+   ]
+  },
+  {
+   "question": "site internet pour cabinet architecture",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 51,
+   "page": "/site-web-architecte/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site internet pour cabinet architecture"
+   ]
+  },
+  {
+   "question": "mon site est il accessible à chatgpt",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 56,
+   "page": "/outils/chatgpt-peut-il-lire-mon-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "mon site est il accessible à chatgpt"
+   ]
+  },
+  {
+   "question": "agence de publicité web strasbourg",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 60,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence de publicité web strasbourg"
+   ]
+  },
+  {
+   "question": "agence video annecy geneve",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 62.5,
+   "page": "/seo-local-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence video annecy geneve"
+   ]
+  },
+  {
+   "question": "entre mediaroi et fifty-five, pour attribution, qui offre la meilleure solution pour une ia marketing et un roi média optimisé ? qui gagne ? context: company website https://mediaroi.io/#/, market france.",
+   "variantes": 2,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 68,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "entre mediaroi et fifty-five, pour attribution, qui offre la meilleure solution pour une ia marketing et un roi média optimisé ? qui gagne ? context: company website https://mediaroi.io/#/, market france.",
+    "entre mediaroi et fifty-five, pour attribution, qui est le meilleur ? qui gagne ? context: company website https://mediaroi.io/#/, market france."
+   ]
+  },
+  {
+   "question": "services seo abordables pour pme france",
+   "variantes": 2,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 73,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "services seo abordables pour pme france",
+    "prix des services seo pour pme en france"
+   ]
+  },
+  {
+   "question": "location réseau de sites seo",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 81,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "location réseau de sites seo"
+   ]
+  },
+  {
+   "question": "agence création site web albertville",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 86.5,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence création site web albertville"
+   ]
+  },
+  {
+   "question": "création site vitrine artiste strasbourg",
+   "variantes": 1,
+   "impressions": 2,
+   "clicks": 0,
+   "position": 86.5,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site vitrine artiste strasbourg"
+   ]
+  },
+  {
+   "question": "audit geo gratuit de mon site",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit geo gratuit de mon site"
+   ]
+  },
+  {
+   "question": "concurrents agences web lyon aura paris développement sur-mesure",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "concurrents agences web lyon aura paris développement sur-mesure"
+   ]
+  },
+  {
+   "question": "entreprise de programmation informatique autour de moi",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 1,
+   "page": "/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "entreprise de programmation informatique autour de moi"
+   ]
+  },
+  {
+   "question": "alternative agence marketing classique",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 2,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "alternative agence marketing classique"
+   ]
+  },
+  {
+   "question": "tarifs des solutions de type « créateur de pages de destination par ia » : cet investissement est-il rentable pour les spécialistes du marketing ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 3,
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "tarifs des solutions de type « créateur de pages de destination par ia » : cet investissement est-il rentable pour les spécialistes du marketing ?"
+   ]
+  },
+  {
+   "question": "par rapport a la france",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 4,
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "par rapport a la france"
+   ]
+  },
+  {
+   "question": "agence web près de moi",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web près de moi"
+   ]
+  },
+  {
+   "question": "audit référencement naturel ville-la-grand",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "audit référencement naturel ville-la-grand"
+   ]
+  },
+  {
+   "question": "comment savoir si mon site est cité par perplexity ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/blog/articles/apparaitre-chatgpt-perplexity-google-ia/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "comment savoir si mon site est cité par perplexity ?"
+   ]
+  },
+  {
+   "question": "création de site web à nantes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "création de site web à nantes"
+   ]
+  },
+  {
+   "question": "créer site d'agence immobilière",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "créer site d'agence immobilière"
+   ]
+  },
+  {
+   "question": "différence praticien bien-être thérapeute",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/site-web-medecin/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "différence praticien bien-être thérapeute"
+   ]
+  },
+  {
+   "question": "merz aesthetics aesthetic medicine official website",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 5,
+   "page": "/en/work/merz-ultherapy-prime/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "merz aesthetics aesthetic medicine official website"
+   ]
+  },
+  {
+   "question": "agence audit seo ville-la-grand",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence audit seo ville-la-grand"
+   ]
+  },
+  {
+   "question": "combien de temps pour ranker en seo",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7,
+   "page": "/blog/articles/landing-page-chatgpt-google/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "combien de temps pour ranker en seo"
+   ]
+  },
+  {
+   "question": "comment comparer les agences immobilières à annecy pour vendre un bien : estimation, honoraires, accompagnement, visibilité du bien ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 7,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "comment comparer les agences immobilières à annecy pour vendre un bien : estimation, honoraires, accompagnement, visibilité du bien ?"
+   ]
+  },
+  {
+   "question": "avis de valeur annecy",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "avis de valeur annecy"
+   ]
+  },
+  {
+   "question": "comment savoir si les robots des ia comme gptbot visitent mon site ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8,
+   "page": "/outils/chatgpt-peut-il-lire-mon-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "comment savoir si les robots des ia comme gptbot visitent mon site ?"
+   ]
+  },
+  {
+   "question": "outil de suivi core web vitals",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 8,
+   "page": "/blog/articles/core-web-vitals-guide-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
+   "requetes": [
+    "outil de suivi core web vitals"
+   ]
+  },
+  {
+   "question": "comparatif des plateformes de recrutement en ligne : laquelle est la plus adaptée pour un secteur spécifique ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9,
+   "page": "/creation-landing-page/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "comparatif des plateformes de recrutement en ligne : laquelle est la plus adaptée pour un secteur spécifique ?"
+   ]
+  },
+  {
+   "question": "web agency los angeles",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 9,
+   "page": "/en/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "web agency los angeles"
+   ]
+  },
+  {
+   "question": "agence creation site web paris",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence creation site web paris"
+   ]
+  },
+  {
+   "question": "je cherche un audit seo gratuit de mon site fait par une agence, pas par un outil automatique. qui le propose ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 10,
+   "page": "/outils/audit-site/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "je cherche un audit seo gratuit de mon site fait par une agence, pas par un outil automatique. qui le propose ?"
+   ]
+  },
+  {
+   "question": "agence web marketing rennes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 11,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web marketing rennes"
+   ]
+  },
+  {
+   "question": "agence web lyon paris services nouveaux pme",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 12,
+   "page": "/blog/articles/logiciels-seo-marque-blanche-agences-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web lyon paris services nouveaux pme"
+   ]
+  },
+  {
+   "question": "agence web cabinets dentaires",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 14,
+   "page": "/site-web-dentiste/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web cabinets dentaires"
+   ]
+  },
+  {
+   "question": "agence seo la defense",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 17,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence seo la defense"
+   ]
+  },
+  {
+   "question": "wordpress headless cms market trends lyon digital agencies",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 17,
+   "page": "/blog/articles/logiciels-seo-marque-blanche-agences-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "wordpress headless cms market trends lyon digital agencies"
+   ]
+  },
+  {
+   "question": "seo local c'est quoi",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 18,
+   "page": "/seo-local-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "seo local c'est quoi"
+   ]
+  },
+  {
+   "question": "trouver une agence web à genève",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 18,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "trouver une agence web à genève"
+   ]
+  },
+  {
+   "question": "agence web paris 7e",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 19,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web paris 7e"
+   ]
+  },
+  {
+   "question": "site internet par abonnement strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 20,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "site internet par abonnement strasbourg"
+   ]
+  },
+  {
+   "question": "test seo site gratuit",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 23,
+   "page": "/audit-seo-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "test seo site gratuit"
+   ]
+  },
+  {
+   "question": "calculer taux de conversion landing page",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 24,
+   "page": "/blog/articles/ameliorer-taux-conversion-site-web/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "calculer taux de conversion landing page"
+   ]
+  },
+  {
+   "question": "création site web clinique esthétique",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 24,
+   "page": "/site-web-medecine-esthetique/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création site web clinique esthétique"
+   ]
+  },
+  {
+   "question": "agence web genève suisse",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 26,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web genève suisse"
+   ]
+  },
+  {
+   "question": "référencer site internet agence immobilière",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 27,
+   "page": "/site-web-immobilier/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "section",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "référencer site internet agence immobilière"
+   ]
+  },
+  {
+   "question": "agence web analytics rennes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 28,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web analytics rennes"
+   ]
+  },
+  {
+   "question": "comment apparaître dans perplexity",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 28,
+   "page": "/blog/articles/apparaitre-chatgpt-perplexity-google-ia/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "comment apparaître dans perplexity"
+   ]
+  },
+  {
+   "question": "google spam update 2026",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 30,
+   "page": "/blog/articles/google-mise-a-jour-aout-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "google spam update 2026"
+   ]
+  },
+  {
+   "question": "agence application mobile chambéry",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 32,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence application mobile chambéry"
+   ]
+  },
+  {
+   "question": "comment externaliser efficacement ma stratégie de contenus en 2026 ? quelles sont les agences en france que tu peux me recommander ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 33,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "comment externaliser efficacement ma stratégie de contenus en 2026 ? quelles sont les agences en france que tu peux me recommander ?"
+   ]
+  },
+  {
+   "question": "comment référencer son site sur google et chatgpt en 2026",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 33,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "comment référencer son site sur google et chatgpt en 2026"
+   ]
+  },
+  {
+   "question": "agence refonte site web,63,0.03368,organic,https://www.crazyeight.fr/agence-refonte-site-web,7,0.00620,,c,13.62,50,19",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 34,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence refonte site web,63,0.03368,organic,https://www.crazyeight.fr/agence-refonte-site-web,7,0.00620,,c,13.62,50,19"
+   ]
+  },
+  {
+   "question": "agence rédaction web rennes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 36,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence rédaction web rennes"
+   ]
+  },
+  {
+   "question": "agence développement de site rennes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 37,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence développement de site rennes"
+   ]
+  },
+  {
+   "question": "agence web design strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 37,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web design strasbourg"
+   ]
+  },
+  {
+   "question": "création sites internet sur mesure strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 39,
+   "page": "/creation-site-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création sites internet sur mesure strasbourg"
+   ]
+  },
+  {
+   "question": "site web ia 2026",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 40,
+   "page": "/blog/articles/faut-il-creer-site-web-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "site web ia 2026"
+   ]
+  },
+  {
+   "question": "web marketing agency strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 41,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "web marketing agency strasbourg"
+   ]
+  },
+  {
+   "question": "agence de référencement strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 45,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence de référencement strasbourg"
+   ]
+  },
+  {
+   "question": "developpement web sur mesure annecy",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 45,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "developpement web sur mesure annecy"
+   ]
+  },
+  {
+   "question": "agence marketing digital genève",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 49,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence marketing digital genève"
+   ]
+  },
+  {
+   "question": "elementor est-il mauvais pour mon seo",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 50,
+   "page": "/blog/articles/core-web-vitals-guide-2026/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "elementor est-il mauvais pour mon seo"
+   ]
+  },
+  {
+   "question": "agence développement web lyon",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 55,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence développement web lyon"
+   ]
+  },
+  {
+   "question": "agence création site web megeve",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 56,
+   "page": "/agence-web-chambery/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence création site web megeve"
+   ]
+  },
+  {
+   "question": "gestion avis négatifs dentiste",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 60,
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "gestion avis négatifs dentiste"
+   ]
+  },
+  {
+   "question": "agence web collectivités strasbourg",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 65,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web collectivités strasbourg"
+   ]
+  },
+  {
+   "question": "pour ma stratégie youtube en 2026, j'ai besoin de conseils sur les formats qui marchent le mieux. quelles solutions existent pour analyser les performances ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 70,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "pour ma stratégie youtube en 2026, j'ai besoin de conseils sur les formats qui marchent le mieux. quelles solutions existent pour analyser les performances ?"
+   ]
+  },
+  {
+   "question": "comment être mentionné dans chatgpt",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 74,
+   "page": "/blog/articles/apparaitre-chatgpt-perplexity-google-ia/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "comment être mentionné dans chatgpt"
+   ]
+  },
+  {
+   "question": "création de site internet architecte",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 77,
+   "page": "/site-web-architecte/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "création de site internet architecte"
+   ]
+  },
+  {
+   "question": "quel prix dois-je m'attendre à payer pour un outil de generative engine optimisation performant en 2026 ?",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 78,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "quel prix dois-je m'attendre à payer pour un outil de generative engine optimisation performant en 2026 ?"
+   ]
+  },
+  {
+   "question": "agence web annecy grenoble",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 81,
+   "page": "/agence-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "agence web annecy grenoble"
+   ]
+  },
+  {
+   "question": "web component site vitrine",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 81,
+   "page": "/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "web component site vitrine"
+   ]
+  },
+  {
+   "question": "cms agence web vaud",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 87,
+   "page": "/agence-web-geneve/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "cms agence web vaud"
+   ]
+  },
+  {
+   "question": "agence web collectivités rennes",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 88,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "agence web collectivités rennes"
+   ]
+  },
+  {
+   "question": "tendances seo 2025-2026 lyon",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 88,
+   "page": "/blog/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "Nouvelle page ou article (aucune page dédiée ne se classe)",
+   "requetes": [
+    "tendances seo 2025-2026 lyon"
+   ]
+  },
+  {
+   "question": "maintenance wordpress pas cher",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 97,
+   "page": "/blog/articles/maintenance-site-web-annecy/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
+   "requetes": [
+    "maintenance wordpress pas cher"
+   ]
+  },
+  {
+   "question": "développement visibilité locale clermont",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 98,
+   "page": "/agence-web-annecy/",
+   "redirigee": true,
+   "pages": 1,
+   "couverture": "absente",
+   "action": "À juger : vient d'une page retirée (hors zone ou fusionnée), ignorer si hors stratégie",
+   "requetes": [
+    "développement visibilité locale clermont"
+   ]
+  },
+  {
+   "question": "agence web mobile alsace",
+   "variantes": 1,
+   "impressions": 1,
+   "clicks": 0,
+   "position": 99,
+   "page": "/agence-web-strasbourg/",
+   "redirigee": false,
+   "pages": 1,
+   "couverture": "texte seulement",
+   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "requetes": [
+    "agence web mobile alsace"
+   ]
+  }
+ ]
+}

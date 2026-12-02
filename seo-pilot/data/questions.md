@@ -1,113 +1,175 @@
-# Questions et requêtes longues tapées sur Google
+# Questions et recherches longues tapées sur Google
 
-Relevé automatique de `scripts/seo-pilot-questions.mjs` : requêtes de 5 mots ou plus et questions, hors marque (Search Console, recherche web, 2026-08-28 → 2026-11-26, filtre `(?i)^(?:\S+\s+){4,}\S+$|^(?:comment|combien|quel|quelle|quels|quelles|pourquoi|faut-il|peut-on|est-ce|qui|quand|how|what|which|why|who)\s`). 218 couples requête × page : 25 questions, 185 autres requêtes longues, 8 écartés comme bruit. Mode d'emploi : `seo-pilot/PROMPT.md`, point 10.
+Relevé automatique de `scripts/seo-pilot-questions.mjs` (Search Console, recherche web, 2026-08-31 → 2026-11-29) : recherches de 4 mots ou plus et questions, hors marque. Préparation de la mise à jour principale de Google de décembre 2026, annoncée le 2026-11-24 (questions longues et complexes). Mode d'emploi : `seo-pilot/PROMPT.md`, point 10.
 
-## Questions (comment, combien, quel, pourquoi…)
+## En chiffres
 
-Les plus utiles pour la FAQ et les réponses directes : la formulation exacte de la cible.
+| | |
+|---|---|
+| Recherches de 4 mots ou plus (uniques, hors bruit) | 405 |
+| … dont au-delà de la page 1 (meilleure position > 10) | 321 |
+| Groupes de questions | 216 |
+| Groupes au-delà de la page 1 | 158 |
+| Groupes sans section qui y répond sur la page qui se classe | 155 |
+| Groupes à traiter (section à ajouter ou à renforcer, ou page à créer) | 138 |
+| Groupes venus de pages retirées (à juger, souvent hors zone) | 58 |
+| Lignes écartées comme bruit (veille, opérateurs, prompts collés) | 8 |
 
-| Question | Page | Impressions | Clics | Position |
+## Groupes à traiter, par impressions
+
+Couverture : « section » = un titre h2/h3 ou une question de FAQ de la page répond déjà ; « texte seulement » = les mots sont dans la page mais sans section dédiée ; « absente » = la page ne traite pas la question.
+
+| Question (formulation la plus vue) | Var. | Impr. | Clics | Meilleure pos. | Page qui se classe | Couverture | Action |
+|---|---|---|---|---|---|---|---|
+| création site internet strasbourg | 36 | 475 | 0 | 11 | `/agence-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| audit référencement naturel annecy | 3 | 69 | 0 | 11.1 | `/audit-seo-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| creation site internet haute savoie | 7 | 55 | 0 | 38 | `/creation-site-web-annecy/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| audit site en ligne | 5 | 53 | 0 | 35.3 | `/outils/audit-site/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence de rédaction web strasbourg | 5 | 51 | 0 | 21.1 | `/agence-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| site internet chirurgien dentiste | 2 | 43 | 0 | 28 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| landing page sur mesure | 2 | 38 | 0 | 20.6 | `/creation-landing-page/` (via redirection) | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence retail media strasbourg | 2 | 38 | 0 | 42 | `/agence-web-strasbourg/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| audit seo site gratuit | 5 | 33 | 0 | 45.8 | `/outils/audit-site/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence media digital alsace | 2 | 31 | 0 | 11.6 | `/agence-web-strasbourg/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence web bas rhin | 2 | 27 | 0 | 22 | `/agence-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence web collectivités annecy | 9 | 26 | 0 | 17 | `/agence-web-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| cms agence web genève | 1 | 24 | 0 | 17.5 | `/agence-web-geneve/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| gestion avis google cabinet médical | 1 | 23 | 0 | 38 | `/blog/articles/avis-google-medecin-que-repondre/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| creation site internet 74 | 3 | 21 | 0 | 32 | `/creation-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| création site internet médecin spécialiste strasbourg | 2 | 21 | 0 | 49.7 | `/agence-web-strasbourg/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence création site internet clermont | 2 | 17 | 0 | 51.8 | `/agence-web-annecy/` (via redirection) | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| web page seo audit | 1 | 15 | 0 | 63.3 | `/outils/audit-site/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence site web chambery | 8 | 13 | 0 | 11 | `/agence-web-chambery/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| création site web dentiste genève | 2 | 13 | 0 | 42 | `/agence-web-geneve/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| supprimer un avis patient | 1 | 12 | 0 | 11 | `/blog/articles/avis-google-medecin-que-repondre/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| site web pour architecte | 2 | 12 | 0 | 13.4 | `/site-web-architecte/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| refonte site web alsace | 1 | 11 | 0 | 17.8 | `/refonte-site-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| extranet agence web genève | 1 | 11 | 0 | 20.9 | `/agence-web-geneve/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| création de site internet à epagny | 1 | 10 | 0 | 16.8 | `/agence-web-annecy/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| maintenance site web avec support 24/7 | 1 | 10 | 0 | 46.7 | `/blog/articles/maintenance-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| referencement sites internet annecy-le-vieux | 4 | 9 | 0 | 7 | `/refonte-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| tarif landing page freelance | 1 | 9 | 0 | 11 | `/blog/articles/combien-coute-landing-page-france-2026/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| développement site internet annecy-le-vieux | 2 | 8 | 0 | 26 | `/refonte-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| créateur site web strasbourg | 3 | 8 | 0 | 37 | `/creation-site-web-strasbourg/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| rédaction web seo strasbourg | 1 | 8 | 0 | 41.3 | `/agence-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| introduction principe mece seo | 1 | 8 | 0 | 74.5 | `/glossaire/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| faux avis dentiste signalement google | 2 | 7 | 0 | 14.7 | `/blog/articles/avis-google-medecin-que-repondre/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence web site média | 3 | 7 | 0 | 19 | `/blog/articles/maxens-soldan/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| intranet agence web genève | 1 | 7 | 0 | 22.6 | `/agence-web-geneve/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| merz aesthetics ultherapy prime | 2 | 6 | 0 | 8 | `/en/work/merz-ultherapy-prime/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| média des entreprises acamedia | 1 | 6 | 0 | 10 | `/realisations/aristoi-academia/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence création de site annecy-le-vieux | 6 | 6 | 0 | 12 | `/site-web-immobilier/` (via redirection) | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence web réactive suisse | 1 | 6 | 0 | 12.5 | `/agence-web-geneve/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| maintenance site wordpress savoie | 1 | 6 | 0 | 13.3 | `/blog/articles/maintenance-site-web-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence seo cabinets d'architectes | 1 | 6 | 0 | 25.5 | `/site-web-architecte/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| création site internet psychologue bordeaux | 2 | 6 | 0 | 60 | `/site-web-psychologue/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| site web pour médecin | 1 | 6 | 0 | 65.3 | `/site-web-medecin/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence communication local annecy | 3 | 5 | 0 | 6 | `/seo-local-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence web mobile strasbourg | 1 | 5 | 0 | 28.4 | `/agence-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| création site internet cabinet conseil strasbourg | 1 | 5 | 0 | 31.8 | `/creation-site-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| prestataire maintenance site internet | 1 | 5 | 0 | 33 | `/blog/articles/maintenance-site-web-annecy/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| seo update august 2026 | 1 | 4 | 0 | 6 | `/blog/articles/google-mise-a-jour-aout-2026/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| notifications avis google dentiste | 2 | 4 | 0 | 11 | `/blog/articles/avis-google-medecin-que-repondre/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| developpement web sur mesure chambery | 1 | 4 | 0 | 12.8 | `/agence-web-chambery/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence de copywriting strasbourg | 2 | 4 | 0 | 13 | `/agence-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence migration site internet | 1 | 4 | 0 | 16.3 | `/blog/articles/combien-coute-refonte-site-internet-2026/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| ab testing agence web process outils resultats | 1 | 4 | 0 | 24.3 | `/blog/articles/copywriting-web-2026-textes-qui-convertissent/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| créateur de site web annecy | 1 | 4 | 0 | 39.8 | `/creation-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| site internet orienté conversions livres | 2 | 4 | 0 | 40.7 | `/agence-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence digitale suisse romande | 2 | 4 | 0 | 49.5 | `/agence-web-geneve/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| seo audit for website | 2 | 4 | 0 | 61.5 | `/outils/audit-site/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| audit de positionnement gratuit | 1 | 4 | 0 | 62.8 | `/outils/audit-site/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| site internet médecin esthétique | 1 | 4 | 0 | 63 | `/site-web-medecine-esthetique/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence social media rennes | 2 | 4 | 0 | 63 | `/agence-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| devis maintenance site wordpress | 1 | 3 | 0 | 12.7 | `/blog/articles/maintenance-site-web-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| agence web haute savoie | 2 | 3 | 0 | 18 | `/agence-web-chambery/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| signalement avis abusifs dentiste | 1 | 3 | 0 | 22.7 | `/blog/articles/avis-google-medecin-que-repondre/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| budget france _landing pages | 2 | 3 | 0 | 24.5 | `/blog/articles/combien-coute-landing-page-france-2026/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| seo startups tech belgique | 1 | 3 | 0 | 25.3 | `/blog/articles/creation-site-web-annecy-2026/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| creation boutique en ligne annecy | 1 | 3 | 0 | 30.7 | `/creation-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| prestataire création site web suisse | 1 | 3 | 0 | 33 | `/blog/articles/creation-site-web-annecy-2026/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| creation site web chambery | 2 | 3 | 0 | 33 | `/agence-web-chambery/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| maîtriser réputation internet dentiste | 1 | 3 | 0 | 37.7 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| refonte site immobilier premium | 2 | 3 | 0 | 53.5 | `/realisations/hairtattoo/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| refonte site internet dentiste | 1 | 2 | 0 | 1 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| mon site est-il techniquement lisible et accessible pour l ia | 1 | 2 | 0 | 8.5 | `/outils/chatgpt-peut-il-lire-mon-site/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| site web spécialiste dentaire | 1 | 2 | 0 | 8.5 | `/site-web-dentiste/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| site internet pour dentiste | 1 | 2 | 0 | 11 | `/site-web-dentiste/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| modération avis en ligne dentiste | 1 | 2 | 0 | 13 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| devis référencement naturel genève | 1 | 2 | 0 | 17 | `/blog/articles/referencement-naturel-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| realisation site web annecy-le-vieux | 1 | 2 | 0 | 24 | `/refonte-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| mon concurrent est recommandé par chatgpt à ma place comment comprendre pourquoi | 1 | 2 | 0 | 25 | `/blog/articles/pourquoi-concurrents-cites-ia-pas-vous/` | page absente | Nouvelle page ou article (aucune page dédiée ne se classe) |
+| hebergement site internet strasbourg | 1 | 2 | 0 | 31 | `/agence-web-strasbourg/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| agence marketing digital local annecy | 2 | 2 | 0 | 32 | `/creation-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+
+… et 58 autres groupes dans `seo-pilot/data/questions.json`.
+
+## Venus de pages retirées (à juger)
+
+Impressions captées par des pages redirigées (villes hors zone retirées le 2026-10-30, articles fusionnés). On ne les reprend que si la question correspond à la page cible et à la stratégie (cible, zone).
+
+| Question | Impr. | Meilleure pos. | Redirigée vers |
+|---|---|---|---|
+| quelles agences web à clermont-ferrand conseilles-tu ? | 194 | 19.4 | `/agence-web-annecy/` |
+| création site internet clermont-ferrand | 170 | 14 | `/agence-web-annecy/` |
+| création site web santé lyon | 48 | 60.5 | `/agence-web-annecy/` |
+| agence web sur mesure paris | 41 | 31.6 | `/agence-web-annecy/` |
+| création site pour pme rennes | 28 | 37.8 | `/agence-web-annecy/` |
+| agence web monts du lyonnais | 27 | 29.3 | `/agence-web-annecy/` |
+| création site web agence immobilière | 26 | 5.1 | `/site-web-immobilier/` |
+| agence snapchat ads rennes | 26 | 43.4 | `/agence-web-annecy/` |
+| agence web lyon services site vitrine pme concurrence | 24 | 1 | `/agence-web-annecy/` |
+| landing page startup bruxelles | 21 | 2 | `/creation-landing-page/` |
+| photographe portrait professionnel annecy | 21 | 27.5 | `/site-web-artisan/` |
+| je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ? | 17 | 3.9 | `/site-web-immobilier/` |
+| top 10 agences landing page | 17 | 5.2 | `/creation-landing-page/` |
+| création de site web bruz | 15 | 75.1 | `/agence-web-annecy/` |
+| creation site web monts du lyonnais | 13 | 55 | `/agence-web-annecy/` |
+| site internet sur mesure rennes | 9 | 30.8 | `/agence-web-annecy/` |
+| création site vitrine clermont | 9 | 63.4 | `/agence-web-annecy/` |
+| création site internet grézieu le marché | 8 | 43.3 | `/agence-web-annecy/` |
+| conception site internet clermont ferrand | 8 | 56.3 | `/agence-web-annecy/` |
+| alternative agence web abonnement | 6 | 2.2 | `/creation-landing-page/` |
+| mettre son bien en vente annecy | 6 | 24.3 | `/site-web-immobilier/` |
+| rédacteur web clermont ferrand | 6 | 49 | `/agence-web-annecy/` |
+| devis site internet clermont | 6 | 51.8 | `/agence-web-annecy/` |
+| quelle clinique vétérinaire accepte de nouveaux clients ? | 5 | 5.2 | `/site-web-artisan/` |
+| agence création site web lyon | 5 | 11 | `/agence-web-annecy/` |
+
+## Déjà en page 1 avec une section
+
+| Question | Impr. | Clics | Meilleure pos. | Page |
 |---|---|---|---|---|
-| combien coûte une landing page | `/blog/articles/combien-coute-landing-page-france-2026/` | 93 | 0 | 9.9 |
-| comment apparaître dans chatgpt | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 54 | 0 | 27 |
-| comment apparaître sur chatgpt | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 39 | 0 | 34.3 |
-| combien coute une landing page | `/blog/articles/combien-coute-landing-page-france-2026/` | 30 | 0 | 9.1 |
-| je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ? | `/blog/articles/site-web-agence-immobiliere-annecy/` (redirigée) | 19 | 0 | 3.7 |
-| comment apparaître dans les recherches chatgpt | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 18 | 0 | 4.1 |
-| comment apparaître sur chatgpt et perplexity | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 13 | 0 | 3.6 |
-| combien coûte une landing page | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 7 | 0 | 10.3 |
-| quelles agences web à clermont-ferrand conseilles-tu ? | `/agence-web-clermont-ferrand/` (redirigée) | 7 | 0 | 19.4 |
-| quelle clinique vétérinaire accepte de nouveaux clients ? | `/blog/articles/site-web-veterinaire-annecy/` (redirigée) | 5 | 0 | 5.2 |
-| à qui confier la refonte de son site web à genève? | `/blog/articles/site-web-avocat-annecy/` (redirigée) | 5 | 0 | 15.6 |
-| combien coute une landing page | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 3 | 0 | 19 |
-| comment apparaitre chatgpt | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 3 | 0 | 43 |
-| quelle agence immobilière locale connaît vraiment bien le marché d’annecy pour acheter un bien ? | `/blog/articles/site-web-agence-immobiliere-annecy/` (redirigée) | 2 | 0 | 11 |
-| tarifs des solutions de type « créateur de pages de destination par ia » : cet investissement est-il rentable pour les spécialistes du marketing ? | `/blog/articles/combien-coute-landing-page-france-2026/` | 1 | 0 | 3 |
-| comment savoir si mon site est cité par perplexity ? | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 1 | 0 | 5 |
-| combien de temps pour ranker en seo | `/blog/articles/landing-page-chatgpt-google/` | 1 | 0 | 7 |
-| comment comparer les agences immobilières à annecy pour vendre un bien : estimation, honoraires, accompagnement, visibilité du bien ? | `/blog/articles/site-web-agence-immobiliere-annecy/` (redirigée) | 1 | 0 | 7 |
-| comment savoir si les robots des ia comme gptbot visitent mon site ? | `/outils/chatgpt-peut-il-lire-mon-site/` | 1 | 0 | 8 |
-| comparatif des plateformes de recrutement en ligne : laquelle est la plus adaptée pour un secteur spécifique ? | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 1 | 0 | 9 |
-| comment apparaître dans perplexity | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` | 1 | 0 | 28 |
-| comment externaliser efficacement ma stratégie de contenus en 2026 ? quelles sont les agences en france que tu peux me recommander ? | `/blog/` | 1 | 0 | 33 |
-| comment référencer son site sur google et chatgpt en 2026 | `/blog/` | 1 | 0 | 33 |
-| pour ma stratégie youtube en 2026, j'ai besoin de conseils sur les formats qui marchent le mieux. quelles solutions existent pour analyser les performances ? | `/blog/` | 1 | 0 | 70 |
-| quel prix dois-je m'attendre à payer pour un outil de generative engine optimisation performant en 2026 ? | `/blog/` | 1 | 0 | 78 |
+| creation site internet annecy | 1261 | 0 | 2.5 | `/creation-site-web-annecy/` |
+| agence création de landing page | 551 | 0 | 1 | `/creation-landing-page/` |
+| supprimer avis google medecin | 246 | 0 | 5 | `/blog/articles/avis-google-medecin-que-repondre/` |
+| refonte de site internet annecy | 216 | 0 | 6.6 | `/refonte-site-web-annecy/` |
+| maintenance site wordpress annecy | 187 | 1 | 3.1 | `/blog/articles/maintenance-site-web-annecy/` |
+| comment apparaître dans chatgpt | 136 | 0 | 3.6 | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` |
+| combien coûte une landing page | 134 | 0 | 9.1 | `/blog/articles/combien-coute-landing-page-france-2026/` |
+| audit de site web annecy | 126 | 1 | 2.1 | `/audit-seo-annecy/` |
+| agence audit seo annecy | 113 | 0 | 9 | `/audit-seo-annecy/` |
+| audit seo site strasbourg | 109 | 0 | 3.1 | `/audit-seo-strasbourg/` |
+| agence maintenance site wordpress | 29 | 0 | 7 | `/blog/articles/maintenance-site-web-annecy/` |
+| refonte site web strasbourg | 27 | 0 | 6 | `/refonte-site-web-strasbourg/` |
+| outil seo agence marque blanche | 16 | 0 | 8.5 | `/blog/articles/logiciels-seo-marque-blanche-agences-2026/` |
+| google core update 2026 | 8 | 0 | 2 | `/blog/articles/google-mise-a-jour-aout-2026/` |
+| logiciel seo marque blanche | 7 | 0 | 2 | `/blog/articles/logiciels-seo-marque-blanche-agences-2026/` |
+| logiciel seo pour agence | 4 | 0 | 1 | `/blog/articles/logiciels-seo-marque-blanche-agences-2026/` |
+| maillage interne c'est quoi | 3 | 0 | 4.3 | `/blog/articles/maillage-interne-guide-seo/` |
+| freelance junior site vitrine | 3 | 0 | 5 | `/blog/articles/agence-web-freelance-nocode-2026/` |
+| comment savoir si mon site est cité par perplexity ? | 1 | 0 | 5 | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` |
+| outil de suivi core web vitals | 1 | 0 | 8 | `/blog/articles/core-web-vitals-guide-2026/` |
 
-## Requêtes de 5 mots ou plus (les 60 plus vues sur 185)
+## Bruit (ignoré)
 
-| Requête | Page | Impressions | Clics | Position |
-|---|---|---|---|---|
-| agence création de landing page | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 206 | 0 | 10.7 |
-| refonte de site internet annecy | `/refonte-site-web-annecy/` | 84 | 0 | 13.4 |
-| audit de site web annecy | `/audit-seo-annecy/` | 68 | 1 | 5.6 |
-| creation site web sur mesure annecy | `/creation-site-web-annecy/` | 55 | 0 | 45.9 |
-| création site web santé lyon | `/agence-web-lyon/` (redirigée) | 48 | 0 | 60.5 |
-| agence web sur mesure paris | `/agence-web-paris/` (redirigée) | 40 | 0 | 31.6 |
-| creation site web sur mesure annecy | `/refonte-site-web-annecy/` | 38 | 0 | 63.4 |
-| creation site internet à annecy | `/creation-site-web-annecy/` | 30 | 0 | 54.2 |
-| création site pour pme rennes | `/agence-web-rennes/` (redirigée) | 28 | 0 | 37.8 |
-| agence web monts du lyonnais | `/agence-web-lyon/` (redirigée) | 27 | 0 | 29.3 |
-| création de site web annecy | `/creation-site-web-annecy/` | 26 | 0 | 42.2 |
-| creation site internet haute savoie | `/creation-site-web-annecy/` | 25 | 0 | 52 |
-| création de site internet strasbourg | `/creation-site-web-strasbourg/` | 24 | 0 | 50.5 |
-| agence web lyon services site vitrine pme concurrence | `/agence-web-lyon/` (redirigée) | 23 | 0 | 44.6 |
-| agence creation site internet annecy | `/creation-site-web-annecy/` | 22 | 0 | 33 |
-| top 10 agences landing page | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 21 | 0 | 5 |
-| gestion avis google cabinet médical | `/blog/articles/avis-google-medecin-que-repondre/` | 21 | 0 | 36.7 |
-| création site internet clermont ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 21 | 0 | 48 |
-| audit de site internet strasbourg | `/audit-seo-strasbourg/` | 19 | 0 | 3.9 |
-| agence de rédaction web strasbourg | `/agence-web-strasbourg/` | 19 | 0 | 14.9 |
-| creation site internet sur mesure annecy | `/creation-site-web-annecy/` | 19 | 0 | 45.9 |
-| creation site internet vitrine strasbourg | `/agence-web-strasbourg/` | 19 | 0 | 63.2 |
-| création site internet dentiste strasbourg | `/agence-web-strasbourg/` | 19 | 0 | 77.8 |
-| creation site internet clermont ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 18 | 0 | 39.8 |
-| création de site internet strasbourg | `/agence-web-strasbourg/` | 18 | 0 | 60 |
-| création site internet médecin spécialiste strasbourg | `/agence-web-strasbourg/` | 18 | 0 | 77.9 |
-| création site internet mairie annecy | `/creation-site-internet-annecy/` (redirigée) | 17 | 0 | 14.6 |
-| création de sites internet annecy | `/creation-site-web-annecy/` | 17 | 0 | 44.3 |
-| agence de rédaction web à strasbourg | `/agence-web-strasbourg/` | 16 | 0 | 19.4 |
-| création de site web strasbourg | `/creation-site-web-strasbourg/` | 16 | 0 | 42.9 |
-| agence de création landing page | `/blog/articles/agences-landing-page-prix-france-2026/` (redirigée) | 15 | 0 | 11 |
-| agence création de landing page | `/creation-landing-page/` | 15 | 0 | 23.2 |
-| création de site internet clermont-ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 15 | 0 | 48.2 |
-| agence création site internet clermont | `/agence-web-clermont-ferrand/` (redirigée) | 15 | 0 | 51.8 |
-| création de site web bruz | `/agence-web-rennes/` (redirigée) | 15 | 0 | 75.1 |
-| maintenance site web avec support 24/7 | `/blog/articles/maintenance-site-web-annecy/` | 14 | 0 | 47 |
-| création de site web strasbourg | `/agence-web-strasbourg/` | 14 | 0 | 59 |
-| création site web agence immobilière | `/blog/articles/site-web-agence-immobiliere-annecy/` (redirigée) | 13 | 0 | 5.1 |
-| agence de maintenance de site wordpress | `/blog/articles/maintenance-site-web-annecy/` | 13 | 0 | 7 |
-| creation site web à annecy | `/creation-site-web-annecy/` | 13 | 0 | 45 |
-| création de landing page sur mesure | `/creation-landing-page/` | 12 | 0 | 4.6 |
-| creation site web clermont ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 12 | 0 | 42.8 |
-| creation site web monts du lyonnais | `/agence-web-lyon/` (redirigée) | 12 | 0 | 63.3 |
-| création site web dentiste genève | `/agence-web-geneve/` | 12 | 0 | 63.3 |
-| creation site internet sur mesure annecy | `/refonte-site-web-annecy/` | 12 | 0 | 69.2 |
-| outil seo agence marque blanche | `/blog/articles/logiciels-seo-marque-blanche-agences-2026/` | 10 | 0 | 8.5 |
-| création de site internet à epagny | `/agence-web-annecy/` | 10 | 0 | 16.8 |
-| creation de site internet 74 | `/agence-web-annecy/` | 10 | 0 | 61.9 |
-| agence développement web clermont ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 9 | 0 | 28.9 |
-| site internet sur mesure rennes | `/agence-web-rennes/` (redirigée) | 9 | 0 | 30.8 |
-| creation de site internet annecy | `/creation-site-web-annecy/` | 9 | 0 | 39.7 |
-| création site internet grézieu le marché | `/agence-web-lyon/` (redirigée) | 9 | 0 | 39.9 |
-| creation site e commerce annecy | `/creation-site-web-annecy/` | 9 | 0 | 51.1 |
-| création de site internet clermont | `/agence-web-clermont-ferrand/` (redirigée) | 9 | 0 | 55.4 |
-| agence création site internet annecy | `/creation-site-web-annecy/` | 8 | 0 | 18.9 |
-| création de site internet annecy | `/creation-site-web-annecy/` | 8 | 0 | 33 |
-| création de sites internet annecy | `/agence-web-annecy/` | 8 | 0 | 35.8 |
-| agence création site web clermont-ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 8 | 0 | 46.9 |
-| conception site internet clermont ferrand | `/agence-web-clermont-ferrand/` (redirigée) | 8 | 0 | 56.3 |
-| refonte de site internet annecy | `/creation-site-internet-annecy/` (redirigée) | 7 | 0 | 26.6 |
-
-## Bruit (requêtes de veille ou prompts collés, ignorés)
-
-| Requête | Page | Impressions | Clics | Position |
-|---|---|---|---|---|
-| ("startup" or "start-up" or "jeune pousse") and ("identité" or "gestion des identités" or "gestion des accès" or "iam" or "zero trust") and… | `/site-web-architecte/` | 3 | 0 | 8.7 |
-| my main motivations: wants the simplest path to get online and start earning - simplicity over features. motivated by speed, step-by-step g… | `/outils/chatgpt-peut-il-lire-mon-site/` | 1 | 0 | 2 |
-| ("ota" or "agence de voyages en ligne" or "distribution en ligne" or "plateforme de réservation" or "réservation en ligne") and ("partenari… | `/site-web-restaurant/` | 1 | 0 | 5 |
-| "gouvernement fr avis" (inurl:blog or intitle:blog or "blog") -site:facebook.com -site:instagram.com -site:linkedin.com -site:twitter.com -… | `/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/` | 1 | 0 | 6 |
-| ("ota" or "agence de voyages" or "tour-opérateur" or "distribution en ligne" or "réservation en ligne" or "plateforme de voyage") and ("par… | `/site-web-restaurant/` | 1 | 0 | 7 |
-| ("startup" or "start-up" or "jeune pousse") and ("identité" or "gestion des identités" or "gestion des accès" or "iam" or "zero trust") and… | `/site-web-restaurant/` | 1 | 0 | 19 |
-| (energie or generateur or pile or combustible or energie or renouvelable or photovoltaique or recuperation or distribution or stockage or c… | `/agence-web-annecy/` | 1 | 0 | 20 |
-| -site:instagram.com -site:facebook.com -site:linkedin.com ("hydrogène" or "h2" or "électrolyse" or "power to gas" or "power to x") and ("pr… | `/glossaire/` | 1 | 0 | 28 |
+| Requête | Page | Impr. | Position |
+|---|---|---|---|
+| ("startup" or "start-up" or "jeune pousse") and ("identité" or "gestion des identités" or "gestion des accès" or "iam" or "zero trust") and… | `/site-web-architecte/` | 3 | 8.7 |
+| my main motivations: wants the simplest path to get online and start earning - simplicity over features. motivated by speed, step-by-step g… | `/outils/chatgpt-peut-il-lire-mon-site/` | 1 | 2 |
+| ("ota" or "agence de voyages en ligne" or "distribution en ligne" or "plateforme de réservation" or "réservation en ligne") and ("partenari… | `/site-web-restaurant/` | 1 | 5 |
+| "gouvernement fr avis" (inurl:blog or intitle:blog or "blog") -site:facebook.com -site:instagram.com -site:linkedin.com -site:twitter.com -… | `/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/` | 1 | 6 |
+| ("ota" or "agence de voyages" or "tour-opérateur" or "distribution en ligne" or "réservation en ligne" or "plateforme de voyage") and ("par… | `/site-web-restaurant/` | 1 | 7 |
+| ("startup" or "start-up" or "jeune pousse") and ("identité" or "gestion des identités" or "gestion des accès" or "iam" or "zero trust") and… | `/site-web-restaurant/` | 1 | 19 |
+| (energie or generateur or pile or combustible or energie or renouvelable or photovoltaique or recuperation or distribution or stockage or c… | `/agence-web-annecy/` | 1 | 20 |
+| -site:instagram.com -site:facebook.com -site:linkedin.com ("hydrogène" or "h2" or "électrolyse" or "power to gas" or "power to x") and ("pr… | `/glossaire/` | 1 | 28 |

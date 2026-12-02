@@ -50,7 +50,7 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: node scripts/seo-pilot-data.mjs
 
-      # Les questions longues (8 mots ou plus) tapées sur Google, sur 3 mois : méthode de Maxens du 2026-11-17.
+      # Questions longues (4 mots ou plus) sur 90 jours, regroupées par question avec la page qui y répond : mise à jour de décembre 2026 (décision de Maxens du 2026-12-02).
       - name: Questions longues Search Console
         continue-on-error: true
         env:

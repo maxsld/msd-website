@@ -369,12 +369,12 @@
     },
     {
       "source": "/blog/articles/top-5-agences-landing-page-france-2025.html",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {
       "source": "/blog/articles/top-5-agences-landing-page-france-2025",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {
@@ -1714,7 +1714,7 @@
     },
     {
       "source": "/blog/articles/agences-landing-page-prix-france-2026",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {
@@ -1734,7 +1734,7 @@
     },
     {
       "source": "/blog/articles/top-5-agences-landing-page-france-2026",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {
@@ -2059,7 +2059,7 @@
     },
     {
       "source": "/blog/articles/top-5-agences-landing-page-france-2026/",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {
@@ -2069,7 +2069,7 @@
     },
     {
       "source": "/blog/articles/agences-landing-page-prix-france-2026/",
-      "destination": "/creation-landing-page/",
+      "destination": "/blog/articles/meilleures-agences-landing-page/",
       "permanent": true
     },
     {

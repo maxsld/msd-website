@@ -2,6 +2,10 @@
 
 Ce qui a été fait sur le projet, du plus récent au plus ancien. Une rubrique par jour (`## AAAA-MM-JJ`), une ligne par changement notable, écrite pour être comprise sans ouvrir le code.
 
+## 2026-12-03
+
+- Équipe SEO passée sur Fable : routines « Agence SEO hebdomadaire » et « Panel de visiteurs simulés » de Fable 5.1 à Fable 5.2 (réglage sur claude.ai), et `model: fable` pour 7 agents de `.claude/agents/` (analyste-data, analyste-concurrence, specialiste-ia, specialiste-conversion, redacteur-integrateur, responsable-editorial, relecteur-qualite). Technicien, auditeur-accessibilite et visiteur-panel restent sur Sonnet.
+
 ## 2026-12-02
 
 - Mise en place du dossier `docs/` (index, journal, décisions d'architecture, passations).

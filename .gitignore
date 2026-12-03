@@ -42,3 +42,7 @@ npm-debug.log*
 # Skills installés localement (npx skills add)
 /.agents/
 /skills-lock.json
+
+# Documentation interne (jamais sur GitHub)
+/docs/
+/CLAUDE.md

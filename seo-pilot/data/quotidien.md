@@ -1,28 +1,29 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-03 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-11-30 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-04 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-01 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
 ## Alertes des 7 derniers jours complets
 
-- **bruit** · 2026-11-24 : 200 impressions contre 289 d'habitude (-31 %), 4 clic(s), position 21.7. 97 % de l'écart vient de pages au-delà de la position 30.
-  - /agence-web-clermont-ferrand/ : 34 → 0 impressions
-  - /agence-web-strasbourg/ : 30 → 4 impressions, position 51 → 52
-  - /outils/audit-site/ : 40 → 14 impressions, position 56 → 37
-  - /creation-site-web-annecy/ : 23 → 9 impressions, position 46 → 52
 - **bruit** · 2026-11-25 : 184 impressions contre 276 d'habitude (-33 %), 2 clic(s), position 25.8. 85 % de l'écart vient de pages au-delà de la position 30.
   - /outils/audit-site/ : 40 → 6 impressions, position 44 → 27
   - /agence-web-clermont-ferrand/ : 29 → 0 impressions
   - /agence-web-strasbourg/ : 28 → 2 impressions, position 52 → 45
   - /creation-site-web-annecy/ : 23 → 12 impressions, position 46 → 49
+- **info** · 2026-12-01 : 293 impressions contre 214 d'habitude (+37 %), 0 clic(s), position 34.2. Hausse.
+  - /creation-site-web-annecy/ : 13 → 54 impressions, position 54 → 68
+  - /creation-site-web-strasbourg/ : 11 → 23 impressions, position 45 → 39
+  - /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ : 3 → 13 impressions, position 38 → 22
+  - /site-web-psychologue/ : 0 → 7 impressions, position 62 → 52
 
 ## Jour par jour (28 jours)
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
-| 2026-12-02 (provisoire) | 266 | 1 | 33.4 | 196 | 69 | 131 |
-| 2026-12-01 (provisoire) | 293 | 0 | 34.2 | 219 | 69 | 142 |
+| 2026-12-03 (provisoire) | 241 | 1 | 32.4 | 193 | 45 | 110 |
+| 2026-12-02 (provisoire) | 303 | 1 | 32.8 | 226 | 75 | 141 |
+| 2026-12-01 | 293 | 0 | 34.2 | 219 | 69 | 142 |
 | 2026-11-30 | 224 | 3 | 28.9 | 170 | 52 | 95 |
 | 2026-11-29 | 189 | 1 | 27.1 | 143 | 46 | 51 |
 | 2026-11-28 | 185 | 1 | 28.2 | 135 | 46 | 70 |
@@ -48,4 +49,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-08 | 270 | 0 | 35.9 | 209 | 61 | 149 |
 | 2026-11-07 | 212 | 2 | 27.9 | 165 | 47 | 114 |
 | 2026-11-06 | 206 | 6 | 23.1 | 150 | 55 | 74 |
-| 2026-11-05 | 222 | 6 | 21.0 | 158 | 64 | 71 |

@@ -2174,8 +2174,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // Libellés en anglais sur les pages /en/
   var isEn = document.documentElement.lang === "en";
   var CAL_TXT = isEn
-    ? { dialog: "Book a call", close: "Close", button: "Book a call" }
-    : { dialog: "Prendre rendez-vous", close: "Fermer", button: "Planifiez un appel" };
+    ? { dialog: "Book a video call", close: "Close", button: "Book a video call" }
+    : { dialog: "Prendre rendez-vous", close: "Fermer", button: "Planifiez une visio" };
 
   // Overlay + modal
   var overlay = document.createElement("div");

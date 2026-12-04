@@ -101,7 +101,7 @@ Le délai est indicatif : première version en 7 jours, version finale en 21 jou
 En 2026, une landing page ou un site performant n'est plus un luxe : c'est le levier le plus rentable pour transformer du trafic en chiffre d'affaires. MSD Media accompagne les entreprises qui veulent une stratégie web sur-mesure, orientée conversion et résultats vérifiables.
 
 Découvrir MSD Media : [msd-media.com](https://msd-media.com)
-Réserver un appel : [msd-media.com/reserver-un-appel](https://msd-media.com/reserver-un-appel/)
+Réserver une visio : [msd-media.com/reserver-un-appel](https://msd-media.com/reserver-un-appel/)
 
 ---
 

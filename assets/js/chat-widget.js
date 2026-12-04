@@ -5,15 +5,15 @@
   const EN = (document.documentElement.lang || '').toLowerCase().startsWith('en');
   const T = EN ? {
     suggestions: ['What do you do exactly?', 'How much does a website cost?', 'Do you work with doctors?', 'How long does it take?', 'How do I show up on ChatGPT?'],
-    book: 'Book a call', close: 'Close the assistant', hello: 'Hello 👋',
+    book: 'Book a video call', close: 'Close the assistant', hello: 'Hello 👋',
     intro: "I'm the MSD Media assistant. A question about a website, a landing page, pricing or timing? Ask away.",
     label: 'Your question', placeholder: 'Type your question…', send: 'Send',
     legal: 'AI-generated answers, check with us before any decision.', legalShort: 'AI-generated answers.',
     ask: 'Ask MSD Media a question…', fab: 'Any question?',
-    error: `I can't answer right now. [Book a call](${BOOKING}) with Maxens, he'll answer you directly.`,
+    error: `I can't answer right now. [Book a video call](${BOOKING}) with Maxens, he'll answer you directly.`,
   } : {
     suggestions: ['Vous faites quoi exactement ?', 'Combien coûte un site ?', 'Vous travaillez avec les médecins ?', 'En combien de temps ?', 'Comment apparaître sur ChatGPT ?'],
-    book: 'Réserver un appel', close: "Fermer l'assistant", hello: 'Bonjour 👋',
+    book: 'Réserver une visio', close: "Fermer l'assistant", hello: 'Bonjour 👋',
     intro: "Je suis l'assistant de MSD Media. Une question sur un site, une landing page, les tarifs ou les délais ? Je vous réponds.",
     label: 'Votre question', placeholder: 'Écrivez votre question…', send: 'Envoyer',
     legal: 'Réponses générées par IA, à vérifier avec nous avant toute décision.', legalShort: 'Réponses générées par IA.',

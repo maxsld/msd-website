@@ -37,10 +37,9 @@ Relevé automatique de `scripts/check-verite.py`, à comparer au registre `seo-p
 - `/faq-seo/` : « +30 clients accompagnés en France, Suisse et Belgique. »
 - `llms.txt` : « - +30 clients accompagnés »
 
-### Systématiquement (7)
+### Systématiquement (6)
 - `/a-propos/` : « Pas de chef de projet intermédiaire ni de ticket qui traîne : les clients citent systématiquement la fluidité des échanges et le respect des délais annoncés. »
 - `/terms/cgv.html` : « Elles sont systématiquement adressées ou remises à chaque client préalablement à la conclusion du contrat, avec le devis correspondant. »
-- `/plan-du-site/` : « 10 Erreurs à Éviter en Créant Son Site à Annecy Les dix erreurs qui reviennent systématiquement dans les projets de site web, ce qu'elles coûtent vraiment et comment les… »
 - `/blog/articles/maillage-interne-guide-seo/` : « text":"Pas systématiquement. »
 - `/blog/articles/maillage-interne-guide-seo/` : « Pas systématiquement. »
 - `/blog/articles/google-business-profile-annecy-2026/` : « Ne pas y figurer revient à être invisible pour une grande partie de la clientèle potentielle, surtout à Annecy où 2M+ de visiteurs par an cherchent systématiquement en l… »

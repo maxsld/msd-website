@@ -174,7 +174,7 @@ Avant de signer, posez ces questions :
 
 Le détail des formules est sur notre page tarifs. Les délais sont indicatifs et courent à compter de la réception de vos éléments. Pour démarrer sans budget, notre [template de landing page gratuit](https://msd-media.com/template-landing-page/) reprend la structure que nous utilisons en agence.
 
-[Réserver un appel pour discuter de votre projet](https://msd-media.com/reserver-un-appel/)
+[Réserver une visio pour discuter de votre projet](https://msd-media.com/reserver-un-appel/)
 
 ---
 

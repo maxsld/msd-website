@@ -556,3 +556,19 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading); font-w
   .blog-article-content .blog-service-cta__primary { justify-content: center; }
   .blog-article-content .blog-service-cta__secondary { text-align: center; }
 }
+
+/* Boutons de réservation : logo Google Meet devant « Réserver une visio » (2026-12-04, demande de Maxens).
+   En CSS et non dans le HTML : la traduction FR/EN réécrit le contenu des boutons (innerHTML). */
+:is(.contact-button, .btn, .hero__btn, .pricing-card__cta):is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+}
+:is(.contact-button, .btn, .hero__btn, .pricing-card__cta):is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"])::before {
+  content: "";
+  flex: none;
+  width: 1.15em;
+  height: .95em;
+  background: url("/assets/img/google-meet.svg") center / contain no-repeat;
+}

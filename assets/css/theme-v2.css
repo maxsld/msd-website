@@ -572,3 +572,12 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading); font-w
   height: .95em;
   background: url("/assets/img/google-meet.svg") center / contain no-repeat;
 }
+
+/* Bouton « Réserver une visio » de l'en-tête en gris (2026-12-04, demande de Maxens) : le logo Meet garde ses couleurs. */
+.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]):not(.msd-chat__book) {
+  color: #0f0f0f;
+  background: #ececec;
+}
+.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]):not(.msd-chat__book):hover {
+  background: #e0e0e0;
+}

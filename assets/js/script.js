@@ -90,6 +90,7 @@
   const GA4_FORWARDED = new Set([
     "cta_click",
     "booking_intent",
+    "booking_step",
     "booking_completed",
     "form_submit_attempt",
     "lead_submit_attempt",
@@ -560,9 +561,20 @@
     true
   );
 
+  // Une réservation faite dans une fenêtre Cal.com envoie un message, puis Cal.com redirige vers
+  // /confirmation-reservation-appel/ : on note l'heure du premier signal pour ne pas la compter deux fois.
+  const BOOKED_KEY = "msd_booking_tracked_at";
   const emitBookingCompleted = (source) => {
     if (bookingCompletedTracked) return;
     bookingCompletedTracked = true;
+    let recent = false;
+    try {
+      const at = Number(sessionStorage.getItem(BOOKED_KEY) || 0);
+      recent = source === "confirmation_page" && Date.now() - at < 30 * 60 * 1000;
+      if (source === "confirmation_page") sessionStorage.removeItem(BOOKED_KEY);
+      else sessionStorage.setItem(BOOKED_KEY, String(Date.now()));
+    } catch (_) {}
+    if (recent) return;
     pushTrack("booking_completed", { provider: "cal", source });
   };
 
@@ -2194,8 +2206,7 @@ document.addEventListener("DOMContentLoaded", () => {
   btn.type = "button";
   btn.setAttribute("aria-label", CAL_TXT.button);
   btn.innerHTML =
-    '<span class="cal-float-btn__label">' + CAL_TXT.button + '</span>' +
-    '<span class="cal-float-btn__notif" aria-hidden="true">1</span>';
+    '<span class="cal-float-btn__label">' + CAL_TXT.button + '</span>';
   document.body.appendChild(btn);
 
   function openModal() {

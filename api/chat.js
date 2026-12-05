@@ -2,6 +2,9 @@
 // Assistant du site : reçoit la conversation, répond via l'API Groq (offre gratuite, compatible OpenAI)
 // en s'appuyant uniquement sur la base de connaissances de api/_chat-knowledge.js.
 // Variables Vercel : GROQ_API_KEY (obligatoire), GROQ_MODEL (facultatif).
+// Journal des questions : seulement pour les visiteurs qui ont accepté les cookies (le widget envoie log: true).
+// Chaque échange part vers le dashboard (CHAT_LOG_URL, ex. https://<dashboard>/api/chat-questions) avec
+// CHAT_LOG_SECRET ; sans ces deux variables, rien n'est enregistré. Ni nom, ni e-mail, ni adresse IP.
 
 import { SYSTEM_PROMPT, BOOKING_HINT, PRICE_HINT } from './_chat-knowledge.js';
 
@@ -62,6 +65,32 @@ async function availableModels() {
   return available;
 }
 
+// Envoie la question et la réponse au dashboard. Attendu (1,5 s au plus) : une fonction serverless
+// peut s'arrêter dès la réponse envoyée. Un échec ne bloque jamais la réponse au visiteur.
+async function logExchange(body, history, reply) {
+  if (body?.log !== true || !process.env.CHAT_LOG_URL || !process.env.CHAT_LOG_SECRET) return;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 1500);
+  try {
+    await fetch(process.env.CHAT_LOG_URL, {
+      method: 'POST',
+      signal: controller.signal,
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env.CHAT_LOG_SECRET}` },
+      body: JSON.stringify({
+        conversation: String(body.conv || '').slice(0, 32),
+        turn: history.filter((m) => m.role === 'user').length,
+        page: String(body.page || '').slice(0, 300),
+        question: history[history.length - 1].content,
+        answer: String(reply || '').slice(0, 4000),
+      }),
+    });
+  } catch (err) {
+    console.error('[chat] journal impossible :', err?.name, err?.message);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Méthode non autorisée' });
 
@@ -82,9 +111,13 @@ export default async function handler(req, res) {
   if (!history.length || history[history.length - 1].role !== 'user') {
     return res.status(400).json({ error: 'Message manquant' });
   }
+  const respond = async (reply) => {
+    await logExchange(body, history, reply);
+    return res.status(200).json({ reply });
+  };
   if (!process.env.GROQ_API_KEY) {
     console.error('[chat] GROQ_API_KEY absente de l\'environnement');
-    return res.status(200).json({ reply: FALLBACK });
+    return respond(FALLBACK);
   }
 
   try {
@@ -108,7 +141,7 @@ export default async function handler(req, res) {
     }
     if (!r.ok) {
       if (!r.bodyUsed) console.error(`[chat] Groq : HTTP ${r.status} ${(await r.text()).slice(0, 300)}`);
-      return res.status(200).json({ reply: FALLBACK });
+      return respond(FALLBACK);
     }
     const data = await r.json();
     // Certains modèles (Qwen, DeepSeek) écrivent leur raisonnement entre balises <think> : on le retire.
@@ -136,9 +169,9 @@ export default async function handler(req, res) {
       .filter((line, i, all) => line.trim() || (i > 0 && all[i - 1].trim()))
       .join('\n')
       .trim();
-    return res.status(200).json({ reply: cleaned || reply || FALLBACK });
+    return respond(cleaned || reply || FALLBACK);
   } catch (err) {
     console.error('[chat] appel Groq impossible :', err?.name, err?.message);
-    return res.status(200).json({ reply: FALLBACK });
+    return respond(FALLBACK);
   }
 }

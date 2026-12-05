@@ -23,8 +23,12 @@
   const SEND_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
   // La conversation vit le temps de la page : un rechargement ou une autre page repart de zéro.
   const history = [];
+  // Identifiant de la conversation (le temps de la page), pour regrouper les questions dans le journal.
+  const CONV = Math.random().toString(36).slice(2, 10);
   // Via window.msdTrack (assets/js/script.js) quand il est là : l'événement part aussi vers GA4.
   const track = (event, extra = {}) => { try { if (window.msdTrack) window.msdTrack(event, extra); else (window.dataLayer = window.dataLayer || []).push({ event, ...extra }); } catch {} };
+  // Réponse au bandeau cookies : 'accepted', 'refused' ou null (pas encore répondu).
+  const consentState = () => { try { return localStorage.getItem('msd_cookie_consent'); } catch { return 'refused'; } };
 
   const escapeHtml = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // Mise en forme minimale et sûre : gras, liens https, listes, retours à la ligne.
@@ -131,7 +135,7 @@
     track('chat_message');
     let reply = '';
     try {
-      const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history }) });
+      const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history, conv: CONV, page: location.pathname, log: consentState() === 'accepted' }) });
       reply = (await r.json()).reply || '';
     } catch {}
     if (!reply) reply = T.error;
@@ -187,7 +191,18 @@
       if (inFooter) show(false);
     }).observe(footerEl);
   }
-  setTimeout(() => { ready = true; lastY = window.scrollY; show(true); }, 5000);
+  // Pas avant que le visiteur ait répondu au bandeau cookies (Accepter ou Refuser) : un seul élément
+  // flottant à la fois. Puis 5 s au premier passage, 1,5 s juste après la réponse au bandeau.
+  const start = (delay) => setTimeout(() => { ready = true; lastY = window.scrollY; show(true); }, delay);
+  if (consentState() || !document.getElementById('cookie-consent')) start(5000);
+  else {
+    const onAnswer = (e) => {
+      if (!e.target.closest('#cookie-accept, #cookie-refuse')) return;
+      document.removeEventListener('click', onAnswer, true);
+      start(1500);
+    };
+    document.addEventListener('click', onAnswer, true);
+  }
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     if (!ready || Math.abs(y - lastY) < 6) return;

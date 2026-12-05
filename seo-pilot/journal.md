@@ -25,6 +25,8 @@ Hors entrées : le 2026-12-03, Maxens remarque que Google affiche seulement « M
 
 Hors entrées : le 2026-12-04, à la demande de Maxens, tous les boutons et liens « Réserver un appel » deviennent « Réserver une visio » (« Book a video call » en anglais), avec le logo Google Meet devant les boutons (CSS de `theme-v2.css`, image `assets/img/google-meet.svg`) : en-tête, pied de page, accueil, tarifs, pages de service et de secteur, encadrés des articles (`scripts/generate-blog.js`), bouton flottant et assistant du site. L'adresse /reserver-un-appel/, son title et son H1 ne changent pas. **Bilans** : le test de conversion de l'article avis Google médecin (bilan le 2026-12-21) voit aussi changer le texte de son invitation (« Réserver une visio de 30 min pour faire vérifier votre site → ») ; une variation des intentions de réservation sur tout le site après le 2026-12-04 peut venir de ce libellé.
 
+Hors entrées : le 2026-12-05, à la demande de Maxens, /reserver-un-appel/ et /en/book-a-call/ passent à une réservation en deux étapes (objectif du projet, puis créneau choisi sur la page ; Cal.com s'ouvre ensuite en fenêtre, réponses pré-remplies). Title, H1 et FAQ inchangés. **Bilans** : les réservations et les intentions de réservation après le 2026-12-05 dépendent aussi de ce changement, y compris pour le test de conversion de l'article avis Google médecin (bilan le 2026-12-21). Nouvel événement `booking_step` (passage à l'étape des créneaux, avec l'objectif choisi).
+
 ## Entrées
 
 ### 2026-12-03 : anciens comparatifs redirigés vers /blog/articles/meilleures-agences-landing-page/ (décision de Maxens)

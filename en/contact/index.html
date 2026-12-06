@@ -372,7 +372,7 @@ function _msdConsentSignal(state){
           <input type="hidden" name="_template" value="table" />
 
           <div class="contact-field">
-            <select id="besoin" name="besoin" required>
+            <select id="besoin" name="besoin" required aria-label="What you need *">
               <option value="" selected disabled>What you need *</option>
               <option value="site-vitrine">Business website</option>
               <option value="landing-page">Landing page creation</option>
@@ -383,7 +383,7 @@ function _msdConsentSignal(state){
           </div>
 
           <div class="contact-field">
-            <select id="secteur" name="secteur">
+            <select id="secteur" name="secteur" aria-label="Your industry">
               <option value="" selected disabled>Your industry</option>
               <optgroup label="Santé et esthétique">
                 <option value="medecine-esthetique">Aesthetic medicine</option>
@@ -409,24 +409,24 @@ function _msdConsentSignal(state){
 
           <div class="contact-field-row">
             <div class="contact-field">
-              <input id="nom" name="nom" type="text" required placeholder="Name *" />
+              <input id="nom" name="nom" type="text" required placeholder="Name *" aria-label="Name *" autocomplete="name" />
             </div>
             <div class="contact-field">
-              <input id="telephone" name="telephone" type="tel" placeholder="WhatsApp / phone" />
+              <input id="telephone" name="telephone" type="tel" placeholder="WhatsApp / phone" aria-label="WhatsApp / phone" autocomplete="tel" />
             </div>
           </div>
 
           <div class="contact-field-row">
             <div class="contact-field">
-              <input id="email" name="email" type="email" required placeholder="contact@company.com" />
+              <input id="email" name="email" type="email" required placeholder="contact@company.com" aria-label="Email" autocomplete="email" />
             </div>
             <div class="contact-field">
-              <input id="entreprise" name="entreprise" type="text" placeholder="Company" />
+              <input id="entreprise" name="entreprise" type="text" placeholder="Company" aria-label="Company" autocomplete="organization" />
             </div>
           </div>
 
           <div class="contact-field">
-            <textarea id="message" name="message" rows="6" placeholder="Your project in a few words (optional)"></textarea>
+            <textarea id="message" name="message" rows="6" placeholder="Your project in a few words (optional)" aria-label="Your project in a few words (optional)"></textarea>
           </div>
 
           <label class="contact-form__consent" for="contact-consent">

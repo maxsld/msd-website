@@ -316,7 +316,6 @@
  "Que se passe-t-il après l'appel ?": "What happens after the call?",
  "Vous recevez une proposition détaillée avec le prix et le planning. Si elle vous convient, le projet démarre avec un acompte de 50 %, et le solde est réglé à la livraison.": "You receive a detailed proposal with the price and the schedule. If it suits you, the project starts with a 50% deposit, and the balance is paid on delivery.",
  "Combien coûte un site ou une landing page ?": "How much does a website or landing page cost?",
- "Le prix dépend du nombre de pages, des textes à rédiger et des fonctionnalités. Les offres démarrent à 1 990 € et sont détaillées sur la page Tarifs.": "The price depends on the number of pages, the copy to be written and the features. Packages start at €1,990 and are detailed on the Pricing page.",
  "Aucun créneau ne me convient, comment faire ?": "No time slot works for me, what can I do?",
  "Écrivez-nous sur WhatsApp ou par e-mail, et nous trouverons un horaire ensemble.": "Message us on WhatsApp or by email, and we will find a time together.",
  "Excellent, 5 étoiles sur Trustpilot": "Excellent, 5 stars on Trustpilot",
@@ -353,7 +352,6 @@
  "Logo Aaru": "Aaru logo",
  "Ce qu'en disent <span class=\"accent\">nos clients.</span>": "What <span class=\"accent\">our clients say.</span>",
  "Questions fréquentes sur l'appel": "Frequently asked questions about the call",
- "Le prix dépend du nombre de pages, des textes à rédiger et des fonctionnalités. Les offres démarrent à 1 990 € et sont détaillées sur la page <a href=\"https://msd-media.com/tarifs/\">Tarifs</a>.": "The price depends on the number of pages, the copy to be written and the features. Packages start at €1,990 and are detailed on the <a href=\"https://msd-media.com/tarifs/\">Pricing</a> page.",
  "Agence Landing Page : Création sur Mesure en 21 Jours": "Landing Page Agency: Custom Design in 21 Days",
  "Agence de création de landing pages sur mesure, choisie par Merz Aesthetics : copywriting, design, développement et SEO inclus. Livrée en 21 jours.": "Custom landing page agency trusted by Merz Aesthetics: copywriting, design, development and SEO included. Delivered in 21 days.",
  "Création de landing page | MSD Media": "Landing page design | MSD Media",
@@ -412,7 +410,7 @@
  "Code sur mesure, sans constructeur": "Custom code, no site builder",
  "Un seul interlocuteur": "One single point of contact",
  "Design et textes pensés pour votre activité": "Design and copy built around your business",
- "Jusqu'à 99/100 sur PageSpeed mobile, lisible par les IA": "Up to 99/100 on mobile PageSpeed, readable by AI",
+ "Jusqu'à 98/100 sur PageSpeed mobile, lisible par les IA": "Up to 98/100 on mobile PageSpeed, readable by AI",
  "Code source, domaine et accès remis": "Source code, domain and access handed over",
  "Activer le son": "Turn sound on",
  "Découvrir nos offres": "Discover our packages",
@@ -1910,5 +1908,7 @@
  "Voir le calendrier complet": "See the full calendar",
  "Dernière étape : vos coordonnées et quelques questions pour préparer la visio. <a href=\"https://cal.com/maxens-soldan-msd-media/30min\" data-full>Autres dates</a>": "Last step: your details and a few questions to prepare the call. <a href=\"https://cal.com/maxens-soldan-msd-media/30min\" data-full>Other dates</a>",
  "Un souci d’affichage ? <a href=\"https://cal.com/maxens-soldan-msd-media/30min?theme=light\" target=\"_blank\" rel=\"noopener\">Réservez directement sur Cal.com</a>": "Display issue? <a href=\"https://cal.com/maxens-soldan-msd-media/30min?theme=light\" target=\"_blank\" rel=\"noopener\">Book directly on Cal.com</a>",
- "Assistant du site : les questions posées à l’assistant sont transmises à Groq, qui génère les réponses. Si vous avez accepté les cookies, chaque question et sa réponse sont aussi enregistrées, sans nom, ni e-mail, ni adresse IP, avec la page où elles ont été posées, pour améliorer le site et l’assistant. Elles sont conservées 180 jours. Si vous refusez les cookies, rien n’est enregistré.": "Site assistant: questions asked to the assistant are sent to Groq, which generates the answers. If you have accepted cookies, each question and its answer are also recorded, without name, email or IP address, together with the page where it was asked, to improve the site and the assistant. They are kept for 180 days. If you refuse cookies, nothing is recorded."
+ "Assistant du site : les questions posées à l’assistant sont transmises à Groq, qui génère les réponses. Si vous avez accepté les cookies, chaque question et sa réponse sont aussi enregistrées, sans nom, ni e-mail, ni adresse IP, avec la page où elles ont été posées, pour améliorer le site et l’assistant. Elles sont conservées 180 jours. Si vous refusez les cookies, rien n’est enregistré.": "Site assistant: questions asked to the assistant are sent to Groq, which generates the answers. If you have accepted cookies, each question and its answer are also recorded, without name, email or IP address, together with the page where it was asked, to improve the site and the assistant. They are kept for 180 days. If you refuse cookies, nothing is recorded.",
+ "Le prix dépend du nombre de pages, des textes à rédiger et des fonctionnalités. Chaque offre et son prix sont détaillés sur la page Tarifs.": "The price depends on the number of pages, the copy to be written and the features. Each package and its price are detailed on the Pricing page.",
+ "Le prix dépend du nombre de pages, des textes à rédiger et des fonctionnalités. Chaque offre et son prix sont détaillés sur la page <a href=\"https://msd-media.com/tarifs/\">Tarifs</a>.": "The price depends on the number of pages, the copy to be written and the features. Each package and its price are detailed on the <a href=\"https://msd-media.com/tarifs/\">Pricing</a> page."
 }

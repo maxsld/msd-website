@@ -2085,6 +2085,15 @@
   ],
   "headers": [
     {
+      "source": "/graphify-out/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
       "source": "/kit/(.*)",
       "headers": [
         {
@@ -2122,7 +2131,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://challenges.cloudflare.com https://cdnjs.cloudflare.com https://www.clarity.ms https://scripts.clarity.ms https://www.lafabriquedunet.fr; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self' blob: https://app.videas.fr; connect-src 'self' https://app.msd-media.com https://formspree.io https://www.google-analytics.com https://region1.google-analytics.com https://*.clarity.ms https://cal.com https://www.googletagmanager.com https://www.lafabriquedunet.fr; frame-src https://www.googletagmanager.com https://challenges.cloudflare.com https://cal.com https://app.videas.fr https://maxsld.github.io https://agence3xl.fr https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://challenges.cloudflare.com https://cdnjs.cloudflare.com https://www.clarity.ms https://scripts.clarity.ms https://www.lafabriquedunet.fr https://app.cal.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self' blob: https://app.videas.fr; connect-src 'self' https://app.msd-media.com https://formspree.io https://www.google-analytics.com https://region1.google-analytics.com https://*.clarity.ms https://cal.com https://www.googletagmanager.com https://www.lafabriquedunet.fr https://api.cal.com https://app.cal.com; frame-src https://www.googletagmanager.com https://challenges.cloudflare.com https://cal.com https://app.videas.fr https://maxsld.github.io https://agence3xl.fr https://www.youtube-nocookie.com https://app.cal.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io"
         }
       ]
     },

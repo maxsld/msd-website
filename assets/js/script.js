@@ -479,8 +479,8 @@
       const text = toText(target.textContent || target.getAttribute("aria-label") || target.getAttribute("title"));
       const classes = toText(target.className);
       const ctaLocation = getSectionLabel(target);
-      // Réservation : la page /reserver-un-appel/ (et son ancre #creneau), ou Cal.com en direct
-      const isBooking = /cal\.com|\/reserver-un-appel|^#creneau$/i.test(href);
+      // Réservation : la page /reserver-un-appel/ ou /en/book-a-call/ (et l'ancre #creneau), ou Cal.com en direct
+      const isBooking = /cal\.com|\/reserver-un-appel|\/book-a-call|^#creneau$/i.test(href);
       const isWhatsApp = /wa\.me/i.test(href);
       const isEmail = href.startsWith("mailto:");
       const isPhone = href.startsWith("tel:");
@@ -2140,99 +2140,6 @@ document.addEventListener("DOMContentLoaded", () => {
     goTo(0);
     startAutoplay();
   });
-})();
-
-// Bouton Cal.com flottant — modal iframe téléphone
-(function() {
-  if (window.innerWidth <= 768) return;
-  var CAL_POPUP_DISMISSED_KEY = "msd_cal_popup_dismissed";
-  function hasDismissedCalPopup() {
-    try {
-      return window.localStorage.getItem(CAL_POPUP_DISMISSED_KEY) === "1";
-    } catch (e) {
-      return false;
-    }
-  }
-  function dismissCalPopup() {
-    try {
-      window.localStorage.setItem(CAL_POPUP_DISMISSED_KEY, "1");
-    } catch (e) {}
-  }
-
-  if (hasDismissedCalPopup()) return;
-
-  var path = (window.location.pathname || "/").replace(/\/+$/, "") || "/";
-  var blockedPrefixes = [
-    "/404",
-    "/blog",
-    "/etudes-de-cas",
-    "/recrutement",
-    "/affiliation",
-    "/configurateur",
-    "/confirmation",
-    "/confirmation-reservation-appel",
-    "/reserver-un-appel",
-    "/en/book-a-call"
-  ];
-  var shouldRenderCalPopup = !blockedPrefixes.some(function(prefix) {
-    return path === prefix || path.indexOf(prefix + "/") === 0;
-  });
-
-  if (!shouldRenderCalPopup) {
-    return;
-  }
-
-  var CAL_URL = "https://cal.com/maxens-soldan-msd-media/30min?embed=true&embedType=inline&layout=month_view&theme=dark";
-  // Libellés en anglais sur les pages /en/
-  var isEn = document.documentElement.lang === "en";
-  var CAL_TXT = isEn
-    ? { dialog: "Book a video call", close: "Close", button: "Book a video call" }
-    : { dialog: "Prendre rendez-vous", close: "Fermer", button: "Planifiez une visio" };
-
-  // Overlay + modal
-  var overlay = document.createElement("div");
-  overlay.className = "cal-modal-overlay";
-  overlay.hidden = true;
-  overlay.innerHTML =
-    '<div class="cal-modal" role="dialog" aria-modal="true" aria-label="' + CAL_TXT.dialog + '">' +
-      '<button class="cal-modal__close" aria-label="' + CAL_TXT.close + '">&#x2715;</button>' +
-      '<iframe id="cal-iframe" src="' + CAL_URL + '" title="' + CAL_TXT.dialog + '" loading="lazy"></iframe>' +
-    '</div>';
-  document.body.appendChild(overlay);
-
-  // Bouton flottant
-  var btn = document.createElement("button");
-  btn.className = "cal-float-btn";
-  btn.type = "button";
-  btn.setAttribute("aria-label", CAL_TXT.button);
-  btn.innerHTML =
-    '<span class="cal-float-btn__label">' + CAL_TXT.button + '</span>';
-  document.body.appendChild(btn);
-
-  function openModal() {
-    overlay.hidden = false;
-    overlay.classList.add("cal-modal-overlay--open");
-  }
-
-  function closeModal() {
-    dismissCalPopup();
-    overlay.classList.remove("cal-modal-overlay--open");
-    overlay.hidden = true;
-    btn.classList.remove("cal-float-btn--visible");
-    btn.hidden = true;
-  }
-
-  btn.addEventListener("click", openModal);
-  overlay.querySelector(".cal-modal__close").addEventListener("click", closeModal);
-  overlay.addEventListener("click", function(e) {
-    if (e.target === overlay) closeModal();
-  });
-  document.addEventListener("keydown", function(e) {
-    if (e.key === "Escape") closeModal();
-  });
-
-  btn.classList.add("cal-float-btn--visible");
-
 })();
 
 // Lazy-load des vidéos data-lazy-video : la source ne se charge qu'à l'approche

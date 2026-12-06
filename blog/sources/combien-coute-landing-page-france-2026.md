@@ -73,7 +73,7 @@ Tarif indicatif : 300 à 1 200€ selon complexité
 
 ### Option 3 : Agence web spécialisée — entrée de gamme (800 à 2 500€)
 
-C'est la zone où se positionne MSD Media.
+C'est le format que propose MSD Media : nos prix sont détaillés sur la page [Tarifs](/tarifs/).
 
 Ce que vous obtenez :
 - Design sur mesure (pas de template)

@@ -16,7 +16,7 @@ Contrôle automatique : `python3 scripts/check-verite.py` relève les écarts da
 | Repères de prix refonte, e-commerce, multilingue, SEO : restent « sur devis », pas de « à partir de » | validé (Maxens, 2026-11-29) | `/tarifs/` |
 | Clients en France, en Suisse et en Belgique | validé | réalisations (HairTattoo Bruxelles, etc.) |
 | Parcours relayé par Le Dauphiné Libéré et Polytech Annecy-Chambéry | validé | `/presse/` |
-| « Plus de 30 clients accompagnés » | **à confirmer** | `/a-propos/` ; seules 11 réalisations sont publiées |
+| « Plus de 30 entreprises accompagnées » (« Plus de 30 entreprises ont confié leur site à MSD Media », « +30 clients accompagnés ») | validé (Maxens, 2026-12-06) | bandeau des logos, `/a-propos/`, `llms.txt` ; seules 11 réalisations sont publiées, les autres clients ne sont pas nommés |
 
 ## Offre et prix
 
@@ -30,6 +30,7 @@ Contrôle automatique : `python3 scripts/check-verite.py` relève les écarts da
 | Ajustements inclus jusqu'à la validation du client, sans limite de nombre | validé (Maxens, 2026-11-12) | accueil, process |
 | Non inclus : garantie de position Google ou de citation IA, publicité et achat de trafic, shootings photo et vidéo, pages ou fonctionnalités hors devis (devis complémentaire), maintenance (MSD Care) | validé (Maxens, 2026-11-12) | `/tarifs/#non-inclus` |
 | Pas d'offre gratuite (audit, maquette) sauf si `/tarifs/` l'annonce | validé | `/tarifs/` |
+| L'appel de découverte (30 minutes en visio Google Meet) est gratuit et sans engagement ; ce n'est pas une offre gratuite d'audit ou de maquette | validé (Maxens, 2026-12-06) | `/reserver-un-appel/`, `/en/book-a-call/` |
 | Landing Page : paiement en 2 fois sans frais par carte bancaire (Stripe), la moitié à la signature, l'autre moitié 30 jours plus tard ; affichable uniquement sur `/tarifs/` et sa version anglaise | validé (Maxens, 2026-11-24) | `/tarifs/`, CGV article 4 |
 | Intégration des outils du client : Doctolib, Planity, Calendly, Stripe, Shopify, Systeme.io | validé (Maxens, 2026-11-24) | `/tarifs/` |
 | Option Assistant IA de MSD Care : 390 € de mise en place puis 29 € par mois, en option sur Essentiel, Suivi ou Marque ; répond aux questions pratiques, jamais d'avis médical ni de donnée de santé ; prix affichables uniquement sur `/tarifs/msd-care/` et sa version anglaise | validé (Maxens, 2026-11-24) | `/tarifs/msd-care/#assistant-ia` |

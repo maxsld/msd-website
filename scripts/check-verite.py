@@ -6,7 +6,7 @@ Contrôle de cohérence des faits commerciaux (2026-11-10), adossé à seo-pilot
 Il ne prouve pas qu'une affirmation est vraie : il repère les écarts avec le registre.
 
 Bloquant :
-  - prix MSD Media hors de /tarifs/ et /en/pricing/ ;
+  - prix MSD Media hors de /tarifs/, /en/pricing/ (et MSD Care) et de l'accueil ;
   - délai présenté comme « contractuel » (les CGV disent « indicatif ») ;
   - lien vers la réalisation Belotero ;
   - année de fondation autre que 2025 ;
@@ -29,7 +29,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://msd-media.com'
 
-PRICE_PAGES = {'/tarifs/', '/en/pricing/', '/tarifs/msd-care/', '/en/pricing/msd-care/'}
+# Accueil FR et EN : autorisé par Maxens le 2026-11-20 pour les prix Landing et Landing Express (RULES.md).
+PRICE_PAGES = {'/tarifs/', '/en/pricing/', '/tarifs/msd-care/', '/en/pricing/msd-care/', '/', '/en/'}
 # Pages où un montant en euros n'est pas un prix MSD (indemnité légale, fourchettes de formulaire).
 EURO_OK = {'/terms/cgv.html', '/en/legal/terms-of-sale.html', '/affiliation/', '/en/referral-program/',
            # Comparatif d'agences (décision de Maxens du 2026-12-01) : les montants sont les prix publics des autres agences.

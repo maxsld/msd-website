@@ -1,20 +1,10 @@
 # Vérité commerciale
 
-Relevé automatique de `scripts/check-verite.py`, à comparer au registre `seo-pilot/FAITS.md`. 9 écart(s) bloquant(s). Un écart bloquant dans une page que l'agence a le droit de modifier se corrige dans la source (JSON, Markdown) ; dans l'accueil, `llms.txt`, les CGV ou un prix, il remonte à Maxens dans « À toi ».
+Relevé automatique de `scripts/check-verite.py`, à comparer au registre `seo-pilot/FAITS.md`. 0 écart(s) bloquant(s). Un écart bloquant dans une page que l'agence a le droit de modifier se corrige dans la source (JSON, Markdown) ; dans l'accueil, `llms.txt`, les CGV ou un prix, il remonte à Maxens dans « À toi ».
 
 ## Bloquant
 
-### Prix MSD Media hors de /tarifs/ (9)
-- `/` : « Dès 1 990 €, livrés en 21 jours. »
-- `/` : « Dès 1 990 €. »
-- `/en/` : « From €1,990, delivered in 21 days. »
-- `/en/` : « From €1,990. »
-- `/reserver-un-appel/` : « Les offres démarrent à 1 990 € et sont détaillées sur la page Tarifs." »
-- `/reserver-un-appel/` : « Les offres démarrent à 1 990 € et sont détaillées sur la page Tarifs . »
-- `/en/book-a-call/` : « Packages start at €1,990 and are detailed on the Pricing page." »
-- `/en/book-a-call/` : « Packages start at €1,990 and are detailed on the Pricing page. »
-- `llms.txt` : « - [Tarifs](https://msd-media.com/tarifs/) : Landing page à partir de 1 990 € (21 jours), Landing Express 2 990 € (7 jours, une place par mois), 1er mois de MSD Care Esse… »
-
+Aucun.
 ## À relire (preuve à vérifier dans FAITS.md)
 
 ### Garantie (32)

@@ -243,6 +243,10 @@ def plan():
     shell = re.sub(r'<link rel="canonical" href="[^"]*"', f'<link rel="canonical" href="{SITE}/plan-du-site/"', shell, count=1)
     shell = re.sub(r'(<meta property="og:url" content=")[^"]*', rf'\g<1>{SITE}/plan-du-site/', shell, count=1)
     shell = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>Plan du site | MSD Media', shell, count=1)
+    # Pas de version anglaise du plan du site : on retire les hreflang hérités des mentions légales
+    # et le sélecteur de langue renvoie vers l'accueil anglais.
+    shell = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*" />', '', shell)
+    shell = shell.replace(f'href="{SITE}/en/legal/legal-notice.html"', f'href="{SITE}/en/"')
     crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Accueil', 'item': f'{SITE}/'},
         {'@type': 'ListItem', 'position': 2, 'name': 'Plan du site', 'item': f'{SITE}/plan-du-site/'}]}

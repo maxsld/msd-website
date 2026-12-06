@@ -1101,6 +1101,7 @@ function serviceForPost(post) {
   const health = {
     'site-internet-dentiste-ce-qui-est-autorise': ['/site-web-dentiste/', 'Un site pour votre cabinet dentaire', 'Présentez votre cabinet, vos soins et vos honoraires avec une structure claire. Nous cadrons les contenus avec vous avant la conception.'],
     'site-internet-medecine-esthetique-ce-qui-est-autorise': ['/site-web-medecine-esthetique/', 'Votre site de médecine esthétique', 'Découvrez notre approche pour les médecins esthétiques et les réalisations Merz Aesthetics : parcours, contenus et prise de rendez-vous.'],
+    'mentions-legales-site-psychologue': ['/site-web-psychologue/', 'Un site de psychologue clair et conforme', 'Présentez votre approche, vos séances et vos conditions d’exercice, avec votre titre et votre numéro RPPS bien visibles. Première version en 7 jours, version finale en 21 jours à compter de la réception de vos éléments.'],
     'avis-google-medecin-que-repondre': ['/site-web-medecin/', 'Un site qui présente votre cabinet avec justesse', 'Informations pratiques, présentation des soins et accès à la prise de rendez-vous : découvrez notre approche pour les professionnels de santé.']
   };
   if (health[post.slug]) return [...health[post.slug], 'Santé'];

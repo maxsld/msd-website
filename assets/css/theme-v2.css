@@ -560,15 +560,15 @@ body:has(.msd-ask.is-visible) .cal-float-btn { opacity: 0; visibility: hidden; p
   .blog-article-content .blog-service-cta__secondary { text-align: center; }
 }
 
-/* Boutons de réservation : logo Google Meet devant « Réserver une visio » (2026-12-04, demande de Maxens).
+/* Logo Google Meet devant « Réserver une visio », sur le bouton de l'en-tête seulement (2026-12-04 ; limité à l'en-tête le 2026-12-06, demande de Maxens).
    En CSS et non dans le HTML : la traduction FR/EN réécrit le contenu des boutons (innerHTML). */
-:is(.contact-button, .btn, .hero__btn, .pricing-card__cta):is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]) {
+header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: .5em;
 }
-:is(.contact-button, .btn, .hero__btn, .pricing-card__cta):is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"])::before {
+header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"])::before {
   content: "";
   flex: none;
   width: 1.15em;

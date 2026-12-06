@@ -32,27 +32,27 @@ Relevé automatique de `scripts/check-verite.py`, à comparer au registre `seo-p
 - `/en/landing-page-design/` : « name": "Does SEO guarantee visitors or customers? »
 - … et 20 autre(s)
 
-### Nombre de clients (3)
-- `/a-propos/` : « Son parcours a été relayé dans Le Dauphiné Libéré et par Polytech Annecy-Chambéry , après plus de 30 clients accompagnés. »
-- `/faq-seo/` : « +30 clients accompagnés en France, Suisse et Belgique. »
-- `llms.txt` : « - +30 clients accompagnés »
-
-### Systématiquement (6)
-- `/a-propos/` : « Pas de chef de projet intermédiaire ni de ticket qui traîne : les clients citent systématiquement la fluidité des échanges et le respect des délais annoncés. »
-- `/terms/cgv.html` : « Elles sont systématiquement adressées ou remises à chaque client préalablement à la conclusion du contrat, avec le devis correspondant. »
-- `/blog/articles/maillage-interne-guide-seo/` : « text":"Pas systématiquement. »
-- `/blog/articles/maillage-interne-guide-seo/` : « Pas systématiquement. »
-- `/blog/articles/google-business-profile-annecy-2026/` : « Ne pas y figurer revient à être invisible pour une grande partie de la clientèle potentielle, surtout à Annecy où 2M+ de visiteurs par an cherchent systématiquement en l… »
-- `blog/sources/maillage-interne-guide-seo.md` : « Pas systématiquement. »
-
-### Note sur 5 attribuée à MSD Media (7)
+### Note sur 5 attribuée à MSD Media (9)
+- `/a-propos/` : « Chaque avis publié est réel et vérifiable, et chaque avis Trustpilot est noté 5 / 5. »
 - `/creation-landing-page/` : « Chaque avis Trustpilot est noté 5 / 5."}}, {"@type": "Question »
 - `/creation-landing-page/` : « Chaque avis Trustpilot est noté 5 / 5. »
+- `/en/about/` : « Every published review is real and verifiable, and every Trustpilot review is rated 5 / 5. »
 - `/en/landing-page-design/` : « Each Trustpilot review is rated 5 / 5." »
 - `/en/landing-page-design/` : « Each Trustpilot review is rated 5 / 5. »
 - `/blog/articles/agence-landing-page-site-web-france-msd-media/` : « Chaque avis Trustpilot est noté 5 / 5. »
 - `blog/sources/agence-landing-page-site-web-france-msd-media.md` : « Chaque avis Trustpilot est noté 5 / 5. »
 - `data/services.json` : « Chaque avis Trustpilot est noté 5 / 5.</p>" »
+
+### Nombre de clients (2)
+- `/faq-seo/` : « +30 clients accompagnés en France, Suisse et Belgique. »
+- `llms.txt` : « - +30 clients accompagnés »
+
+### Systématiquement (5)
+- `/terms/cgv.html` : « Elles sont systématiquement adressées ou remises à chaque client préalablement à la conclusion du contrat, avec le devis correspondant. »
+- `/blog/articles/maillage-interne-guide-seo/` : « text":"Pas systématiquement. »
+- `/blog/articles/maillage-interne-guide-seo/` : « Pas systématiquement. »
+- `/blog/articles/google-business-profile-annecy-2026/` : « Ne pas y figurer revient à être invisible pour une grande partie de la clientèle potentielle, surtout à Annecy où 2M+ de visiteurs par an cherchent systématiquement en l… »
+- `blog/sources/maillage-interne-guide-seo.md` : « Pas systématiquement. »
 
 ### Numéro 1 (4)
 - `/blog/articles/google-business-profile-annecy-2026/` : « Les avis Google : votre facteur de classement n°1 »

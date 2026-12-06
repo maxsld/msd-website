@@ -1,13 +1,13 @@
 # Recherches de comparaison (Search Console)
 
-Relevé du 2026-12-03, période 2026-09-01 → 2026-11-30 (90 jours). Recherches où l'internaute compare des options (« vs », « alternative », « comparatif », « meilleure », « différence », « X ou Y », « top 10 »…), hors marque. Méthode : `PROMPT.md`, point 11.
+Relevé du 2026-12-06, période 2026-09-04 → 2026-12-03 (90 jours). Recherches où l'internaute compare des options (« vs », « alternative », « comparatif », « meilleure », « différence », « X ou Y », « top 10 »…), hors marque. Méthode : `PROMPT.md`, point 10 bis.
 
 ## En chiffres
 
 | | |
 |---|---|
 | Recherches de comparaison | 20 |
-| Impressions | 111 |
+| Impressions | 101 |
 | Clics | 0 |
 | À traiter | 0 |
 
@@ -19,10 +19,10 @@ Rien à traiter cette semaine.
 
 | Recherche | Impressions | Clics | Position | Page affichée (→ destination actuelle) | Action |
 |---|---|---|---|---|---|
-| agence web lyon services site vitrine pme concurrence | 23 | 0 | 44.6 | /agence-web-lyon/ → /agence-web-annecy/ | Rien (page retirée, décision passée) |
+| agence web lyon services site vitrine pme concurrence | 20 | 0 | 40.7 | /agence-web-lyon/ → /agence-web-annecy/ | Rien (page retirée, décision passée) |
 | easyweb agency alternatives | 18 | 0 | 1.1 | /blog/articles/agences-landing-page-prix-france-2026/ → /blog/articles/meilleures-agences-landing-page/ | Redirigée vers un comparatif : suivre |
-| top 10 agences landing page | 17 | 0 | 5.2 | /blog/articles/agences-landing-page-prix-france-2026/ → /blog/articles/meilleures-agences-landing-page/ | Redirigée vers un comparatif : suivre |
-| je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ? | 16 | 0 | 4.1 | /blog/articles/site-web-agence-immobiliere-annecy/ → /site-web-immobilier/ | Rien (page retirée, décision passée) |
+| je suis propriétaire et je cherche une agence immobilière autour d’annecy pour vendre mon appartement : vers qui me tourner et comment comparer les agences ? | 13 | 0 | 4.3 | /blog/articles/site-web-agence-immobiliere-annecy/ → /site-web-immobilier/ | Rien (page retirée, décision passée) |
+| top 10 agences landing page | 13 | 0 | 4.8 | /blog/articles/agences-landing-page-prix-france-2026/ → /blog/articles/meilleures-agences-landing-page/ | Redirigée vers un comparatif : suivre |
 | sortlist.fr alternatives | 7 | 0 | 8.7 | /blog/articles/agences-landing-page-prix-france-2026/ → /blog/articles/meilleures-agences-landing-page/ | Redirigée vers un comparatif : suivre |
 | quelles agences web à clermont-ferrand conseilles-tu ? | 7 | 0 | 19.4 | /agence-web-clermont-ferrand/ → /agence-web-annecy/ | Rien (page retirée, décision passée) |
 | alternative agence web abonnement | 6 | 0 | 2.2 | /blog/articles/agences-landing-page-prix-france-2026/ → /blog/articles/meilleures-agences-landing-page/ | Redirigée vers un comparatif : suivre |

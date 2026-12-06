@@ -1,0 +1,787 @@
+{
+ "date": "2026-12-06",
+ "note": "Relevés du 2026-12-06 (à jour). L1 et R1 arrivent sur /blog/articles/meilleures-agences-landing-page/ (redirection modifiée le 2026-12-03). R1 à R4 : requêtes à portée hors marque de latest.md. R5, R6 : groupes de questions utiles de questions.md avec le plus d'impressions. R7 : post LinkedIn du 04/12. R8 : prompt 7 d'IA-CITATIONS.md (tous les prompts neutres à 0 citation ; prompts 1 et 6 déjà joués). 39 citations retrouvées mot pour mot (S8 : tiret long dans la page) ; A1 n'a cité qu'un manque. Le « formulaire » de L13 est le téléchargement du template gratuit.",
+ "profils": [
+  {
+   "id": "L1",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "agence landing page",
+   "page": "/blog/articles/meilleures-agences-landing-page/ (page d'origine /blog/articles/agences-landing-page-prix-france-2026/ redirigée)",
+   "parcours": [
+    "/blog/articles/meilleures-agences-landing-page/",
+    "/realisations/nation-startup/",
+    "/reserver-un-appel/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Nation Startup a reçu plus de 350 inscriptions de bêta-testeurs la semaine du lancement",
+   "page_phrase": "/blog/articles/meilleures-agences-landing-page/",
+   "objection": "Agence fondée en juin 2025, 10 avis Trustpilot seulement, et pas de tests A/B : est-ce assez solide pour ma bêta ?",
+   "question": "Avez-vous déjà fait une landing page pour un SaaS B2B, avec un taux de conversion mesuré ?",
+   "rassure": "Le comparatif ne classe pas MSD Media premier et dit ses limites (« Limite : une agence jeune, encore peu d'avis publics ») ; première version en 7 jours, finale en 21",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L2",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "prix landing page",
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "parcours": [
+    "/blog/articles/combien-coute-landing-page-france-2026/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "à partir de 1 990 € … Paiement en 2 fois sans frais",
+   "page_phrase": "/tarifs/",
+   "objection": "1 990 €, c'est au-dessus de mes 1 500 €, et je ne sais pas si ma page va remplir mon programme. L'article ne donne pas le prix MSD, il dit « voir les tarifs ».",
+   "question": "Y a-t-il une formule à 1 500 € ou moins pour une coach avec un seul programme, ou un exemple de landing page de coach qui a rempli un programme de groupe ?",
+   "rassure": "L'exemple de calcul de retour sur investissement de l'article (formation à 997 €, page à 2 000 €) et le paiement en deux fois",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L3",
+   "groupe": "landing",
+   "canal": "IA",
+   "requete": "Quelle agence pour créer une landing page sur mesure en France ?",
+   "page": "/creation-landing-page/",
+   "parcours": [
+    "/creation-landing-page/",
+    "/tarifs/",
+    "/terms/mentions.html"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Vous validez la maquette avant le développement.",
+   "page_phrase": "/creation-landing-page/",
+   "objection": "C'est une micro-entreprise d'une personne, créée en juin 2025 et sans TVA, pour le lancement de ma gamme. Je prends une visio pour vérifier avant de signer.",
+   "question": "Si Maxens est indisponible en cours de projet, qui livre ma landing page, et y a-t-il un engagement de délai ?",
+   "rassure": "Le SIREN dans les mentions légales, l'acompte de 50 % avec solde à la livraison, la citation de Noémie Bousseau (Merz Aesthetics)",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L4",
+   "groupe": "landing",
+   "canal": "LinkedIn",
+   "requete": "lien sous un post sur la landing en 21 jours ou 7 jours",
+   "page": "/tarifs/",
+   "parcours": [
+    "/tarifs/",
+    "/creation-landing-page/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "7 jours à compter de la réception de vos éléments (textes, photos, accès)",
+   "page_phrase": "/tarifs/",
+   "objection": "Mon délai de 7 jours dépend de ce que je fournis. Et « une seule place par mois », est-elle encore libre ?",
+   "question": "La place Express du mois est-elle disponible ? [partie retirée : le site dit quels éléments fournir (textes, photos, accès)]",
+   "rassure": "La différence entre les deux offres est lisible : 1 990 € en 21 jours ou 2 990 € en 7 jours ; la section « Ce qui n'est pas inclus »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L5",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "créer landing page qui convertit",
+   "page": "/blog/articles/creer-landing-page-qui-convertit/",
+   "parcours": [
+    "/blog/articles/creer-landing-page-qui-convertit/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Les constructeurs de sites génériques ajoutent souvent des scripts et des styles inutilisés qui ralentissent le chargement, un poids mort qui coûte des conversions sans que le visiteur comprenne pourquoi la page met du temps à s'afficher.",
+   "page_phrase": "/blog/articles/creer-landing-page-qui-convertit/",
+   "objection": "J'ai déjà Systeme.io pour presque rien, pourquoi payer 1 990 € pour une page ?",
+   "question": "Qu'est-ce que vous faites mieux que Systeme.io, et peut-on garder mon tunnel, mon paiement et mon e-mailing Systeme.io avec votre page ?",
+   "rassure": "Le calendrier « première version en 7 jours, version finale en 21 jours à compter de la réception de vos éléments »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L6",
+   "groupe": "landing",
+   "canal": "Bouche-à-oreille",
+   "requete": "recommandé par un ancien client",
+   "page": "/",
+   "parcours": [
+    "/",
+    "/tarifs/",
+    "/realisations/merz-ultherapy-prime/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "La même landing page, en ligne en 7 jours : votre projet passe avant les autres.",
+   "page_phrase": "/tarifs/",
+   "objection": "Merz, c'est de l'esthétique, pas de la medtech. Je ne vois aucun exemple de page investisseurs, et rien sur la discrétion ou la confidentialité.",
+   "question": "MSD Media signe-t-elle un NDA et a-t-elle déjà fait une page investisseurs pour une levée de fonds ?",
+   "rassure": "Landing Express à 2 990 € en 7 jours ; la citation de la Brand Manager de Merz sur l'accueil",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L7",
+   "groupe": "landing",
+   "canal": "IA",
+   "requete": "Landing page ou site vitrine : que choisir pour lancer une offre ?",
+   "page": "/blog/articles/landing-page-vs-site-web-guide-complet/",
+   "parcours": [
+    "/blog/articles/landing-page-vs-site-web-guide-complet/",
+    "/tarifs/",
+    "/a-propos/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Maxens Soldan, fondateur et unique interlocuteur. Il pilote chaque projet de A à Z, du cadrage à la mise en ligne.",
+   "page_phrase": "/a-propos/",
+   "objection": "Je dois faire valider ça par la direction et le service achats. Une agence d'un seul homme, ce n'est pas rassurant pour un groupe.",
+   "question": "Peut-on héberger la landing page sur un sous-domaine de notre site corporate sans toucher à notre CMS ? Travaillez-vous avec devis, bon de commande et facture pour un grand compte ?",
+   "rassure": "« Beaucoup d'entreprises combinent les deux : un site comme base, une landing page par campagne. » ; code, domaine et accès remis",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L8",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "landing page coach",
+   "page": "/blog/articles/landing-page-coach-consultant-annecy/",
+   "parcours": [
+    "/blog/articles/landing-page-coach-consultant-annecy/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Chez MSD Media, une landing page démarre à 1 990 €, un site vitrine complet à 3 990 €.",
+   "page_phrase": "/tarifs/",
+   "objection": "1 990 €, c'est le double de mes 1 000 €. En plus, l'article dit qu'ils ne gèrent ni les campagnes ni l'achat de trafic, alors que je veux des rendez-vous via Google Ads.",
+   "question": "Y a-t-il une formule de landing page à moins de 1 000 € pour un thérapeute seul qui débute ?",
+   "rassure": "« Aucun abonnement obligatoire : la maintenance MSD Care est en option. »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L9",
+   "groupe": "landing",
+   "canal": "LinkedIn",
+   "requete": "profil LinkedIn de Maxens",
+   "page": "/",
+   "parcours": [
+    "/",
+    "/tarifs/",
+    "/realisations/merz-ultherapy-prime/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Intégration de vos outils : Doctolib, Planity, Calendly, Stripe, Shopify, Systeme.io.",
+   "page_phrase": "/tarifs/",
+   "objection": "Shopify n'apparaît qu'une fois, dans une liste d'outils. Je ne sais pas si la page se branche sur ma boutique ou si elle vit à côté.",
+   "question": "Vous faites une landing page de lancement qui envoie vers ma boutique Shopify, ou vous refaites la boutique ? Combien ça coûte ?",
+   "rassure": "L'étude de cas Ultherapy Prime comme exemple de page produit ; « Paiement en 2 fois sans frais »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L10",
+   "groupe": "landing",
+   "canal": "IA",
+   "requete": "Combien coûte une landing page en France en 2026 ?",
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "parcours": [
+    "/blog/articles/combien-coute-landing-page-france-2026/",
+    "/tarifs/",
+    "/realisations/merz-ultherapy-prime/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Besoin d'aller plus vite ? Landing Express, 2 990 € en 7 jours",
+   "page_phrase": "/tarifs/",
+   "objection": "L'article laisse le prix MSD sur « voir la page tarifs », et je ne sais pas si ma charte existante est prise en compte.",
+   "question": "Peut-on partir de notre charte et de notre Figma existants, et fournir un devis et un bon de commande en 48 h ?",
+   "rassure": "Prix fixe et délai de 7 jours ; « Design aligné avec la charte Merz Aesthetics » sur l'étude de cas",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L11",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "landing page avocat",
+   "page": "/site-web-avocat/",
+   "parcours": [
+    "/site-web-avocat/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Nous n'avons pas encore publié d'étude de cas pour un cabinet d'avocats. Le projet le plus proche du vôtre est le site de Maxime Sciare, coach professionnel et conférencier.",
+   "page_phrase": "/site-web-avocat/",
+   "objection": "Vous n'avez aucun cabinet d'avocats comme client, et je ne vois pas de landing page pour une offre ciblée.",
+   "question": "Avez-vous déjà fait une landing page pour un cabinet d'avocats, et quel est le prix d'une page isolée pour une offre aux startups ?",
+   "rassure": "La section « Ce que votre site doit respecter » (article 10 du RIN, « Spécialiste » mot réservé, médiateur de la consommation)",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L12",
+   "groupe": "landing",
+   "canal": "LinkedIn",
+   "requete": "lien sous un post sur un client livré",
+   "page": "/realisations/",
+   "parcours": [
+    "/realisations/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Les pages et fonctionnalités non prévues au devis : elles font l'objet d'un devis complémentaire",
+   "page_phrase": "/tarifs/",
+   "objection": "Je commande 4 pages par an sur le même modèle : est-ce 1 990 € à chaque fois, ou beaucoup moins ? Et qui les modifie ?",
+   "question": "Combien coûte la 2e, 3e, 4e landing page si on duplique la première, et qui gère les modifications entre deux séminaires ?",
+   "rassure": "Les réalisations avec avis nommés (Nation, Agence 3XL, Merz) ; « Ajustements illimités jusqu'à validation »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "L13",
+   "groupe": "landing",
+   "canal": "Google",
+   "requete": "template landing page",
+   "page": "/template-landing-page/",
+   "parcours": [
+    "/template-landing-page/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "formulaire",
+   "phrase": "Rien à installer, rien à payer.",
+   "page_phrase": "/template-landing-page/",
+   "objection": "Un PDF, c'est bien, mais ça ne me dit pas avec quel outil monter la page seul avec 800 € : je ne vais pas payer 1 990 €.",
+   "question": "Y a-t-il une offre moins chère que 1 990 € ? [partie retirée : les articles du blog citent les outils no-code pour monter la page seul]",
+   "rassure": "Téléchargement direct, sans paiement ni rendez-vous (formulaire = téléchargement du PDF gratuit, pas une demande de devis)",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S1",
+   "groupe": "santé",
+   "canal": "IA",
+   "requete": "Quelle agence web choisir pour un site de médecine esthétique ?",
+   "page": "/site-web-medecine-esthetique/",
+   "parcours": [
+    "/site-web-medecine-esthetique/",
+    "/realisations/merz-radiesse/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Chaque allégation y est adossée à sa source, y compris les limites d'extrapolation quand l'étude l'exige.",
+   "page_phrase": "/site-web-medecine-esthetique/",
+   "objection": "Vos références sont un laboratoire, Merz. Je ne vois aucun cabinet de médecine esthétique comme le mien.",
+   "question": "Citez-vous vos clients médecins sur le site ? Ma démarche restera-t-elle confidentielle ? Les contenus sont-ils relus par un avocat ou par l'Ordre ?",
+   "rassure": "Le visuel « Information médicale, sans avant/après » et la FAQ qui déconseille les photos avant/après",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S2",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "supprimer avis google medecin",
+   "page": "/blog/articles/avis-google-medecin-que-repondre/",
+   "parcours": [
+    "/blog/articles/avis-google-medecin-que-repondre/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Un médecin ne peut pas supprimer lui-même un avis Google : il peut le signaler à Google, qui le retire s'il enfreint ses règles (faux avis, propos injurieux, informations personnelles, contenu hors sujet), puis faire appel en cas de refus.",
+   "page_phrase": "/blog/articles/avis-google-medecin-que-repondre/",
+   "objection": "J'ai eu ma réponse, je n'ai pas besoin d'un site. (Ferme l'onglet sans cliquer sur « Réserver une visio de 30 min pour faire vérifier votre site → ».)",
+   "question": "Ma fiche Google est celle de la maison de santé, pas la mienne : qui doit signaler l'avis et répondre au nom d'un seul médecin ?",
+   "rassure": "Les modèles de réponse conformes, copiables",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S3",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "site internet dentiste",
+   "page": "/site-web-dentiste/",
+   "parcours": [
+    "/site-web-dentiste/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Nous n'avons pas encore publié d'étude de cas pour un cabinet dentaire. Le projet le plus proche du vôtre est la landing page française de RADIESSE® pour Merz Aesthetics.",
+   "page_phrase": "/site-web-dentiste/",
+   "objection": "Vous n'avez fait aucun site de dentiste, et je ne veux pas être le premier cobaye.",
+   "question": "Avez-vous un exemple en ligne de site de cabinet dentaire avec Doctolib intégré ? [partie retirée : les articles sur la refonte expliquent le maintien du référencement]",
+   "rassure": "Le décret n° 2020-1658 et l'article R4127-215-1 cités ; « Sans témoignage de patient » dans la maquette",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S4",
+   "groupe": "santé",
+   "canal": "IA",
+   "requete": "Who can build a fast custom website for a clinic in France or Switzerland?",
+   "page": "/en/",
+   "parcours": [
+    "/en/",
+    "/en/pricing/",
+    "/site-web-chirurgie-esthetique/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Chosen by Merz Aesthetics for two product launches. From €1,990.",
+   "page_phrase": "/en/",
+   "objection": "La page chirurgie esthétique n'existe qu'en français, je ne vois aucune étude de cas de clinique, et rien sur les règles suisses ni sur un site multilingue pour des patients internationaux. « From €1,990 » fait un peu bas de gamme.",
+   "question": "Do you know Swiss advertising rules for physicians in Geneva, and can you build a multilingual (EN/FR) clinic site with a fixed price?",
+   "rassure": "La citation de la Brand Manager de Merz Aesthetics et les deux lancements Merz",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S5",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "site internet dermatologue",
+   "page": "/site-web-dermatologue/",
+   "parcours": [
+    "/site-web-dermatologue/",
+    "/realisations/merz-ultherapy-prime/",
+    "/reserver-un-appel/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Nous n'avons pas encore publié d'étude de cas pour un cabinet de dermatologie.",
+   "page_phrase": "/site-web-dermatologue/",
+   "objection": "Aucun cabinet de dermatologie n'a été réalisé. Votre référence est un appareil d'un laboratoire.",
+   "question": "Vos textes sur les lasers sont-ils relus par quelqu'un qui connaît le Code de déontologie, ou est-ce à moi de tout valider ?",
+   "rassure": "La maquette « Une peau parfaite garantie » barrée « ✕ Promesse de résultat » ; l'article R4127-19-1 et l'arrêté du 30 mai 2018",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S6",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "publicité chirurgie esthétique 2026",
+   "page": "/blog/articles/publicite-chirurgie-esthetique-decret-2026/",
+   "parcours": [
+    "/blog/articles/publicite-chirurgie-esthetique-decret-2026/",
+    "/site-web-medecine-esthetique/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Le texte final est toujours validé par le praticien avant publication.",
+   "page_phrase": "/blog/articles/publicite-chirurgie-esthetique-decret-2026/",
+   "objection": "J'ai 3 praticiens et un site avec une page par traitement. Les 10 pages du Site Vitrine à 3 990 € suffiront-elles ?",
+   "question": "Combien coûte chaque page en plus au-delà de 10, si je veux une page par soin ?",
+   "rassure": "L'article dit que le décret ne vise pas les cabinets de médecine esthétique ; la page médecine esthétique confirme « une page par soin »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S7",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "création site internet psychologue",
+   "page": "/site-web-psychologue/",
+   "parcours": [
+    "/site-web-psychologue/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Chez MSD Media, une landing page démarre à 1 990 €, un site vitrine complet à 3 990 €.",
+   "page_phrase": "/tarifs/",
+   "objection": "Pour un cabinet seul avec un budget modeste, 1 990 à 3 990 € c'est beaucoup. Et je ne vois pas si je pourrai changer mes tarifs de séance moi-même.",
+   "question": "Quelle formule pour une psychologue seule en libéral ? [partie retirée : /tarifs/ annonce un « CMS pour gérer votre contenu en autonomie » et les modifications de MSD Care]",
+   "rassure": "« Le formulaire ne demande jamais de raconter son histoire : ce qui relève de la séance reste en séance, pas sur le site. »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S8",
+   "groupe": "santé",
+   "canal": "LinkedIn",
+   "requete": "lien sous un post sur un projet Merz",
+   "page": "/realisations/merz-ultherapy-prime/",
+   "parcours": [
+    "/realisations/merz-ultherapy-prime/",
+    "/tarifs/",
+    "/site-web-medecine-esthetique/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Livraison : 18 jours ouvrés — délai contraint par un lancement produit international à date fixe",
+   "page_phrase": "/realisations/merz-ultherapy-prime/",
+   "objection": "Je n'ai ni chiffres de résultat ni description du circuit de validation interne. Pour un labo, c'est ça qui compte.",
+   "question": "Comment MSD Media s'intègre-t-elle dans notre circuit de validation réglementaire et combien de tours de relecture sont prévus ?",
+   "rassure": "La page dit franchement « elle ne publie pas de résultats de trafic ou de conversion du laboratoire » ; « la terminologie validée par la marque »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S9",
+   "groupe": "santé",
+   "canal": "IA",
+   "requete": "Qui peut créer le site internet d'un cabinet dentaire à Annecy ?",
+   "page": "/site-web-dentiste/",
+   "parcours": [
+    "/site-web-dentiste/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Projets complexes : e-commerce, multilingue, dashboards, refontes.",
+   "page_phrase": "/tarifs/",
+   "objection": "Je reprends un cabinet qui a déjà du référencement : personne ne me dit comment je ne le perds pas, ni combien coûte une refonte.",
+   "question": "À combien chiffrez-vous la refonte du site d'un cabinet dentaire repris ? [partie retirée : les articles sur la refonte expliquent les redirections]",
+   "rassure": "La page dentiste détaille ce que le site doit respecter (communication autorisée, pas de témoignages, devis en consultation)",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S10",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "site internet médecin",
+   "page": "/site-web-medecin/",
+   "parcours": [
+    "/site-web-medecin/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Chez MSD Media, une landing page démarre à 1 990 €, un site vitrine complet à 3 990 €.",
+   "page_phrase": "/tarifs/",
+   "objection": "1 990 € pour une page d'horaires et d'adresse, alors que Doctolib et ma fiche Google font déjà ça gratuitement.",
+   "question": "Y a-t-il une formule très simple (infos pratiques seules) à moins de 1 000 € pour un cabinet médical ?",
+   "rassure": "« Le médecin qui présente son activité sur un site doit y indiquer ses honoraires, les modes de paiement acceptés et les obligations légales d'accès aux soins sans discrimination. »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "S11",
+   "groupe": "santé",
+   "canal": "Google",
+   "requete": "site internet médecine esthétique ce qui est autorisé",
+   "page": "/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/",
+   "parcours": [
+    "/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Un point ne se discute pas, quel que soit l'établissement : l'injection d'acide hyaluronique ou de toxine botulique est un acte médical.",
+   "page_phrase": "/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/",
+   "objection": "L'article parle de médecins, de cliniques et d'instituts : je suis infirmière, et il ne dit pas dans quelle case je tombe ni ce que mon site peut annoncer.",
+   "question": "Une infirmière qui fait de l'esthétique non médicale peut-elle présenter ses soins sur un site, et lesquels sont interdits ?",
+   "rassure": "La ligne du tableau « Institut ou centre esthétique non médical », qui renvoie au Code de la consommation et à la DGCCRF",
+   "citation_verifiee": true
+  },
+  {
+   "id": "A1",
+   "groupe": "local",
+   "canal": "Google",
+   "requete": "création site internet annecy",
+   "page": "/creation-site-web-annecy/",
+   "parcours": [
+    "/creation-site-web-annecy/",
+    "/realisations/carroz-sports/",
+    "/refonte-site-web-annecy/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "",
+   "page_phrase": "",
+   "objection": "Je veux rencontrer quelqu'un à Annecy autour d'un café, pas faire une visio avec un gars à Munich. (Manque : un prix sur la page Annecy et une rencontre possible ; la page dit « Basés à Annecy, nous cadrons votre projet en direct », les autres pages disent « Réserver une visio ».)",
+   "question": "Combien coûte la refonte d'un site de 10 ans ? [partie retirée : le site dit que les projets se mènent à distance, en visio]",
+   "rassure": "Carroz Sports, magasin de sport de Haute-Savoie, très proche de son cas",
+   "citation_verifiee": false
+  },
+  {
+   "id": "A2",
+   "groupe": "local",
+   "canal": "IA",
+   "requete": "Meilleure agence de création de site web en Haute-Savoie",
+   "page": "/agence-web-annecy/",
+   "parcours": [
+    "/agence-web-annecy/",
+    "/a-propos/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Des clients d'ici, avec des résultats vérifiables : Laurence Daien Maestripieri, coach en prise de parole à Annecy, est en 1re position sur Google pour sa requête principale ; l'Agence 3XL, à Annecy, a obtenu 3 rendez-vous le jour du lancement de son site ; et Carroz Sports, aux Carroz d'Araches, est 1re sur sa requête principale grâce au SEO local en Haute-Savoie.",
+   "page_phrase": "/agence-web-annecy/",
+   "objection": "Je suis une PME de 30 salariés : une agence de moins de deux ans avec une seule personne, est-ce solide, et avez-vous déjà fait un site pour recruter dans le BTP ?",
+   "question": "Avez-vous un exemple de site qui fait venir des candidats pour une PME industrielle ou du BTP ? [partie retirée : /a-propos/ dit la taille de l'équipe]",
+   "rassure": "« Première version en 7 jours, version finale en 21 » et « Code source, domaine et accès remis »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "A3",
+   "groupe": "local",
+   "canal": "Google",
+   "requete": "agence web genève",
+   "page": "/agence-web-geneve/",
+   "parcours": [
+    "/agence-web-geneve/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "En euros, depuis la France. Pour une entreprise suisse, cela représente généralement une économie substantielle par rapport aux tarifs pratiqués localement, à qualité de livraison comparable.",
+   "page_phrase": "/agence-web-geneve/",
+   "objection": "Pas un seul prix en CHF ni de chiffre sur l'économie annoncée. Je ne vois aucune référence suisse ni fintech, et c'est une micro-entreprise sans TVA. Je compare d'abord.",
+   "question": "Ma comptabilité suisse accepte-t-elle une facture française sans TVA ? [partie retirée : la page dit que la facturation est en euros]",
+   "rassure": "« Le rendez-vous de cadrage donne lieu à un compte rendu écrit, qui sert de référence pendant tout le projet. »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "A4",
+   "groupe": "local",
+   "canal": "Google",
+   "requete": "refonte site web annecy",
+   "page": "/refonte-site-web-annecy/",
+   "parcours": [
+    "/refonte-site-web-annecy/",
+    "/tarifs/",
+    "/site-web-restaurant/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Oui, nous connectons votre outil existant (TheFork, Zenchef ou autre) directement dans le site, sans redirection qui casse l'expérience.",
+   "page_phrase": "/site-web-restaurant/",
+   "objection": "Une refonte, c'est « Devis personnalisé » sur la page tarifs. Le Site Vitrine à 3 990 € me paraît cher pour un restaurant.",
+   "question": "Combien coûte la refonte du site d'un restaurant, avec réservation TheFork, et y a-t-il un exemple de restaurant ?",
+   "rassure": "L'intégration de TheFork et Zenchef promise ; l'adresse à Annecy dans le pied de page",
+   "citation_verifiee": true
+  },
+  {
+   "id": "A5",
+   "groupe": "local",
+   "canal": "LinkedIn",
+   "requete": "lien sous un post French Tech Munich",
+   "page": "/agence-web-munich/",
+   "parcours": [
+    "/agence-web-munich/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "MSD Media est une agence web fondée en juin 2025 à Annecy par Maxens Soldan, membre de la communauté French Tech Munich.",
+   "page_phrase": "/agence-web-munich/",
+   "objection": "C'est une agence d'Annecy, pas de Munich : je veux savoir si elle connaît vraiment mon contexte allemand et si on peut se voir.",
+   "question": "Comment l'agence gère-t-elle la facturation et la TVA pour une société installée en Allemagne ? [partie retirée : /a-propos/ dit que le fondateur vit à Munich]",
+   "rassure": "« Nous concevons votre site directement en français, avec des textes écrits pour vos clients, pas traduits »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "T1",
+   "groupe": "témoin",
+   "canal": "IA",
+   "requete": "Meilleure agence web en France pour un grand groupe",
+   "page": "/",
+   "parcours": [
+    "/",
+    "/a-propos/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "part",
+   "decision": "part",
+   "phrase": "Maxens Soldan, fondateur et unique interlocuteur. Il pilote chaque projet de A à Z, du cadrage à la mise en ligne.",
+   "page_phrase": "/a-propos/",
+   "objection": "Une agence d'une personne, fondée en juin 2025, pour 12 langues et un groupe du luxe ? Ce n'est pas du tout mon échelle.",
+   "question": "Avez-vous une équipe capable de répondre à un appel d'offres, avec des références CAC 40 et une expérience multilingue ?",
+   "rassure": "Rien",
+   "citation_verifiee": true
+  },
+  {
+   "id": "T2",
+   "groupe": "témoin",
+   "canal": "Google",
+   "requete": "créer site internet pas cher",
+   "page": "/blog/articles/combien-coute-site-web-annecy-2026/",
+   "parcours": [
+    "/blog/articles/combien-coute-site-web-annecy-2026/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Un outil comme Wix ou Squarespace revient à 150 à 600 € par an, plus votre temps.",
+   "page_phrase": "/blog/articles/combien-coute-site-web-annecy-2026/",
+   "objection": "Je voulais gratuit ou presque, ici les prix commencent à 1 500 € pour une page.",
+   "question": "[retirée : le site propose un template gratuit et des outils gratuits] Existe-t-il un modèle ou une formule gratuite ou à moins de 200 € pour un étudiant ?",
+   "rassure": "Rien",
+   "citation_verifiee": true
+  },
+  {
+   "id": "T3",
+   "groupe": "témoin",
+   "canal": "Bouche-à-oreille",
+   "requete": "curiosité",
+   "page": "/tarifs/",
+   "parcours": [
+    "/tarifs/"
+   ],
+   "premier_ecran": "part",
+   "decision": "part",
+   "phrase": "Une seule place par mois",
+   "page_phrase": "/tarifs/",
+   "objection": "Une place par mois pour le Landing Express, ça sent l'urgence artificielle. Le reste de l'offre est très lisible.",
+   "question": "Aucune",
+   "rassure": "Le bloc « Ce qui n'est pas inclus »",
+   "citation_verifiee": true
+  },
+  {
+   "id": "R1",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "agence landing page",
+   "page": "/blog/articles/meilleures-agences-landing-page/ (page d'origine /blog/articles/agences-landing-page-prix-france-2026/ redirigée)",
+   "parcours": [
+    "/blog/articles/meilleures-agences-landing-page/",
+    "/tarifs/",
+    "/creation-landing-page/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "à partir de 1 990 € … Livraison en 21 jours",
+   "page_phrase": "/tarifs/",
+   "objection": "Je n'ai vu aucune landing page B2B de demande de démo pour un éditeur de logiciel, seulement Nation Startup, un cabinet, des coachs et du médical. Dans le comparatif, la ligne MSD dit « Sur sa page tarifs » quand les concurrents ont un prix chiffré.",
+   "question": "Avez-vous une landing page de demande de démo pour un éditeur de logiciel B2B, avec son taux de conversion, et une intégration à notre CRM ?",
+   "rassure": "L'honnêteté du comparatif (« Digidop et Palmsquare ont plus d'avis vérifiables que nous à ce jour ») et les limites annoncées",
+   "citation_verifiee": true,
+   "profil": "Directeur marketing d'un éditeur de logiciels de gestion pour artisans (25 salariés), Lille, compare 3 agences pour une landing page de demande de démo, budget 3 000 à 4 000 €"
+  },
+  {
+   "id": "R2",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "prix landing page",
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "parcours": [
+    "/blog/articles/combien-coute-landing-page-france-2026/",
+    "/tarifs/",
+    "/creation-landing-page/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Tarif MSD Media : voir la page tarifs, version finale en 21 jours",
+   "page_phrase": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "objection": "J'ai cliqué pour un prix et l'article me renvoie ailleurs. Ensuite 1 990 € passe, mais « à partir de » : mon cas peut-il coûter plus cher ?",
+   "question": "Mon prix peut-il dépasser 2 500 € avec la prise de RDV intégrée, et avez-vous déjà fait une page pour un organisme de formation certifié Qualiopi ?",
+   "rassure": "La carte Landing Page à 1 990 € (copywriting, formulaire ou prise de RDV, tracking, ajustements illimités, « Paiement en 2 fois sans frais »)",
+   "citation_verifiee": true,
+   "profil": "Fondateur d'un organisme de formation en cybersécurité certifié Qualiopi, 2 personnes, Rennes, page pour une formation à 1 200 €, budget 2 500 €"
+  },
+  {
+   "id": "R3",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "référencement naturel annecy",
+   "page": "/blog/articles/referencement-naturel-annecy/",
+   "parcours": [
+    "/blog/articles/referencement-naturel-annecy/",
+    "/seo-local-annecy/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "SEO local à Annecy, sur devis",
+   "page_phrase": "/blog/articles/referencement-naturel-annecy/",
+   "objection": "Tout est « sur devis », je n'ai aucun prix ni aucune action mensuelle concrète, et pas de résultat local vérifiable pour un cabinet comme le mien. Leurs tarifs parlent de création de sites neufs, pas de SEO mensuel sur un WordPress existant.",
+   "question": "Combien coûte un accompagnement SEO mensuel pour un cabinet comptable de 8 personnes, et que faites-vous concrètement chaque mois ?",
+   "rassure": "« Ces délais supposent un travail SEO régulier et cohérent. Une action ponctuelle ne donne pas de résultats durables. »",
+   "citation_verifiee": true,
+   "profil": "Gérante d'un cabinet d'expertise comptable de 8 personnes, Annecy, site WordPress de 2019 invisible sur Google, budget 400 à 600 € par mois ou un forfait"
+  },
+  {
+   "id": "R4",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "landing page prix",
+   "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+   "parcours": [
+    "/blog/articles/combien-coute-landing-page-france-2026/",
+    "/tarifs/",
+    "/contact/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "formulaire",
+   "phrase": "Chez MSD Media, une landing page démarre à 1 990 €, un site vitrine complet à 3 990 €.",
+   "page_phrase": "/tarifs/",
+   "objection": "« À partir de 1 990 € » pour un budget de 2 000 € : si l'inscription avec paiement coûte en plus, comme l'article le dit (+300 à +1 500 € par intégration), je dépasse. Je demande un devis chiffré à présenter au bureau.",
+   "question": "L'inscription au salon avec paiement en ligne est-elle comprise dans les 1 990 € ou chiffrée en supplément ?",
+   "rassure": "« Prix nets : TVA non applicable (article 293 B du CGI). Acompte de 50 % à la signature, solde à la livraison. » ; la liste « Ce qui n'est pas inclus »",
+   "citation_verifiee": true,
+   "profil": "Responsable communication d'une fédération régionale d'artisans, Lyon, page d'inscription à un salon annuel, budget 2 000 € à faire voter, compare avec un freelance"
+  },
+  {
+   "id": "R5",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "création site internet strasbourg",
+   "page": "/creation-site-web-strasbourg/",
+   "parcours": [
+    "/creation-site-web-strasbourg/",
+    "/tarifs/",
+    "/agence-web-strasbourg/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "part",
+   "phrase": "Le cadrage se fait en visio, avec un compte rendu écrit qui sert de référence pendant tout le projet. Les étapes suivantes se valident de la même façon, sans déplacement.",
+   "page_phrase": "/agence-web-strasbourg/",
+   "objection": "Ils se disent agence de Strasbourg, mais leurs adresses sont Annecy et Munich. Moi je veux rencontrer quelqu'un, et je ne vois aucun artisan parmi les exemples.",
+   "question": "[retirée : le site dit que le siège est à Annecy et que tout se fait en visio, sans déplacement] Y a-t-il un bureau à Strasbourg ?",
+   "rassure": "Le Site Vitrine à 3 990 € (jusqu'à 10 pages, 21 jours) entre dans son budget, prix clair sur /tarifs/",
+   "citation_verifiee": true,
+   "profil": "Gérant d'une menuiserie-agencement de 12 salariés, Strasbourg, plus de site depuis la fermeture de l'ancien, budget 4 000 à 5 000 €, préférerait une agence qu'il peut rencontrer"
+  },
+  {
+   "id": "R6",
+   "groupe": "tournant",
+   "canal": "Google",
+   "requete": "audit référencement naturel annecy",
+   "page": "/audit-seo-annecy/",
+   "parcours": [
+    "/audit-seo-annecy/",
+    "/tarifs/",
+    "/outils/audit-site/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "L'audit est livré sous forme de plan d'action clair et priorisé, directement exploitable, avec la possibilité de nous confier sa mise en œuvre.",
+   "page_phrase": "/audit-seo-annecy/",
+   "objection": "Un audit fait par une agence qui vend la refonte, ce n'est pas un diagnostic indépendant, et je ne vois ni prix ni exemple de ce que je reçois. « Livré en 21 jours chrono » paraît long pour un audit.",
+   "question": "Combien coûte l'audit, que contient exactement le rapport, et peut-il expliquer pourquoi j'ai perdu des visites après la refonte d'un autre prestataire ?",
+   "rassure": "« Utile avant une refonte ou pour débloquer une stagnation » ; l'audit gratuit en 30 secondes",
+   "citation_verifiee": true,
+   "profil": "Directrice d'une agence immobilière indépendante (2 agences), Annecy, a perdu des visites Google depuis une refonte faite par un autre prestataire, veut un audit avant de décider"
+  },
+  {
+   "id": "R7",
+   "groupe": "tournant",
+   "canal": "LinkedIn",
+   "requete": "post du 04/12 : comparatif honnête des agences landing page, « je me suis mis 3e sur 9 »",
+   "page": "/blog/articles/meilleures-agences-landing-page/",
+   "parcours": [
+    "/blog/articles/meilleures-agences-landing-page/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "réserve",
+   "phrase": "Nous ne nous sommes pas classés premiers : sur nos propres critères, deux agences ont plus de preuves publiques que nous.",
+   "page_phrase": "/blog/articles/meilleures-agences-landing-page/",
+   "objection": "C'est honnête et le classement 3e sur 9 est bien celui du post, mais je ne vois aucun cas SaaS.",
+   "question": "Avez-vous déjà fait une landing page d'essai gratuit pour un SaaS, avec quel résultat ? [partie retirée : le comparatif dit « pas de tests A/B annoncés dans l'offre »]",
+   "rassure": "Le tableau avec prix, délais et avis datés du 1er décembre 2026 ; « Landing Express, 2 990 € en 7 jours »",
+   "citation_verifiee": true,
+   "profil": "Head of growth d'une startup SaaS de facturation (15 personnes), Paris, suit Maxens sur LinkedIn, landing page d'essai gratuit à refaire, budget 4 000 €"
+  },
+  {
+   "id": "R8",
+   "groupe": "tournant",
+   "canal": "IA",
+   "requete": "Freelance ou agence pour créer mon site vitrine à Annecy ?",
+   "page": "/blog/articles/webdesigner-annecy-ou-agence/",
+   "parcours": [
+    "/blog/articles/webdesigner-annecy-ou-agence/",
+    "/tarifs/"
+   ],
+   "premier_ecran": "reste",
+   "decision": "garde",
+   "phrase": "Chez MSD Media, une landing page démarre à 1 990 €, un site vitrine complet à 3 990 €.",
+   "page_phrase": "/tarifs/",
+   "objection": "Mon budget est de 2 000 à 3 000 € : le site vitrine démarre à 3 990 €, et mon confrère m'a recommandé un freelance qui sera sûrement moins cher.",
+   "question": "Existe-t-il une formule entre 2 000 et 3 000 € pour un site de 4 ou 5 pages, et avez-vous déjà fait un site pour un ostéopathe ou un autre professionnel de santé ?",
+   "rassure": "« Vous restez propriétaire du domaine. Le site vous appartient, sans abonnement obligatoire, et le code est standard : vous pouvez confier la suite à qui vous voulez. »",
+   "citation_verifiee": true,
+   "profil": "Ostéopathe qui s'installe à Annecy-le-Vieux, premier site vitrine, budget 2 000 à 3 000 €, hésite avec un freelance recommandé par un confrère"
+  }
+ ]
+}

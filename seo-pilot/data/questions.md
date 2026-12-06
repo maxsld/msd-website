@@ -10,8 +10,8 @@ Relevé automatique de `scripts/seo-pilot-questions.mjs` (Search Console, recher
 | … dont au-delà de la page 1 (meilleure position > 10) | 359 |
 | Groupes de questions | 238 |
 | Groupes au-delà de la page 1 | 171 |
-| Groupes sans section qui y répond sur la page qui se classe | 171 |
-| Groupes à traiter (section à ajouter ou à renforcer, ou page à créer) | 157 |
+| Groupes sans section qui y répond sur la page qui se classe | 168 |
+| Groupes à traiter (section à ajouter ou à renforcer, ou page à créer) | 156 |
 | Groupes venus de pages retirées (à juger, souvent hors zone) | 59 |
 | Lignes écartées comme bruit (veille, opérateurs, prompts collés) | 8 |
 
@@ -22,8 +22,8 @@ Couverture : « section » = un titre h2/h3 ou une question de FAQ de la page r�
 | Question (formulation la plus vue) | Var. | Impr. | Clics | Meilleure pos. | Page qui se classe | Couverture | Action |
 |---|---|---|---|---|---|---|---|
 | création site internet strasbourg | 39 | 512 | 0 | 11 | `/creation-site-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
-| audit référencement naturel annecy | 3 | 65 | 0 | 11.7 | `/audit-seo-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
-| creation site internet haute savoie | 7 | 55 | 0 | 38 | `/creation-site-web-annecy/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| audit référencement naturel annecy | 3 | 65 | 0 | 11.7 | `/audit-seo-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
+| creation site internet haute savoie | 7 | 55 | 0 | 38 | `/creation-site-web-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
 | audit site en ligne | 6 | 54 | 0 | 7 | `/outils/audit-site/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
 | agence de rédaction web strasbourg | 5 | 54 | 0 | 21.1 | `/agence-web-strasbourg/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
 | site internet chirurgien dentiste | 3 | 50 | 0 | 28 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
@@ -35,7 +35,7 @@ Couverture : « section » = un titre h2/h3 ou une question de FAQ de la page r�
 | gestion avis google cabinet médical | 1 | 27 | 0 | 40 | `/blog/articles/avis-google-medecin-que-repondre/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
 | cms agence web genève | 1 | 25 | 0 | 17.9 | `/agence-web-geneve/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
 | agence web collectivités annecy | 10 | 24 | 0 | 17 | `/agence-web-annecy/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
-| creation site internet 74 | 3 | 21 | 0 | 32 | `/creation-site-web-annecy/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
+| creation site internet 74 | 3 | 21 | 0 | 32 | `/creation-site-web-annecy/` | texte seulement | Ajouter une section (titre = la question, réponse dans la première phrase) |
 | création site internet médecin spécialiste strasbourg | 2 | 21 | 0 | 49.7 | `/agence-web-strasbourg/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
 | agence création site internet clermont | 2 | 17 | 0 | 51.8 | `/agence-web-annecy/` (via redirection) | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
 | web page seo audit | 1 | 15 | 0 | 63.3 | `/outils/audit-site/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
@@ -102,7 +102,7 @@ Couverture : « section » = un titre h2/h3 ou une question de FAQ de la page r�
 | site internet pour dentiste | 1 | 2 | 0 | 11 | `/site-web-dentiste/` | section | Renforcer la section existante (réponse en première phrase, preuves) |
 | modération avis en ligne dentiste | 1 | 2 | 0 | 13 | `/blog/articles/site-internet-dentiste-ce-qui-est-autorise/` | absente | Ajouter une section (titre = la question, réponse dans la première phrase) |
 
-… et 77 autres groupes dans `seo-pilot/data/questions.json`.
+… et 76 autres groupes dans `seo-pilot/data/questions.json`.
 
 ## Venus de pages retirées (à juger)
 
@@ -159,6 +159,7 @@ Impressions captées par des pages redirigées (villes hors zone retirées le 20
 | maillage interne c'est quoi | 3 | 0 | 4.3 | `/blog/articles/maillage-interne-guide-seo/` |
 | freelance junior site vitrine | 3 | 0 | 5 | `/blog/articles/agence-web-freelance-nocode-2026/` |
 | site web rapide 21 jours | 1 | 0 | 2 | `/creation-site-web-annecy/` |
+| audit référencement naturel ville-la-grand | 1 | 0 | 5 | `/audit-seo-annecy/` |
 | comment savoir si mon site est cité par perplexity ? | 1 | 0 | 5 | `/blog/articles/apparaitre-chatgpt-perplexity-google-ia/` |
 | outil de suivi core web vitals | 1 | 0 | 8 | `/blog/articles/core-web-vitals-guide-2026/` |
 | schema org structured data | 1 | 0 | 9 | `/blog/articles/schema-org-donnees-structurees-ia/` |

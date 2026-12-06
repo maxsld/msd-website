@@ -272,8 +272,8 @@
    "page": "/audit-seo-annecy/",
    "redirigee": false,
    "pages": 1,
-   "couverture": "absente",
-   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
    "requetes": [
     "audit référencement naturel annecy",
     "audit référencement naturel annecy-le-vieux",
@@ -289,8 +289,8 @@
    "page": "/creation-site-web-annecy/",
    "redirigee": false,
    "pages": 3,
-   "couverture": "texte seulement",
-   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "couverture": "section",
+   "action": "Renforcer la section existante (réponse en première phrase, preuves)",
    "requetes": [
     "creation site internet haute savoie",
     "création site web haute-savoie",
@@ -654,7 +654,7 @@
    "page": "/creation-site-web-annecy/",
    "redirigee": false,
    "pages": 2,
-   "couverture": "absente",
+   "couverture": "texte seulement",
    "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
    "requetes": [
     "creation site internet 74",
@@ -2778,8 +2778,8 @@
    "page": "/audit-seo-annecy/",
    "redirigee": false,
    "pages": 1,
-   "couverture": "absente",
-   "action": "Ajouter une section (titre = la question, réponse dans la première phrase)",
+   "couverture": "section",
+   "action": "Rien : déjà en page 1 avec une section",
    "requetes": [
     "audit référencement naturel ville-la-grand"
    ]

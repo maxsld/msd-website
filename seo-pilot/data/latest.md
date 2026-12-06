@@ -150,23 +150,21 @@ Avant = 28 jours précédant le changement ; après = à partir de J+3, jusqu'à
 
 | Page | Changement | Impressions / jour | Témoin | Effet net | Taux de clic | Position | Statut |
 |---|---|---|---|---|---|---|---|
-| /blog/articles/avis-google-medecin-que-repondre/ | 2026-11-30 | 37.0 → 17.0 (-54 %) | -19 % | -43 % | 1.6 → 0.0 % (témoin 0.6 → 0.0 %) | 9.3 → 10.5 | en cours (J+4) |
-| /blog/articles/combien-coute-landing-page-france-2026/ | 2026-11-30 | 15.6 → 7.0 (-55 %) | -19 % | -44 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 11.1 → 11.0 | en cours (J+4) |
-| /blog/articles/referencement-naturel-annecy/ | 2026-11-30 | 2.8 → 2.0 (-29 %) | -19 % | -12 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 7.2 → 9.5 | en cours (J+4) |
-| /blog/articles/maintenance-site-web-annecy/ | 2026-11-30 | 2.0 → 0.0 (-100 %) | -19 % | -100 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 6.1 → - | en cours (J+4) |
-| /audit-seo-annecy/ | 2026-11-30 | 6.8 → 1.0 (-85 %) | -19 % | -82 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 25.0 → 3.0 | en cours (J+4) |
-| /refonte-site-web-annecy/ | 2026-11-30 | 9.7 → 0.0 (-100 %) | -19 % | -100 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 54.1 → - | en cours (J+4) |
-| /creation-landing-page/ | 2026-11-23 | 2.2 → 6.8 (+205 %) | -18 % | +270 % | 0.0 → 0.0 % (témoin 0.6 → 0.5 %) | 17.9 → 22.5 | en cours (J+11) |
-| /creation-site-web-annecy/ | 2026-11-23 | 24.2 → 26.9 (+11 %) | -18 % | +35 % | 0.0 → 0.0 % (témoin 0.6 → 0.5 %) | 43.7 → 65.0 | en cours (J+11) |
-| /site-web-medecine-esthetique/ | 2026-11-23 | 0.4 → 0.8 (+75 %) | -18 % | +112 % | 8.3 → 0.0 % (témoin 0.6 → 0.5 %) | 32.3 → 11.2 | en cours (J+11) |
+| /blog/articles/avis-google-medecin-que-repondre/ | 2026-11-30 | 37.0 → 17.0 (-54 %) | -20 % | -43 % | 1.6 → 0.0 % (témoin 0.6 → 0.0 %) | 9.3 → 10.5 | en cours (J+4) |
+| /blog/articles/combien-coute-landing-page-france-2026/ | 2026-11-30 | 15.6 → 7.0 (-55 %) | -20 % | -44 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 11.1 → 11.0 | en cours (J+4) |
+| /blog/articles/referencement-naturel-annecy/ | 2026-11-30 | 2.8 → 2.0 (-29 %) | -20 % | -12 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 7.2 → 9.5 | en cours (J+4) |
+| /blog/articles/maintenance-site-web-annecy/ | 2026-11-30 | 2.0 → 0.0 (-100 %) | -20 % | -100 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 6.1 → - | en cours (J+4) |
+| /refonte-site-web-annecy/ | 2026-11-30 | 9.7 → 0.0 (-100 %) | -20 % | -100 % | 0.0 → 0.0 % (témoin 0.6 → 0.0 %) | 54.1 → - | en cours (J+4) |
+| /creation-landing-page/ | 2026-11-23 | 2.2 → 6.8 (+205 %) | -17 % | +269 % | 0.0 → 0.0 % (témoin 0.6 → 0.5 %) | 17.9 → 22.5 | en cours (J+11) |
+| /site-web-medecine-esthetique/ | 2026-11-23 | 0.4 → 0.8 (+75 %) | -17 % | +112 % | 8.3 → 0.0 % (témoin 0.6 → 0.5 %) | 32.3 → 11.2 | en cours (J+11) |
 | /blog/articles/landing-page-dispositif-medical/ | 2026-11-16 | 0.0 → 0.1 (-) | +1 % | - | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | - → 1.0 | en cours (J+18) |
 | /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ | 2026-11-16 | 6.6 → 6.1 (-9 %) | +1 % | -9 % | 1.6 → 1.1 % (témoin 0.7 → 0.6 %) | 12.2 → 29.3 | en cours (J+18) |
 | /blog/articles/agence-landing-page-site-web-france-msd-media/ | 2026-11-16 | 0.0 → 0.0 (-) | +1 % | - | 0.0 → 0.0 % (témoin 0.7 → 0.6 %) | - → - | en cours (J+18) |
 | /blog/articles/webdesigner-annecy-ou-agence/ | 2026-11-09 | 0.0 → 0.0 (-) | +66 % | - | 0.0 → 0.0 % (témoin 1.0 → 0.4 %) | - → - | trop peu de données (0 impr.) |
-| /realisations/merz-belotero/ | 2026-11-03 | 0.1 → 0.1 (+0 %) | +83 % | -45 % | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | 7.5 → 2.0 | trop peu de données (2 impr.) |
-| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 2026-11-03 | 0.0 → 4.6 (-) | +83 % | - | 0.0 → 2.3 % (témoin 0.6 → 0.4 %) | - → 6.5 | trop peu de données (130 impr.) |
-| /blog/articles/agences-landing-page-prix-france-2026/ | 2026-11-03 | 34.4 → 32.8 (-5 %) | +83 % | -48 % | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | 10.8 → 15.1 | mesurable |
-| /agence-web-munich/ | 2026-11-03 | 0.0 → 0.4 (-) | +83 % | - | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | - → 20.5 | trop peu de données (12 impr.) |
+| /realisations/merz-belotero/ | 2026-11-03 | 0.1 → 0.1 (+0 %) | +84 % | -46 % | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | 7.5 → 2.0 | trop peu de données (2 impr.) |
+| /blog/articles/publicite-chirurgie-esthetique-decret-2026/ | 2026-11-03 | 0.0 → 4.6 (-) | +84 % | - | 0.0 → 2.3 % (témoin 0.6 → 0.4 %) | - → 6.5 | trop peu de données (130 impr.) |
+| /blog/articles/agences-landing-page-prix-france-2026/ | 2026-11-03 | 34.4 → 32.8 (-5 %) | +84 % | -48 % | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | 10.8 → 15.1 | mesurable |
+| /agence-web-munich/ | 2026-11-03 | 0.0 → 0.4 (-) | +84 % | - | 0.0 → 0.0 % (témoin 0.6 → 0.4 %) | - → 20.5 | trop peu de données (12 impr.) |
 | / | 2026-11-02 | 15.0 → 7.5 (-50 %) | +82 % | -72 % | 4.1 → 10.4 % (témoin 0.7 → 0.5 %) | 8.6 → 7.5 | trop peu de données (211 impr.) |
 
 _Effet net = évolution de la page divisée par celle du témoin. Le taux de clic ne se compare qu'à position proche (moins d'une place d'écart) : sinon, c'est la position qui l'explique._

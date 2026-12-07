@@ -1,6 +1,6 @@
 name: Pilote SEO hebdomadaire
 
-# Chaque dimanche soir : relevés Search Console, GA4, Clarity (et Trends la veille du 1er lundi du mois),
+# Chaque dimanche soir : relevés Search Console, GA4, Clarity et Google Trends,
 # enregistrés dans seo-pilot/data/. L'agence SEO elle-même (seo-pilot/PROMPT.md et
 # .claude/agents/) tourne ensuite en routine Claude sur claude.ai le lundi à 3 h UTC,
 # avec l'abonnement de Maxens : elle lit ces relevés, corrige, contrôle et met en ligne.
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
 
     permissions:
       contents: write
@@ -75,14 +75,13 @@ jobs:
           CLARITY_API_TOKEN: ${{ secrets.CLARITY_API_TOKEN }}
         run: node scripts/seo-pilot-clarity.mjs
 
-      # La veille du 1er lundi du mois seulement : nourrit la revue éditoriale. Trends peut refuser, ce n'est pas bloquant.
-      - name: Relevé Google Trends (veille du 1er lundi du mois)
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 18 * * 0' }}
+      # Chaque dimanche : nourrit la revue éditoriale du 1er lundi (4 chances par mois d'avoir des chiffres frais).
+      # Trends refuse souvent (429) : le script réessaie (9 min au plus) puis reprend le dernier chiffre réussi
+      # avec sa date. Jamais bloquant pour les autres relevés.
+      - name: Relevé Google Trends
         continue-on-error: true
-        run: |
-          if [ "$(date -u -d tomorrow +%-d)" -le 7 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            node scripts/seo-pilot-trends.mjs
-          fi
+        timeout-minutes: 12
+        run: node scripts/seo-pilot-trends.mjs
 
       # Croise cibles, besoins, lieux et intentions (data/ai-prompts.json) et mesure ce que le site couvre.
       - name: Couverture des prompts IA

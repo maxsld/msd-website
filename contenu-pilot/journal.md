@@ -3,6 +3,7 @@
 Une ligne par post préparé, la plus récente en tête : `date · type · sujet · impressions attendues`. Jamais le texte d'un brouillon (dépôt public). Bilan mensuel le 1er lundi du mois.
 
 ## Posts
+2026-12-09 · retour d'expérience · page de gamme BELOTERO (Merz) : 5 produits présentés par zone du visage plutôt qu'en catalogue · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-07 · retour d'expérience · trois changements du chemin de contact en une semaine (téléphone retiré, « visio », réservation en 2 étapes), 0 demande · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-04 · récit perso / opinion · comparatif honnête des agences landing page : je me suis mis 3e sur 9 · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-02 · retour d'expérience · 5 FAQ des pages métier corrigées après relecture des textes officiels (honoraires, Ordre, toque, stat sans source) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)

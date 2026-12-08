@@ -148,7 +148,9 @@ body:not(.sector-page) main > :is(.hero, .hero-photo, .glossaire-simple, .cfg-he
 body:not(.sector-page) main > :is(.hero, .hero-photo):first-child > :first-child:not(#_):not(.section-tag),
 body:not(.sector-page) main > .hero:first-child .hero-intro__copy > :first-child:not(#_),
 body:not(.sector-page) main > .hero:first-child .blog-article-hero__row:not(#_),
-body:not(.sector-page) main > .hero:first-child .blog-article-hero__text > :first-child:not(#_) { margin-top: 0; padding-top: 0; }
+body:not(.sector-page) main > .hero:first-child .blog-article-hero__text > :first-child:not(#_):not(.section-tag) { margin-top: 0; padding-top: 0; }
+/* L'étiquette (« Réalisation ») garde son padding : sinon le texte touche le haut de la pastille */
+body:not(.sector-page) main > .hero:first-child .blog-article-hero__text > .section-tag:first-child:not(#_) { margin-top: 0; }
 @media (max-width: 820px) {
   body:not(.sector-page) main > :is(.hero, .hero-photo, .glossaire-simple, .cfg-hero-section, .tmpl-hero, .tpl-split, header, nav.breadcrumb):first-child:not(#_) { padding-top: 40px; }
 }

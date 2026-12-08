@@ -29,6 +29,7 @@ const ROUTES = {
   "/realisations/laurence-daien-maestripieri/": "/en/work/laurence-daien-maestripieri/",
   "/realisations/marie-troccaz/": "/en/work/marie-troccaz/",
   "/realisations/maxime-sciare/": "/en/work/maxime-sciare/",
+  "/realisations/merz-belotero/": "/en/work/merz-belotero/",
   "/realisations/merz-radiesse/": "/en/work/merz-radiesse/",
   "/realisations/merz-ultherapy-prime/": "/en/work/merz-ultherapy-prime/",
   "/realisations/nation-startup/": "/en/work/nation-startup/",

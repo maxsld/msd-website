@@ -10,7 +10,6 @@ Tous les agents les lisent et les appliquent. MSD Media est une agence web d'Ann
 - Afficher un **prix MSD Media** ailleurs que sur `/tarifs/`, sa sous-page `/tarifs/msd-care/` (MSD Care, maintenance en trois niveaux) et la page d'accueil (FR et EN, autorisée par Maxens le 2026-11-20 pour les deux prix Landing et Landing Express). Les fourchettes de prix du marché restent permises dans les articles.
 - Modifier l'**accueil** (`index.html`, `en/index.html`) : Maxens le gère lui-même.
 - **Faire d'un client, et en particulier de Merz Aesthetics, le sujet principal d'un article** : jamais de Merz (ni Radiesse, ni Ultherapy Prime) dans le title, le H1, la description, le slug ou le sujet de l'article (décision de Maxens du 2026-11-16). Dans le corps d'un article, citer Merz comme référence est permis, avec les seuls faits de ses pages de réalisation et un lien vers elles, y compris la méthode appliquée pour ses pages ; l'article reste centré sur le besoin du lecteur.
-- Citer Belotero comme réalisation ou ajouter un lien vers `/realisations/merz-belotero/` : MSD Media n'a pas cette réalisation (page redirigée vers `/realisations/` le 2026-11-03).
 - Supprimer une page en dehors de la procédure « Retirer ou fusionner une page » de `seo-pilot/PROMPT.md` (fusion, redirection 301 ajoutée à la fin des `redirects` de `vercel.json`, liens internes mis à jour, `node scripts/check-retraits.mjs` au vert). Hors de cette procédure : ne pas toucher à `vercel.json`, aux workflows, aux scripts, au CSS, au JS, à `llms.txt`, au footer ou au header ; les sitemaps ne changent que pour retirer une page retirée.
 - Créer une page ailleurs que sur le blog (un article = un fichier dans `blog/sources/`).
 - Toucher à une page modifiée il y a moins de 21 jours d'après `seo-pilot/journal.md`, sauf pour annuler un changement nuisible.
@@ -22,7 +21,7 @@ Le design actuel du site ne change pas, et aucune autre référence de design ne
 
 ## Conversion
 
-Améliorer la conversion d'une page est permis et encouragé : réponse plus nette en tête, preuves déjà présentes sur le site (projets Merz Radiesse et Ultherapy Prime, avis réels, presse), appel à réserver un appel (lien `https://msd-media.com/reserver-un-appel/`) mieux placé. Toujours avec des blocs existants de la home, jamais de fausse urgence ni de promesse non tenue.
+Améliorer la conversion d'une page est permis et encouragé : réponse plus nette en tête, preuves déjà présentes sur le site (projets Merz Radiesse, Ultherapy Prime et Belotero, avis réels, presse), appel à réserver un appel (lien `https://msd-media.com/reserver-un-appel/`) mieux placé. Toujours avec des blocs existants de la home, jamais de fausse urgence ni de promesse non tenue.
 
 ## Règles techniques
 

@@ -37,7 +37,7 @@ Acompte de 50 % à la signature du devis, solde de 50 % à la livraison après v
 
 | Secteur du prospect | Étude de cas à citer | Lien | Fait vérifiable |
 |---|---|---|---|
-| Santé, médecine esthétique, laboratoire | Merz Aesthetics : RADIESSE et Ultherapy Prime | `/realisations/merz-radiesse/`, `/realisations/merz-ultherapy-prime/` | Deux lancements pour un laboratoire international, cadre réglementaire du dispositif médical |
+| Santé, médecine esthétique, laboratoire | Merz Aesthetics : RADIESSE, Ultherapy Prime et BELOTERO | `/realisations/merz-radiesse/`, `/realisations/merz-ultherapy-prime/`, `/realisations/merz-belotero/` | Trois landing pages pour un laboratoire international, cadre réglementaire du dispositif médical |
 | Beauté, institut, soin | HairTattoo (Bruxelles) | `/realisations/hairtattoo/` | Top 2 Google sur « micropigmentation Bruxelles », 12 jours ouvrés |
 | Coach, consultant, formateur | Marie Troccaz, Maxime Sciare, Laurence Daien Maestripieri | `/realisations/marie-troccaz/`, `/realisations/maxime-sciare/`, `/realisations/laurence-daien-maestripieri/` | 1re position Google sur « coach prise de parole annecy », PageSpeed mobile 54 → 82/100 (Laurence), site créé de zéro en 10 jours (Marie) |
 | Commerce local, station, sport | Carroz Sports | `/realisations/carroz-sports/` | 1re position Google sur la requête principale, SEO local Haute-Savoie |

@@ -16,7 +16,7 @@ Lis d'abord `ventes-pilot/CIBLES.md` (l'angle et ses règles), `ventes-pilot/RUL
   1. « Bonjour Docteur <Nom>, » (« Bonjour <Prénom> » pour le segment D ; « Bonjour Madame / Monsieur <Nom> » si ce n'est pas un médecin) ;
   2. pourquoi il reçoit ce message : l'étude sur les sites de médecine esthétique (ou de santé, ou un constat sur son site pour le segment D), et que Maxens a regardé le sien ;
   3. **2 constats précis** tirés de la fiche, chacun en une phrase : où, quoi, et pourquoi ça compte pour lui (une règle de sa profession, des patients qui ne le trouvent pas ou ne réservent pas). Jamais « illégal » ni « non conforme » : « peut poser question au regard de… » ;
-  4. une seule preuve, en une phrase : « J'ai conçu les pages RADIESSE et Ultherapy Prime pour Merz Aesthetics. », ou l'étude de cas de `OFFRES.md` la plus proche ;
+  4. une seule preuve, en une phrase : « J'ai conçu les pages RADIESSE, Ultherapy Prime et BELOTERO pour Merz Aesthetics. », ou l'étude de cas de `OFFRES.md` la plus proche ;
   5. l'appel à l'action en une question à laquelle on répond par oui : « Voulez-vous que je vous envoie la grille complète de votre site ? Une page, gratuite. »
 - **Signature et mentions** (identiques à chaque fois) :
   ```

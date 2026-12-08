@@ -8,7 +8,6 @@ Il ne prouve pas qu'une affirmation est vraie : il repère les écarts avec le r
 Bloquant :
   - prix MSD Media hors de /tarifs/, /en/pricing/ (et MSD Care) et de l'accueil ;
   - délai présenté comme « contractuel » (les CGV disent « indicatif ») ;
-  - lien vers la réalisation Belotero ;
   - année de fondation autre que 2025 ;
   - clients en Allemagne.
 Avertissement (à relire, pas forcément faux) :
@@ -42,7 +41,6 @@ SELF = re.compile(r"MSD Media|MSD Care|chez nous|nos offres|notre offre|nos land
 
 BLOCKERS = [
     ('Délai dit contractuel (les CGV disent indicatif)', re.compile(r'(d[ée]lai|livraison|21 jours)[^.]{0,80}contractuel|contractuel[^.]{0,60}(d[ée]lai|21 jours)|contractual[^.]{0,40}(deadline|delivery)', re.I)),
-    ('Réalisation Belotero', re.compile(r'merz-belotero|r[ée]alisation[^.]{0,40}Belotero', re.I)),
     ('Année de fondation', re.compile(r'(fond[ée]e?|cr[ée]{2}e?|founded)\s+(en\s+|in\s+)?(?:\w+\s+)?(20(?:1\d|2[0-46-9]))', re.I)),
     ('Clients en Allemagne', re.compile(r'clients? (en|d\x27) ?Allemagne|clients in Germany', re.I)),
 ]

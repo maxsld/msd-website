@@ -1,3 +1,4 @@
+2026-12-11 · retour d'expérience · numéro ADELI remplacé par le RPPS : ce qu'un site de psychologue doit afficher (article mentions légales) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 # Journal de l'équipe contenu
 
 Une ligne par post préparé, la plus récente en tête : `date · type · sujet · impressions attendues`. Jamais le texte d'un brouillon (dépôt public). Bilan mensuel le 1er lundi du mois.

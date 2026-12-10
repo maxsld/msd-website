@@ -1,6 +1,6 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-09 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-06 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-10 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-07 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
@@ -21,13 +21,19 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
   - /blog/articles/meilleures-agences-landing-page/ : 0 → 13 impressions, position 67 → 61
   - /creation-site-web-rennes/ : 0 → 12 impressions, position 37 → 28
   - / : 6 → 17 impressions, position 9 → 10
+- **info** · 2026-12-07 : 288 impressions contre 225 d'habitude (+28 %), 1 clic(s), position 32.3. Hausse.
+  - /creation-site-web-annecy/ : 21 → 41 impressions, position 60 → 70
+  - /blog/articles/meilleures-agences-landing-page/ : 0 → 19 impressions, position 64 → 46
+  - / : 6 → 15 impressions, position 10 → 10
+  - /creation-site-web-rennes/ : 0 → 8 impressions, position 32 → 33
 
 ## Jour par jour (28 jours)
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
+| 2026-12-09 (provisoire) | 287 | 2 | 30.0 | 190 | 92 | 100 |
 | 2026-12-08 (provisoire) | 243 | 1 | 31.5 | 187 | 51 | 101 |
-| 2026-12-07 (provisoire) | 288 | 1 | 32.3 | 229 | 54 | 127 |
+| 2026-12-07 | 288 | 1 | 32.3 | 229 | 54 | 127 |
 | 2026-12-06 | 298 | 0 | 37.8 | 222 | 72 | 148 |
 | 2026-12-05 | 226 | 1 | 38.2 | 179 | 44 | 127 |
 | 2026-12-04 | 266 | 1 | 34.8 | 214 | 50 | 117 |
@@ -53,4 +59,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-14 | 308 | 1 | 36.3 | 237 | 69 | 203 |
 | 2026-11-13 | 293 | 1 | 35.6 | 236 | 56 | 160 |
 | 2026-11-12 | 266 | 3 | 33.6 | 210 | 56 | 130 |
-| 2026-11-11 | 332 | 3 | 36.6 | 259 | 72 | 193 |

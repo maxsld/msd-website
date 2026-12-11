@@ -1198,6 +1198,7 @@ function renderArticlePage(post, allPosts) {
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="content-language" content="fr-FR" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(post.seoTitle || `${post.title} | ${BRAND}`)}</title>
   <meta name="description" content="${escapeHtml(post.description)}" />
@@ -1333,6 +1334,7 @@ function renderBlogIndex(posts) {
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="content-language" content="fr-FR" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog MSD Media | SEO, Sites Web, Landing Pages & Conversion</title>
   <meta name="description" content="Articles MSD Media sur le SEO, la création de site web, les landing pages et la conversion. Guides concrets pour développer votre visibilité et vos résultats." />

@@ -2,8 +2,7 @@
  * google-index.mjs
  *
  * À chaque déploiement :
- *   1. Ping les sitemaps Google + Bing (aucun credential requis)
- *   2. Soumet les URLs récentes via IndexNow (Bing, Yandex…)
+ *   Soumet les URLs récentes via IndexNow (Bing, Yandex, Seznam…)
  *
  * Usage : node scripts/google-index.mjs [--days=7] [--dry-run]
  */
@@ -19,11 +18,6 @@ const ROOT = path.resolve(__dirname, "..");
 
 const SITE = "msd-media.com";
 const SITE_URL = `https://${SITE}`;
-
-const SITEMAPS = [
-  `${SITE_URL}/sitemap.xml`,
-  `${SITE_URL}/blog/sitemap.xml`,
-];
 
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY ?? "efce413a0bd22c8ad04ad561e64371e9";
 
@@ -60,28 +54,6 @@ function parseRecentUrls(xml) {
     const d = lastmods[i] ? new Date(lastmods[i]) : null;
     return !d || d >= cutoff;
   });
-}
-
-// ── Step 1 : Sitemap pings ────────────────────────────────────────────────────
-
-async function pingSitemaps() {
-  const engines = [
-    url => `https://www.google.com/ping?sitemap=${encodeURIComponent(url)}`,
-    url => `https://www.bing.com/ping?sitemap=${encodeURIComponent(url)}`,
-  ];
-
-  for (const sitemap of SITEMAPS) {
-    for (const buildPing of engines) {
-      const ping = buildPing(sitemap);
-      if (dryRun) { log(`[dry-run] ping → ${ping}`); continue; }
-      try {
-        const res = await fetch(ping);
-        log(`ping ${new URL(ping).hostname} ${sitemap} → ${res.status}`);
-      } catch (err) {
-        warn(`ping failed: ${err.message}`);
-      }
-    }
-  }
 }
 
 // ── Step 2 : IndexNow ─────────────────────────────────────────────────────────
@@ -125,10 +97,10 @@ async function submitIndexNow(urls) {
 async function main() {
   log(`Démarrage — fenêtre: ${days} jour(s), dry-run: ${dryRun}`);
 
-  // 1. Ping sitemaps
-  await pingSitemaps();
+  // Les pings de sitemap (google.com/ping, bing.com/ping) sont fermés depuis 2023 :
+  // Bing passe par IndexNow, Google par les sitemaps déclarés dans la Search Console.
 
-  // 2. Collecter URLs récentes depuis sitemaps locaux
+  // 1. Collecter URLs récentes depuis sitemaps locaux
   const urlSet = new Set();
   for (const file of ["sitemap.xml", "blog/sitemap.xml"]) {
     const xml = await readLocalSitemap(file);
@@ -138,7 +110,7 @@ async function main() {
     urls.forEach(u => urlSet.add(u));
   }
 
-  // 3. IndexNow (max 10 000 URLs par requête — largement suffisant)
+  // 2. IndexNow (max 10 000 URLs par requête — largement suffisant)
   await submitIndexNow([...urlSet]);
 
   log("Terminé.");

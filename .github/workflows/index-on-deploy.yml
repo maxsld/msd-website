@@ -27,7 +27,7 @@ jobs:
       - name: Wait for Vercel deploy
         run: sleep 90
 
-      # Ping sitemaps (Google + Bing) + IndexNow pour les URLs modifiées
+      # IndexNow (Bing, Yandex, Seznam) pour les URLs modifiées
       - name: Submit URLs
         run: node scripts/google-index.mjs --days=7
         env:

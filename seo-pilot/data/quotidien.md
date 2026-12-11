@@ -1,16 +1,11 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-10 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-07 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-11 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-08 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
 ## Alertes des 7 derniers jours complets
 
-- **info** · 2026-12-01 : 293 impressions contre 214 d'habitude (+37 %), 0 clic(s), position 34.2. Hausse.
-  - /creation-site-web-annecy/ : 13 → 54 impressions, position 54 → 68
-  - /creation-site-web-strasbourg/ : 11 → 23 impressions, position 45 → 39
-  - /blog/articles/site-internet-dentiste-ce-qui-est-autorise/ : 3 → 13 impressions, position 38 → 22
-  - /site-web-psychologue/ : 0 → 7 impressions, position 62 → 52
 - **info** · 2026-12-02 : 303 impressions contre 214 d'habitude (+42 %), 1 clic(s), position 32.8. Hausse.
   - /creation-site-web-annecy/ : 14 → 50 impressions, position 56 → 69
   - /agence-web-rennes/ : 4 → 15 impressions, position 30 → 35
@@ -31,8 +26,9 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
+| 2026-12-10 (provisoire) | 239 | 2 | 29.9 | 181 | 53 | 87 |
 | 2026-12-09 (provisoire) | 287 | 2 | 30.0 | 190 | 92 | 100 |
-| 2026-12-08 (provisoire) | 243 | 1 | 31.5 | 187 | 51 | 101 |
+| 2026-12-08 | 243 | 1 | 31.5 | 187 | 51 | 101 |
 | 2026-12-07 | 288 | 1 | 32.3 | 229 | 54 | 127 |
 | 2026-12-06 | 298 | 0 | 37.8 | 222 | 72 | 148 |
 | 2026-12-05 | 226 | 1 | 38.2 | 179 | 44 | 127 |
@@ -58,4 +54,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-15 | 267 | 0 | 39.6 | 227 | 38 | 199 |
 | 2026-11-14 | 308 | 1 | 36.3 | 237 | 69 | 203 |
 | 2026-11-13 | 293 | 1 | 35.6 | 236 | 56 | 160 |
-| 2026-11-12 | 266 | 3 | 33.6 | 210 | 56 | 130 |

@@ -4,7 +4,7 @@
 
 ## Message de Maxens au chef d'équipe (2026-12-12, soir)
 
-« Je t'ai mis à disposition un outil, OpenSEO Pro : utilise-le au maximum. Je veux voir une évolution, la courbe de référencement qui monte : plus d'impressions, plus de clics, du trafic, des gens, des clients. On va tout défoncer sur cet aspect-là. »
+« Je t'ai mis à disposition un outil, OpenSEO Pro : utilise-le au maximum. Je veux voir une évolution, la courbe de référencement qui monte : plus d'impressions, plus de clics, du trafic, des gens, des clients. On va tout défoncer sur cet aspect-là. » Et : « Je ne veux pas être premier qu'à Annecy, je veux être premier partout. On peut commencer par Annecy, mais le but c'est partout. » (Annecy d'abord, puis la France sur les landing pages et la santé esthétique : `STRATEGY.md`.)
 
 Ce que ça change dès ce passage :
 - OpenSEO d'abord à chaque décision (règles et plafonds relevés dans `OUTILS.md`) ;

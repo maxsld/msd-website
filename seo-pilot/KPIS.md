@@ -160,6 +160,10 @@ Levier surtout hors site (avis, actualités de la fiche, annuaires, liens) : qua
 | avis google médecin | 43 | top 20 | top 10 | top 10 |
 | agence landing page | 15 | top 10 | top 5 | top 3 |
 | combien coûte une landing page | 14 | top 10 | top 5 | top 5 |
+| création landing page | absente du top 50 | top 50 | top 20 | top 10 |
+| site internet médecin esthétique | absente du top 50 | top 50 | top 20 | top 10 |
+
+Ambition de Maxens : **1re place partout**, Annecy d'abord, puis la France sur les landing pages et la santé esthétique (`STRATEGY.md`). Les cibles de fin juin sont une étape, pas le plafond : une requête atteinte passe à la cible suivante (top 3, puis 1re place).
 
 ### Liens, IA et santé technique
 

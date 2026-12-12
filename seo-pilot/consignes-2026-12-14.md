@@ -48,3 +48,12 @@ Clics par page, 28 jours, 2026-11-12 → 2026-12-09 comparé à 2026-10-15 → 2
 ## Rapport Telegram
 
 Le verdict commence par ce sujet : d'où vient la perte de clics, chiffres à l'appui, ce qui a été fait, ce qui est attendu, et à quelle date. Pas de demande d'avis Google dans « À toi » : Maxens s'en occupe.
+
+## OpenSEO (ajout du 2026-12-12)
+
+Maxens a pris l'offre Pro d'OpenSEO pour ce passage (règles et plafonds dans `OUTILS.md`, section 2). Lis le solde avec `whoami` au début. S'il est actif, sers-t'en dans cet ordre :
+1. Pages de résultats Google réelles en France (location 2250, `fr`) pour les requêtes perdues par l'article avis Google médecin : qui a pris sa place, réponse IA, carte, pubs. C'est la base du diagnostic de l'action 1.
+2. Pages de résultats des pages en première page sans clic (action 3) : titres et descriptions affichés à côté des nôtres, avant de réécrire.
+3. Étude des concurrents et de leurs liens (`openseo-competitive-landscape`, `openseo-link-prospecting`) : 10 à 15 pistes de liens classées du plus facile au plus utile, qui vont dans « À toi ».
+4. Création d'un suivi de 20 requêtes clés, lancé à la main (pas de programmation automatique).
+Dans le rapport Telegram, une ligne : `OpenSEO : <dépensé> sur <B>, reste <solde>`.

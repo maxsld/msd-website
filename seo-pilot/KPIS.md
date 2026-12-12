@@ -168,7 +168,7 @@ Ambition de Maxens : **1re place partout**, Annecy d'abord, puis la France sur l
 ### Liens, IA et santé technique
 
 - **Domaines référents** : 100 au départ → 110 fin janvier, 120 fin mars, 135 fin juin (Siclem, leader de la carte à Annecy : 131).
-- **Visibilité IA** (suivi de 10 questions, ChatGPT, Gemini, Perplexity, AI Overview, AI Mode) : le chef fixe le point de départ au passage du 2026-12-14 avec le premier relevé complet, puis propose dans le rapport une cible de fin mars (nombre de questions où MSD Media est cité).
+- **Visibilité IA** (suivi de 10 questions × 5 moteurs : ChatGPT, Gemini, Perplexity, AI Overview, AI Mode). Départ (2026-12-12, 47 réponses) : MSD Media présent dans **7 réponses (15 %)**, sur **6 questions sur 10**, nommé dans 3 ; concurrents : Klorofile 6, Boondooa 5, Gemeos et Trend Design 4. Cibles : fin janvier 10 réponses ; fin mars 15 réponses (30 %) sur 8 questions ; fin juin 20 réponses (40 %), nommé dans 10.
 - **Audit OpenSEO mensuel** : 0 problème critique, 0 avertissement ; score de performance mobile ≥ 90 sur les pages à enjeu.
 
 ### Lecture
@@ -179,6 +179,20 @@ Ambition de Maxens : **1re place partout**, Annecy d'abord, puis la France sur l
 | Positions qui stagnent sur une requête cible | Contenu de la page propriétaire face aux 3 premiers résultats réels, liens internes |
 | Page qui chute de plus de 5 places | Diagnostic dans la semaine (concurrent, changement récent, mise à jour Google) |
 | Carte qui stagne deux semaines | Une action hors site précise dans « À toi » |
+
+## Projections chiffrées (2026-12-12)
+
+Calculées à partir de la Search Console : 28 jours au 2026-12-09 = **47 clics, 7 209 impressions, taux de clic 0,65 %** ; six mois plus tôt (12 juin → 9 juillet) = 36 clics, 4 388 impressions, 0,82 %. Les impressions ont pris **+64 % en six mois** (environ +8,6 % par mois), les clics +31 %. Formule : clics = impressions × taux de clic ; leads = clics × conversion ; clients = leads ÷ 4 (`KPIS.md`). Ce sont des scénarios pour se situer, pas des promesses.
+
+| Scénario | Hypothèse | Fin janv. 2027 | Fin mars 2027 | Fin juin 2027 | Fin oct. 2027 |
+|---|---|---|---|---|---|
+| **Prudent** | impressions +6 %/mois ; taux de clic 0,8 → 1,4 % ; conversion 2 % | 8 100 impr. · 65 clics | 9 100 · 91 | 10 800 · 130 | 13 700 · 192 (≈ 4 leads, 1 client/mois) |
+| **Central** | impressions +9 %/mois (rythme actuel) ; taux de clic 1,0 → 2,0 % ; conversion 2 → 2,5 % | 8 550 · 86 | 10 100 · 131 | 13 100 · 223 | 18 500 · 370 (≈ 9 leads, 2 clients/mois) |
+| **Ambitieux** | impressions +12 %/mois (pages nationales qui percent) ; taux de clic 1,2 → 2,8 % (top 3 sur les requêtes cibles) ; conversion 3 % | 9 000 · 108 | 11 300 · 181 | 15 900 · 350 | 25 000 · 700 (≈ 21 leads, 5 clients/mois) |
+
+Repères : le scénario prudent tient à peu près les minimums de ce fichier, le central les cibles, l'ambitieux correspond à la « 1re place partout » de Maxens. Le taux de clic est le levier le plus rapide : à impressions égales, passer de 0,65 % à 1,3 % double les clics.
+
+Chaque rapport Telegram situe le mois en cours face à ces trois courbes (au-dessus, entre, en dessous) avec les chiffres. Maxens veut **des chiffres à chaque fois** : chaque constat du rapport porte son nombre, son évolution et l'objectif qui va avec.
 
 ## KPI de chaque trimestre (le bilan)
 

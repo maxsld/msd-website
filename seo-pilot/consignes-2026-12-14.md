@@ -49,11 +49,30 @@ Clics par page, 28 jours, 2026-11-12 → 2026-12-09 comparé à 2026-10-15 → 2
 
 Le verdict commence par ce sujet : d'où vient la perte de clics, chiffres à l'appui, ce qui a été fait, ce qui est attendu, et à quelle date. Pas de demande d'avis Google dans « À toi » : Maxens s'en occupe.
 
-## OpenSEO (ajout du 2026-12-12)
+## OpenSEO : ce qui est déjà fait et acheté (2026-12-12, par Claude avec Maxens)
 
-Maxens a pris l'offre Pro d'OpenSEO pour ce passage (règles et plafonds dans `OUTILS.md`, section 2). Lis le solde avec `whoami` au début. S'il est actif, sers-t'en dans cet ordre :
-1. Pages de résultats Google réelles en France (location 2250, `fr`) pour les requêtes perdues par l'article avis Google médecin : qui a pris sa place, réponse IA, carte, pubs. C'est la base du diagnostic de l'action 1.
-2. Pages de résultats des pages en première page sans clic (action 3) : titres et descriptions affichés à côté des nôtres, avant de réécrire.
-3. Étude des concurrents et de leurs liens (`openseo-competitive-landscape`, `openseo-link-prospecting`) : 10 à 15 pistes de liens classées du plus facile au plus utile, qui vont dans « À toi ».
-4. Création d'un suivi de 20 requêtes clés, lancé à la main (pas de programmation automatique).
-Dans le rapport Telegram, une ligne : `OpenSEO : <dépensé> sur <B>, reste <solde>`.
+Maxens a pris l'offre Pro. Ne rachète pas ce qui suit : lis-le (gratuit) dans le projet OpenSEO msd-media.com (contexte, journal de recherche, suivis).
+
+**Réglages faits** : marché du projet passé en France / français ; marque « MSD Media » ; 10 concurrents et 10 pages clés dans le contexte ; section « fiche-google » (cid 542952958855036201).
+
+**Suivis automatiques en place** (lecture gratuite, à lire au début de chaque passage) :
+- Positions France, 19 requêtes (tracker `d4388bc2-3809-41bd-8927-ef09ff571523`) et Annecy, 15 requêtes (tracker `461fd91d-1958-415e-a2d5-1c8f4719b107`) : mobile, profondeur 50, chaque dimanche 23 h (Paris). Lire avec `get_rank_tracker`, l'évolution avec `get_rank_history`.
+- Carte Google (Local SEO, tracker créé dans l'interface) : MSD Media, 5 requêtes (agence web, création site internet, agence SEO, création site web, référencement naturel Annecy), grille de 25 points sur 8 km, chaque samedi. Lire avec `get_local_rank_tracker`.
+- Visibilité IA : 10 questions (Annecy, landing page, santé, IA) sur ChatGPT, Gemini, Perplexity, AI Overviews et AI Mode, chaque dimanche 21 h (Paris). Lire avec `get_ai_visibility_results`.
+- Audit du site (145 pages + Lighthouse sur 20) lancé le 2026-12-12 : lire avec `get_audit_issues`.
+Coût de ces suivis : environ 4 $ par mois au total. Le reste du budget sert aux analyses ponctuelles.
+
+**Constats du 2026-12-12** (SERP réelles, Google France et Annecy) :
+1. **Article avis Google médecin** (`/blog/articles/avis-google-medecin-que-repondre/`) : absent du top 30 sur « avis google médecin » (50/mois) et « supprimer avis google médecin » (70/mois, KD 0). En tête : caducee.net, veille-acteurs-sante, kipful.com, conseil-national.medecin.fr, lonasante.com (« Guide 2026 », n°1 sur supprimer), sanistas.com, medapulse.fr, reputaweb.fr, e-reputation.agency. Réponse IA de Google sur les deux. Les gagnants sont des guides pratiques « supprimer / signaler / répondre » datés 2026 et des sources santé.
+2. **« agence seo annecy » = 720 recherches/mois, KD 0, et « consultant seo annecy » = 210, KD 0** : les plus gros volumes locaux, et MSD absent du top 30. Search Console montre une cannibalisation : /audit-seo-annecy/ (97 impressions, position 40) et /seo-local-annecy/ (position 17). /seo-local-annecy/ n'a jamais été touchée et son titre (« SEO Local Annecy : Google Maps et Leads Qualifiés ») ne contient pas « agence SEO ».
+3. **Annecy organique** : référencement naturel annecy 5e, audit seo annecy 3e, refonte site internet annecy 8e, landing page annecy 2e ; absent du top 30 sur agence web annecy (320/mois), création site internet annecy (110), création site web annecy (90), agence digitale annecy. Sortlist et La Fabrique du Net (comparatifs d'agences) sont en tête sur agence web annecy.
+4. **Carte Google** (agence web annecy, grille 5x5 de 1,5 km) : MSD 1er seulement au point de son adresse, absent de 21 points sur 25. Siclem domine. Les fiches devant ont 20 à 77 avis contre 5.
+5. **Liens** : MSD 100 domaines référents ; Siclem 131, Julie Web Concept 116, Monsieur Mot-Clé 227, Boondooa 908 (surtout « réalisé par » en pied de page des sites clients). Annuaires communs aux concurrents et absents chez nous : top-agence-web.fr, resultat-seo.fr, agences-web-france.com, webmaster-autour-de-moi.fr, gowork.fr, top-developpeur-web.fr.
+6. **Volumes nationaux** : agence web strasbourg 480/mois (KD 20) ; agence web santé 70 ; création landing page 70 ; agence landing page 50 (MSD 11e) ; prix landing page 30 (MSD 19e).
+
+**Actions du passage, dans cet ordre** (en plus des actions 1 à 5 ci-dessus, qu'elles précisent) :
+- **A. Article avis Google médecin** : comparer avec lonasante, sanistas, medapulse (structure, date, étapes de suppression, modèles de réponse) et décider. Arrêter le test de conversion si la correction l'exige (autorisé). Titre et contenu orientés « supprimer / signaler / répondre », année 2026 visible.
+- **B. /seo-local-annecy/ devient la page « agence SEO Annecy »** : title, meta description, H1 et premier paragraphe visent « agence SEO Annecy » (et « consultant SEO »), en gardant le SEO local. Lien depuis /audit-seo-annecy/ avec l'ancre « agence SEO à Annecy » seulement si /audit-seo-annecy/ n'est plus gelée (changée le 2026-12-06 : gelée jusqu'au 2026-12-27, donc pas cette semaine). Base de départ à noter au journal.
+- **C. Titres des pages en première page sans clic** (action 3), en regardant les titres affichés à côté (SERP déjà achetées : relire le journal de recherche avant d'en racheter).
+- **D. « À toi » (pour Maxens, une ligne chacune, pas de demande d'avis)** : inscription aux annuaires de la liste 5 ; demander aux clients un lien « Site réalisé par MSD Media » en pied de page (Carroz et Maxime Sciare le font déjà) ; fiche Google : publications chaque semaine, horaires réels (la fiche affiche 24 h/24) ; viser une place dans les comparatifs Sortlist et La Fabrique du Net d'Annecy.
+Rapport Telegram : une ligne « Local » avec la grille de la carte (points visibles sur 25) et une ligne `OpenSEO : <dépensé> sur <B>, reste <solde>`.

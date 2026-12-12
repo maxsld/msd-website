@@ -45,6 +45,11 @@ Clics par page, 28 jours, 2026-11-12 → 2026-12-09 comparé à 2026-10-15 → 2
 
 5. **Suivi** : une ligne « Clics hors marque » dans le rapport Telegram, avec le chiffre de la semaine et la page qui pèse le plus.
 
+6. **Reste de l'audit OpenSEO du 2026-12-12** (le plus simple est fait, voir le journal du 2026-12-12) :
+   - titles de plus de 60 caractères sur des articles : /blog/articles/apparaitre-chatgpt-perplexity-google-ia/ (70), /blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/ (73), /template-landing-page/ (71), /blog/articles/coaching-maxime-sciare-dirigeant-agence/ (66). À raccourcir seulement si la page n'a pas de clics hors marque et n'est pas gelée, en passant par la source du générateur. L'article avis Google médecin (title 70, description 164) est traité au point 1 ;
+   - décalage de mise en page (CLS 0,19 sur ordinateur) sur /blog/articles/maxens-soldan/ : le texte se recale quand la police se charge, à confier au technicien (proposition seulement : un changement visuel demande l'accord de Maxens) ;
+   - relancer l'audit OpenSEO une fois par mois (premier lundi), pas plus.
+
 ## Rapport Telegram
 
 Le verdict commence par ce sujet : d'où vient la perte de clics, chiffres à l'appui, ce qui a été fait, ce qui est attendu, et à quelle date. Pas de demande d'avis Google dans « À toi » : Maxens s'en occupe.

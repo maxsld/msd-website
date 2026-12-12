@@ -38,13 +38,13 @@
   </url>
   <url>
     <loc>https://msd-media.com/tarifs/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://msd-media.com/tarifs/msd-care/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -260,7 +260,7 @@
   </url>
   <url>
     <loc>https://msd-media.com/affiliation/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
@@ -302,7 +302,7 @@
   </url>
   <url>
     <loc>https://msd-media.com/terms/politique-confidentialite.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
@@ -350,7 +350,7 @@
   </url>
   <url>
     <loc>https://msd-media.com/outils/audit-site/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -362,13 +362,13 @@
   </url>
   <url>
     <loc>https://msd-media.com/outils/generateur-llms-txt/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://msd-media.com/outils/apercu-google/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -390,13 +390,13 @@
   </url>
   <url>
     <loc>https://msd-media.com/en/pricing/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
   <url>
     <loc>https://msd-media.com/en/pricing/msd-care/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>
@@ -432,7 +432,7 @@
   </url>
   <url>
     <loc>https://msd-media.com/en/referral-program/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
@@ -522,7 +522,7 @@
   </url>
   <url>
     <loc>https://msd-media.com/en/legal/privacy-policy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>

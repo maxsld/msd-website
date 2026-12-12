@@ -126,6 +126,56 @@ Autres KPI mensuels :
 - **Requêtes commerciales en top 10** (liste dans `STRATEGY.md`) : +1 par mois au minimum.
 - **Avis Google** (action de Maxens, levier majeur du local et de la confiance) : **10 fin janvier, 15 fin avril, 20 fin octobre**, puis un avis par nouveau client livré. Uniquement de vrais clients, qui postent eux-mêmes : jamais d'avis achetés, échangés ou rédigés pour quelqu'un (illégal, et Google supprime les avis voire la fiche). Le chef le rappelle une fois par mois si on est en retard, avec la méthode de `seo-pilot/AVIS.md`.
 
+## Indicateurs OpenSEO (décision de Maxens du 2026-12-12)
+
+Maxens a pris OpenSEO Pro pour voir le référencement **monter semaine après semaine**, avant que les clics suivent. Ces indicateurs viennent des suivis programmés (lecture gratuite, `OUTILS.md`), relevés sur mobile. Ils ne remplacent pas les objectifs de clics, de leads et de clients ci-dessus : ils disent si on va dans le bon sens et où mettre l'effort. Une ligne dans chaque rapport Telegram, avec l'évolution depuis la semaine précédente.
+
+Point de départ : premiers relevés du 2026-12-12.
+
+### Carte Google à Annecy (suivi local, 25 points espacés de 2 km autour du 6 rue Paul Guiton)
+
+| Points où MSD Media apparaît | Départ | Fin janv. 2027 | Fin mars 2027 | Fin juin 2027 |
+|---|---|---|---|---|
+| « agence web annecy » | 1 / 25 | 5 | 10 | 15 |
+| « agence seo annecy », « création site internet annecy », « création site web annecy » (chacune) | 1 / 25 | 4 | 8 | 12 |
+
+Levier surtout hors site (avis, actualités de la fiche, annuaires, liens) : quand la carte stagne, « À toi » vise le levier qui manque, une action à la fois.
+
+### Positions à Annecy (suivi « Annecy », 15 requêtes)
+
+| | Départ | Fin janv. | Fin mars | Fin juin |
+|---|---|---|---|---|
+| Requêtes dans le top 10 | 4 (audit seo 2, landing page 2, référencement naturel 7, refonte 10) | 6 | 8 | 10 |
+| Requêtes dans le top 3 | 2 | 3 | 4 | 5 |
+| agence seo annecy | absente du top 50 | top 20 | top 10 | top 3 |
+| création site internet annecy | 50 | top 30 | top 20 | top 10 |
+| agence web annecy | absente du top 50 | top 50 | top 20 | top 10 |
+
+### Positions en France (suivi « France », 19 requêtes)
+
+| | Départ | Fin janv. | Fin mars | Fin juin |
+|---|---|---|---|---|
+| Requêtes dans le top 10 | 3 (marque, audit Strasbourg ×2) | 4 | 6 | 8 |
+| Requêtes dans le top 20 | 6 | 8 | 10 | 12 |
+| avis google médecin | 43 | top 20 | top 10 | top 10 |
+| agence landing page | 15 | top 10 | top 5 | top 3 |
+| combien coûte une landing page | 14 | top 10 | top 5 | top 5 |
+
+### Liens, IA et santé technique
+
+- **Domaines référents** : 100 au départ → 110 fin janvier, 120 fin mars, 135 fin juin (Siclem, leader de la carte à Annecy : 131).
+- **Visibilité IA** (suivi de 10 questions, ChatGPT, Gemini, Perplexity, AI Overview, AI Mode) : le chef fixe le point de départ au passage du 2026-12-14 avec le premier relevé complet, puis propose dans le rapport une cible de fin mars (nombre de questions où MSD Media est cité).
+- **Audit OpenSEO mensuel** : 0 problème critique, 0 avertissement ; score de performance mobile ≥ 90 sur les pages à enjeu.
+
+### Lecture
+
+| Ce que montrent les suivis | Ce que le chef fait faire |
+|---|---|
+| Positions en hausse, clics qui ne suivent pas | Titres et descriptions (taux de clic) |
+| Positions qui stagnent sur une requête cible | Contenu de la page propriétaire face aux 3 premiers résultats réels, liens internes |
+| Page qui chute de plus de 5 places | Diagnostic dans la semaine (concurrent, changement récent, mise à jour Google) |
+| Carte qui stagne deux semaines | Une action hors site précise dans « À toi » |
+
 ## KPI de chaque trimestre (le bilan)
 
 | Fin de trimestre | Ce qui doit être vrai au minimum |

@@ -2,6 +2,15 @@
 
 Écrites le 2026-12-12 en session locale, à la demande de Maxens. **À lire en premier : ce fichier passe avant le plan du 2026-12-14 noté dans le journal.**
 
+## Message de Maxens au chef d'équipe (2026-12-12, soir)
+
+« Je t'ai mis à disposition un outil, OpenSEO Pro : utilise-le au maximum. Je veux voir une évolution, la courbe de référencement qui monte : plus d'impressions, plus de clics, du trafic, des gens, des clients. On va tout défoncer sur cet aspect-là. »
+
+Ce que ça change dès ce passage :
+- OpenSEO d'abord à chaque décision (règles et plafonds relevés dans `OUTILS.md`) ;
+- les nouveaux objectifs sont dans `KPIS.md`, section « Indicateurs OpenSEO », avec leur point de départ du 2026-12-12 ;
+- le rapport Telegram montre ces indicateurs et leur évolution (voir plus bas), pour que Maxens voie la progression chaque semaine.
+
 ## La priorité unique du passage
 
 Maxens : les clics Google et les clics hors marque sont sous le minimum de décembre (`KPIS.md`), « ce n'est pas normal », c'est **la priorité à redresser**, et ce qui clique encore est **à stabiliser et à garder au maximum**. Il veut lundi une analyse complète et des actions, pas un report.
@@ -53,6 +62,8 @@ Clics par page, 28 jours, 2026-11-12 → 2026-12-09 comparé à 2026-10-15 → 2
 ## Rapport Telegram
 
 Le verdict commence par ce sujet : d'où vient la perte de clics, chiffres à l'appui, ce qui a été fait, ce qui est attendu, et à quelle date. Pas de demande d'avis Google dans « À toi » : Maxens s'en occupe.
+
+Ajouter un bloc **« Indicateurs OpenSEO »** (à garder chaque semaine) : carte « agence web annecy » X/25 ; requêtes Annecy en top 10 ; requêtes France en top 10 et top 20 ; la plus forte hausse et la plus forte baisse de la semaine ; domaines référents ; visibilité IA (point de départ cette semaine). Chaque chiffre avec son évolution et l'objectif de fin janvier de `KPIS.md`.
 
 ## OpenSEO : ce qui est déjà fait et acheté (2026-12-12, par Claude avec Maxens)
 

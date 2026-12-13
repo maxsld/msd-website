@@ -4,6 +4,7 @@
 Une ligne par post préparé, la plus récente en tête : `date · type · sujet · impressions attendues`. Jamais le texte d'un brouillon (dépôt public). Bilan mensuel le 1er lundi du mois.
 
 ## Posts
+2026-12-14 · retour d'expérience · 17 domaines qui pointent vers MSD Media contre 24 à 503 chez 4 agences, annuaires gratuits et objectif 30 fin janvier · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-09 · retour d'expérience · page de gamme BELOTERO (Merz) : 5 produits présentés par zone du visage plutôt qu'en catalogue · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-07 · retour d'expérience · trois changements du chemin de contact en une semaine (téléphone retiré, « visio », réservation en 2 étapes), 0 demande · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-04 · récit perso / opinion · comparatif honnête des agences landing page : je me suis mis 3e sur 9 · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)

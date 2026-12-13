@@ -38,7 +38,8 @@ Verdict (2026-12-06) : passage avancé du lundi 2026-12-07 (1er lundi de décemb
 ### 2026-12-13 : liens et annuaires (hors site, demande de Maxens)
 - Départ : 17 domaines référents propres (OpenSEO, profil sans spam) contre Siclem 24, Julie Web Concept 27, Monsieur Motclé 74, Boondooa 503. Objectifs : 30 fin janvier, 45 fin mars.
 - Envoyé : fiche gratuite top-agence-web.fr (Annecy) et top-developpeur-web.fr (même réseau, traitement annoncé sous 2 h, pas de confirmation à l'écran) ; revendication thewebcards.com (lien de confirmation envoyé à maxens.soldan@msd-media.com, valable 30 min).
-- À finir par Maxens : Prestavis (formulaire rempli, case Cloudflare et envoi), pros-de-la-visibilite.fr (brouillon Gmail à François Tréca), digilowcost.com (compte à créer), Crunchbase, Behance, Prestamatch (comptes).
+- Fait par Maxens le 2026-12-13 : Prestavis (inscription envoyée, confirmée par e-mail) et thewebcards (domaine confirmé, profil à 35 %, en attente de la revue éditoriale ; slogan, présentation, expertises, équipe, budget et langues à remplir dès que « Modifier ma fiche » s'ouvre).
+- À finir par Maxens : pros-de-la-visibilite.fr (brouillon Gmail à François Tréca), digilowcost.com (compte à créer), Crunchbase, Behance, Prestamatch (comptes).
 - Écartés : resultat-seo.fr (payant, 25 €), gowork.fr (ajout conditionné à une note de sa propre entreprise), webmaster-autour-de-moi.fr (site d'une agence concurrente), pixbid.net (plateforme de liens, compte requis) ; agences-web-france.com, quel-est-le-meilleur.pro et horairesdouverture24.fr se remplissent seuls depuis Google Maps.
 - Point bloquant possible : le SIREN 988 083 416 est « non diffusible » à l'INSEE, ce qui peut faire refuser les annuaires qui vérifient au registre (Prestavis l'exige).
 - Bilan : nombre de domaines référents au relevé OpenSEO du 2027-01-04.

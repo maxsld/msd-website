@@ -35,6 +35,14 @@ Hors entrées : le 2026-12-12, Maxens fait des clics Google et des clics hors ma
 
 Verdict (2026-12-06) : passage avancé du lundi 2026-12-07 (1er lundi de décembre), relevé frais du 2026-12-06 (28 jours au 2026-12-03). Le site est plus vu (7 865 impressions, 588 requêtes, 101 en top 10) mais les clics reculent pour la 3e semaine (82 → 79 → 77 → 62) et la perte est hors marque : 34 clics hors marque par page d'entrée contre 50, 10 clics sur la dernière semaine complète (23 → 13 → 15 → 10). Le maillon le plus faible est impressions → clics hors marque (taux de clic 0,79 % ; 10 requêtes commerciales en top 10 à 0 clic), aggravé par la première vraie perte de position de l'article avis Google (7,7 → 10,6 ; 22 → 14 clics), en test depuis le 2026-11-30. Derrière : 62 clics → 23 visites GA4 → 2 intentions → 0 lead, et une page de réservation en deux étapes (2026-12-05) probablement bloquée par la CSP (technicien, simulation locale). Aucune alerte confirmée dans la veille quotidienne ; la marque tient (« msd media » 4,1). Sources : Search Console, GA4, quotidien.md, audit technique.
 
+### 2026-12-13 : liens et annuaires (hors site, demande de Maxens)
+- Départ : 17 domaines référents propres (OpenSEO, profil sans spam) contre Siclem 24, Julie Web Concept 27, Monsieur Motclé 74, Boondooa 503. Objectifs : 30 fin janvier, 45 fin mars.
+- Envoyé : fiche gratuite top-agence-web.fr (Annecy) et top-developpeur-web.fr (même réseau, traitement annoncé sous 2 h, pas de confirmation à l'écran) ; revendication thewebcards.com (lien de confirmation envoyé à maxens.soldan@msd-media.com, valable 30 min).
+- À finir par Maxens : Prestavis (formulaire rempli, case Cloudflare et envoi), pros-de-la-visibilite.fr (brouillon Gmail à François Tréca), digilowcost.com (compte à créer), Crunchbase, Behance, Prestamatch (comptes).
+- Écartés : resultat-seo.fr (payant, 25 €), gowork.fr (ajout conditionné à une note de sa propre entreprise), webmaster-autour-de-moi.fr (site d'une agence concurrente), pixbid.net (plateforme de liens, compte requis) ; agences-web-france.com, quel-est-le-meilleur.pro et horairesdouverture24.fr se remplissent seuls depuis Google Maps.
+- Point bloquant possible : le SIREN 988 083 416 est « non diffusible » à l'INSEE, ce qui peut faire refuser les annuaires qui vérifient au registre (Prestavis l'exige).
+- Bilan : nombre de domaines référents au relevé OpenSEO du 2027-01-04.
+
 ### 2026-12-12 : corrections de l'audit OpenSEO (demande de Maxens)
 - Source : audit OpenSEO du 2026-12-12 (145 pages, 0 problème critique, 0 avertissement, 18 « info »).
 - Hiérarchie des titres : un H2 invisible (classe msd-visually-hidden, aucun changement visuel) ajouté avant le premier H3 sur /tarifs/, /tarifs/msd-care/, /affiliation/, /terms/politique-confidentialite.html et leurs versions anglaises (/en/pricing/, /en/pricing/msd-care/, /en/referral-program/, /en/legal/privacy-policy.html). Les pages sautaient de H1 à H3.

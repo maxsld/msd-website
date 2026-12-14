@@ -7,14 +7,14 @@ image: "https://msd-media.com/assets/img/stock/photo-1576091160399-112ba8d25d1d.
 tags: ["avis Google médecin", "e-réputation médecin", "secret médical", "Google Business Profile", "déontologie médicale", "site web santé", "MSD Media"]
 slug: "avis-google-medecin-que-repondre"
 keyword: "supprimer avis google médecin"
-updated: "2026-10-18"
+updated: "2026-12-14"
 category: "Santé"
 ---
 ## Réponse courte
 
 Un médecin ne peut pas supprimer lui-même un avis Google : il peut le signaler à Google, qui le retire s'il enfreint ses règles (faux avis, propos injurieux, informations personnelles, contenu hors sujet), puis faire appel en cas de refus. Un avis diffamatoire ou injurieux peut aussi être retiré pour motif juridique, ou en justice dans un délai de trois mois. Un avis négatif mais sincère, en revanche, reste en ligne : il faut alors y répondre, sans jamais rien révéler qui relève du secret médical, pas même le fait que l'auteur est votre patient.
 
-*Cet article décrit l'état des textes au 18 octobre 2026. Il ne remplace ni l'avis de votre conseil départemental de l'Ordre, ni celui d'un avocat.*
+*Cet article décrit l'état des textes au 18 octobre 2026 ; la procédure de signalement de Google a été revérifiée le 14 décembre 2026. Il ne remplace ni l'avis de votre conseil départemental de l'Ordre, ni celui d'un avocat.*
 
 Votre site de cabinet reprend des avis de patients ou affiche un widget Google ? Cela peut vous exposer (voir [la section « Fiche Google et site internet »](https://msd-media.com/blog/articles/avis-google-medecin-que-repondre/#fiche-google-et-site-internet-deux-regles-differentes) plus bas). [Réserver une visio de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
 
@@ -23,6 +23,14 @@ Votre site de cabinet reprend des avis de patients ou affiche un widget Google ?
 ## Comment supprimer un avis Google quand on est médecin ?
 
 Seul Google peut retirer un avis. Le médecin, lui, peut le signaler, faire appel et, si l'avis est illicite, engager une procédure. Voici la démarche dans l'ordre.
+
+Le recours dépend du type d'avis :
+
+| Type d'avis | Ce que vous pouvez faire | Délai |
+|---|---|---|
+| Négatif mais sincère | Y répondre sans rien révéler de la consultation. L'avis reste en ligne. | Pas de délai imposé |
+| Faux avis, hors sujet, injurieux ou contenant des informations personnelles | Le signaler depuis votre fiche, puis faire appel en cas de refus (jusqu'à 10 avis à la fois) | Examen par Google : en général plusieurs jours |
+| Diffamatoire ou injurieux | Formulaire de Google pour raisons juridiques, puis mise en demeure et action en justice | Action à engager dans les trois mois suivant la publication |
 
 **1. Vérifiez que l'avis enfreint une règle.** Un avis négatif mais sincère ne sera pas retiré : la liberté d'expression du patient l'emporte. Le [règlement de Google sur les contenus](https://support.google.com/contributionpolicy/answer/7400114?hl=fr) exclut en revanche les avis qui ne reposent pas sur une expérience réelle, le harcèlement, les propos injurieux ou discriminatoires, les informations personnelles et les contenus hors sujet. Un avis laissé par quelqu'un qui n'a jamais consulté, ou rédigé par un concurrent, entre dans ces cas.
 
@@ -130,6 +138,10 @@ Un médecin ne peut pas le supprimer lui-même. Il le signale depuis sa fiche d'
 ### Que faire si Google refuse de supprimer un avis diffamatoire ?
 
 Faites d'abord appel depuis l'outil de gestion des avis, puis utilisez le formulaire de Google pour signaler un contenu pour des raisons juridiques. Si l'avis reste en ligne, la voie judiciaire est possible : mise en demeure de l'auteur, notification à l'hébergeur, puis action en diffamation ou en injure publique, à engager dans les trois mois suivant la publication.
+
+### Combien de temps faut-il pour faire supprimer un avis Google ?
+
+Google indique que l'examen d'un signalement prend en général plusieurs jours. Le statut se suit dans l'outil de gestion des avis : décision en attente, aucune règle enfreinte, ou dossier escaladé. En cas de refus, un appel est possible et la réponse arrive par e-mail. Une action en justice pour diffamation ou injure publiques doit, elle, être engagée dans les trois mois suivant la publication.
 
 ### Un médecin peut-il demander à ses patients de laisser un avis Google ?
 

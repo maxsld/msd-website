@@ -4,11 +4,9 @@
   // Compléter les deux bords de la rangée sur les grands écrans, sans déplacer les cinq projets centraux.
   var recentGrid = document.querySelector('.recent__grid');
   if (recentGrid) {
+    // Les cartes ajoutées répètent les mockups photo de la rangée, dans le même ordre, comme une boucle :
+    // à gauche on remonte depuis le dernier projet, à droite on repart du premier.
     var recentCards = Array.from(recentGrid.children);
-    var recentSources = recentCards.map(function (card) { return card.querySelector('img').getAttribute('src'); });
-    var extraProjects = Array.from(document.querySelectorAll('.work__grid .work__item img')).filter(function (image) {
-      return recentSources.indexOf(image.getAttribute('src')) === -1;
-    });
     var recentPairs = -1;
     var fillRecentGrid = function () {
       var cardWidth = recentCards[0].getBoundingClientRect().width;
@@ -19,7 +17,10 @@
       recentPairs = pairs;
       recentGrid.querySelectorAll('[data-recent-extra]').forEach(function (card) { card.remove(); });
       for (var i = 0; i < pairs * 2; i++) {
-        var source = extraProjects[i % extraProjects.length] || recentCards[i % recentCards.length].querySelector('img');
+        var step = Math.floor(i / 2);
+        var count = recentCards.length;
+        var index = i % 2 === 0 ? count - 1 - (step % count) : step % count;
+        var source = recentCards[index].querySelector('img');
         var card = document.createElement('div');
         card.className = 'recent__card';
         card.setAttribute('data-recent-extra', '');

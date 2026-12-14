@@ -358,3 +358,10 @@ body:not(.sector-page) main > :first-child .blog-article-cover:not(#_) { margin-
   .blog-article-page .blog-ai-summary .ai-proof__btn:not(#_) { flex: 1; justify-content: center; }
   .blog-article-page .blog-ai-summary .ai-proof__btn:not(#_) span { white-space: nowrap; font-size: .8rem; }
 }
+
+/* Pages outils : responsive.css ajoute une marge latérale au body sur mobile, absente de l'accueil ; sections alignées sur la home */
+body.tools-page:not(#_) { padding-inline: 0; }
+body.tools-page:not(#_) > .booking-section, body.tools-page:not(#_) > .site-footer { width: 100%; margin-left: 0; margin-right: 0; }
+body.tools-page:not(#_) .review-video { width: auto; border-radius: var(--radius); }
+body.tools-page:not(#_) .avis-card { min-width: 0; }
+body.tools-page:not(#_) :is(#environnement, #avis, #faq) { letter-spacing: normal; }

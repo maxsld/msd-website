@@ -65,10 +65,10 @@ Source : OpenSEO, profil de liens « un lien par domaine », liens de spam masqu
 
 | Site | Force | Lien suivi | Chez | Démarche |
 |---|---|---|---|---|
-| aifluence.fr, « agences SEO Auvergne-Rhône-Alpes » | 25 | oui | Siclem | demander l'ajout à l'auteur |
-| startupill.com, « best Rhône-Alpes SEO startups » | 41 | oui | Boondooa | demander l'ajout |
-| strategieseo.fr, « trouver une agence de référencement à Dijon » | 35 | oui | Motclé | proposer une page équivalente pour Annecy |
-| uclic.fr, « agence SEO locale » | 38 | non | Motclé | demander l'ajout |
+| aifluence.fr, « agences SEO Auvergne-Rhône-Alpes » | 25 | oui | Siclem | formulaire rempli le 2026-12-14, bloqué : un lien réciproque vers aifluence.fr/annuaire/ est obligatoire sur msd-media.com (accord de Maxens requis) |
+| startupill.com, « best Rhône-Alpes SEO startups » | 41 | oui | Boondooa | e-mail envoyé le 2026-12-14 à editor@startupill.com ; aucune procédure d'ajout publiée, réponse possiblement payante |
+| strategieseo.fr, « trouver une agence de référencement à Dijon » | 35 | oui | Motclé | aucun contact trouvé (page contact en 404) ; la page ne liste pas d'agences : abandonné |
+| uclic.fr, « agence SEO locale » | 38 | non | Motclé | abandonné : agence concurrente qui se classe elle-même, page Lyon seulement |
 | marmotte.com, actualités Haute-Savoie | 17 | non | Julie | proposer les articles du blog |
 | ueni.com (blog) | 57 | oui | Motclé | cité pour une statistique : se gagne avec des articles chiffrés |
 

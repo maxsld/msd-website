@@ -2071,6 +2071,16 @@
       "source": "/blog/articles/creer-landing-page-21-jours",
       "destination": "https://msd-media.com/blog/articles/creer-landing-page-21-jours/",
       "permanent": true
+    },
+    {
+      "source": "/blog/articles/coaching-maxime-sciare-dirigeant-agence",
+      "destination": "/realisations/maxime-sciare/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/articles/coaching-maxime-sciare-dirigeant-agence/",
+      "destination": "/realisations/maxime-sciare/",
+      "permanent": true
     }
   ],
   "headers": [

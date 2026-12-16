@@ -16,7 +16,7 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
-| 2026-12-15 (provisoire) | 116 | 0 | 32.6 | 96 | 19 | 50 |
+| 2026-12-15 (provisoire) | 289 | 0 | 28.9 | 210 | 69 | 115 |
 | 2026-12-14 (provisoire) | 250 | 1 | 33.6 | 205 | 42 | 98 |
 | 2026-12-13 | 277 | 0 | 33.5 | 199 | 75 | 114 |
 | 2026-12-12 | 241 | 0 | 33.0 | 182 | 58 | 114 |

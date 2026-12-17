@@ -1,23 +1,21 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-16 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-13 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-17 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-14 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
 ## Alertes des 7 derniers jours complets
 
-- **info** · 2026-12-07 : 288 impressions contre 225 d'habitude (+28 %), 1 clic(s), position 32.3. Hausse.
-  - /creation-site-web-annecy/ : 21 → 41 impressions, position 60 → 70
-  - /blog/articles/meilleures-agences-landing-page/ : 0 → 19 impressions, position 64 → 46
-  - / : 6 → 15 impressions, position 10 → 10
-  - /creation-site-web-rennes/ : 0 → 8 impressions, position 32 → 33
+Aucune : tous les jours sont à moins de 25 % de la normale.
+
 
 ## Jour par jour (28 jours)
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
+| 2026-12-16 (provisoire) | 226 | 2 | 35.4 | 172 | 49 | 132 |
 | 2026-12-15 (provisoire) | 289 | 0 | 28.9 | 210 | 69 | 115 |
-| 2026-12-14 (provisoire) | 250 | 1 | 33.6 | 205 | 42 | 98 |
+| 2026-12-14 | 250 | 1 | 33.6 | 205 | 42 | 98 |
 | 2026-12-13 | 277 | 0 | 33.5 | 199 | 75 | 114 |
 | 2026-12-12 | 241 | 0 | 33.0 | 182 | 58 | 114 |
 | 2026-12-11 | 220 | 2 | 30.4 | 171 | 46 | 98 |
@@ -43,4 +41,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-21 | 202 | 1 | 34.1 | 161 | 40 | 130 |
 | 2026-11-20 | 240 | 2 | 29.6 | 176 | 62 | 121 |
 | 2026-11-19 | 285 | 0 | 28.2 | 220 | 64 | 135 |
-| 2026-11-18 | 416 | 1 | 30.6 | 341 | 71 | 310 |

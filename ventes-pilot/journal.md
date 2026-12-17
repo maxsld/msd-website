@@ -19,6 +19,7 @@ Rendez-vous Cal.com « Réservez un appel avec le fondateur » de décembre 2025
 
 Une ligne par lot (mardi et jeudi), la plus récente en tête, sans aucun nom : date, semaine d'envoi, segments, zone, candidats audités et retenus. Sert à faire tourner les zones.
 
+2026-12-17 · lot pour la semaine du 21/12 · segments A×3, C×1, D×1 cherchés · zone Bordeaux (reportée) · 0 candidat audité, 0 retenu (sites bloqués par le réseau de la session, citations invérifiables : aucun prospect créé)
 2026-12-15 · lot pour la semaine du 21/12 · segments A×3, B×1, D×1 cherchés · zone Bordeaux (reportée) · 0 candidat audité, 0 retenu (sites bloqués par le réseau de la session, citations invérifiables : aucun prospect créé)
 2026-12-10 · lot pour la semaine du 14/12 · segments A×3, C×1, D×1 cherchés · zone Bordeaux (reportée) · 0 candidat audité, 0 retenu (sites bloqués par le réseau de la session, citations invérifiables : aucun prospect créé)
 2026-12-08 · lot pour la semaine du 14/12 · segments A×3, B×1, D×1 cherchés · zone Bordeaux · 0 candidat audité, 0 retenu (sites bloqués par le réseau de la session, citations invérifiables : aucun prospect créé)

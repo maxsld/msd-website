@@ -1,3 +1,4 @@
+2026-12-18 · retour d'expérience · les IA répètent des erreurs écrites sur mes fiches d'annuaires (confinement, 2 tours de retours, 14 jours) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-11 · retour d'expérience · numéro ADELI remplacé par le RPPS : ce qu'un site de psychologue doit afficher (article mentions légales) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 # Journal de l'équipe contenu
 

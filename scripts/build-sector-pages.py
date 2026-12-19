@@ -136,6 +136,10 @@ def card_sections(d):
     for sec in d['cards']:
         items = []
         for c in sec['cards']:
+            if c.get('img'):
+                # Carte réalisation avec mockup : composant .work__item de l'accueil
+                items.append(f'          <a class="work__item" href="{c["href"]}"><img width="{c["img_w"]}" height="{c["img_h"]}" src="{c["img"]}" alt="{esc(c.get("alt", ""))}" loading="lazy"><div class="work__body"><div><h3>{c["title"]}</h3><p>{c["text"]}</p></div><span class="round-btn"><svg><use href="#i-chevron"/></svg></span></div></a>')
+                continue
             num = f'<span class="scard__num">{c["num"]}</span>' if c.get('num') else ''
             link = f'<span class="scard__link">{esc(c["link"] or "Voir la page")} <svg><use href="#i-arrow"/></svg></span>' if c.get('href') else ''
             inner = f'{num}<h3>{c["title"]}</h3><p>{c["text"]}</p>{link}'
@@ -147,10 +151,11 @@ def card_sections(d):
         intro = ''.join(f'\n        <p class="sub">{p}</p>' for p in sec['intro'])
         outro = ''.join(f'\n        <p class="scards__outro">{p}</p>' for p in sec.get('outro', []))
         sid = f' id="{sec["id"]}"' if sec.get('id') else ''
+        mockups = ' scards__grid--mockups' if sec['cards'] and all(c.get('img') for c in sec['cards']) else ''
         out.append(f'''    <section class="scards"{sid}>
       <div class="container">
         <h2 class="h2">{sec['title']}</h2>{intro}
-        <div class="scards__grid scards__grid--{min(len(sec['cards']), 5)}">
+        <div class="scards__grid scards__grid--{min(len(sec['cards']), 5)}{mockups}">
 {chr(10).join(items)}
         </div>{outro}
       </div>

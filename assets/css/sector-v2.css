@@ -38,6 +38,8 @@ a.scard:hover { background: #efeff1; transform: translateY(-2px); }
 .scard__link svg { width: 14px; height: 14px; transition: transform .25s ease; }
 a.scard:hover .scard__link svg { transform: translateX(3px); }
 .scards__outro { margin-top: 1.6rem; font-size: 1rem; }
+.scards__grid--mockups { gap: 40px 24px; }
+.scards__grid--mockups .work__body p { white-space: normal; overflow: visible; }
 .scards__outro a { color: var(--heading); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Visuels animés propres aux secteurs ---------- */

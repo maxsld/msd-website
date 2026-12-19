@@ -413,3 +413,13 @@ html:not(.js) .tab.is-active::after { content: ""; position: absolute; left: 0; 
 @media (max-width: 560px) {
   .eco__stats { grid-template-columns: 1fr; }
 }
+
+/* Cartes « Tout ce dont votre site a besoin », mobile : le cadre de l'illustration grandit avec son contenu
+   (le format 16/10 rognait le texte, les barres et les boutons), le code et le texte barré tiennent sur la largeur. */
+@media (max-width: 680px) {
+  .feat > .viz:not(#_) { aspect-ratio: auto; height: auto; min-height: 219px; }
+  .viz--copy .viz-doc:not(#_) { width: 100%; }
+  .viz-doc__before:not(#_) { white-space: nowrap; font-size: .78rem; }
+  .viz--code .viz-editor:not(#_) { width: 100%; }
+  .viz-editor pre:not(#_) { font-size: .68rem; padding: 14px; }
+}

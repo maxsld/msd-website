@@ -123,7 +123,7 @@ main.container:not(#_) > * { max-width: 860px; }
 .legal-page .site-footer:not(#_) .footer-bottom, .legal-page .site-footer:not(#_) .footer-bottom * { color: #888; }
 /* Tableaux (comparatif des tarifs, glossaire) : en-tête clair, comme les cartes de la home */
 :is(.glossary-table, .glossary-table--dark):not(#_) th { background: var(--tile); color: var(--heading); border-bottom: 1px solid var(--border); }
-:is(.glossary-table-wrap, .glossary-table-wrap--dark):not(#_) { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+:is(.glossary-table-wrap, .glossary-table-wrap--dark):not(#_) { border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
 /* Bouton secondaire des outils */
 .tool-btn--ghost:not(#_) { background: transparent; color: var(--heading); border: 1px solid var(--border); }
 .tool-btn--ghost:not(#_):hover { border-color: var(--heading); background: transparent; }
@@ -365,3 +365,76 @@ body.tools-page:not(#_) > .booking-section, body.tools-page:not(#_) > .site-foot
 body.tools-page:not(#_) .review-video { width: auto; border-radius: var(--radius); }
 body.tools-page:not(#_) .avis-card { min-width: 0; }
 body.tools-page:not(#_) :is(#environnement, #avis, #faq) { letter-spacing: normal; }
+
+/* Carrousel des réalisations : visuels larges (mockup à droite), cadrage mobile sur le mockup */
+.realisations-page-carousel .blog-hero-carousel__media img { object-position: right center; }
+@media (max-width: 680px) {
+  .realisations-page-carousel .blog-hero-carousel__media img { object-position: 96% center; }
+}
+
+/* Mobile : l'ancien responsive.css ajoute une marge latérale au body ; le menu, la réservation et le footer reprennent toute la largeur de l'écran, comme sur l'accueil (logo non écrasé, plus de bande claire à droite du footer) */
+@media (max-width: 768px) {
+  body:not(.tools-page):not(#_) > header.nav,
+  body:not(.tools-page):not(#_) > .booking-section,
+  body:not(.tools-page):not(#_) > .site-footer { width: auto; max-width: none; margin-left: calc(var(--mobile-page-padding, 1rem) * -1); margin-right: calc(var(--mobile-page-padding, 1rem) * -1); }
+}
+
+/* Études de cas : l'intro du haut s'affiche en entier (elle était coupée à 2 lignes par « … ») */
+.case-study-hero-description:not(#_) { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+
+/* Avis clients : les cartes ne dépassent plus de l'écran sur mobile (largeur minimale de 400 px héritée de l'ancien style), comme sur l'accueil */
+.avis-card:not(#_) { min-width: 0; }
+.review-video:not(#_) { max-width: 100%; }
+.avis-card .avis-author:not(#_) { white-space: normal; min-width: 0; }
+
+/* Tableaux du blog et des études de cas : plus de mots coupés au milieu (« Semrus/h »).
+   Sur mobile, les tableaux de 4 colonnes ou moins tiennent dans l'écran ; les plus larges
+   défilent, avec une ombre au bord qui montre qu'il y a une suite. */
+.blog-table:not(#_) :is(th, td) { overflow-wrap: break-word; word-break: normal; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 680px) {
+  .blog-table:not(#_):not(:has(tr > :nth-child(5))) { min-width: 0; font-size: 0.86rem; }
+  .blog-table:not(#_):not(:has(tr > :nth-child(5))) :is(th, td) { padding: 0.55rem 0.45rem; }
+  .blog-table-wrap:not(#_):has(tr > :nth-child(5)),
+  :is(.glossary-table-wrap, .glossary-table-wrap--dark):not(#_) {
+    background:
+      linear-gradient(to right, rgb(252, 252, 250) 30%, rgba(252, 252, 250, 0)) left center / 32px 100% no-repeat local,
+      linear-gradient(to left, rgb(252, 252, 250) 30%, rgba(252, 252, 250, 0)) right center / 32px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, .16), transparent) left center / 12px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, .16), transparent) right center / 12px 100% no-repeat scroll;
+  }
+}
+@media (max-width: 680px) {
+  .glossary-table:not(#_):not(:has(tr > :nth-child(5))) { min-width: 0; width: 100%; font-size: 0.86rem; }
+  .glossary-table:not(#_):not(:has(tr > :nth-child(5))) :is(th, td) { padding: 0.6rem 0.5rem; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+}
+
+/* Blog et études de cas, mobile : moins de vide entre l'image du haut et le sommaire,
+   et un espace entre le sommaire et « Résumé généré par l'IA » (ils se touchaient). */
+@media (max-width: 900px) {
+  .hero:has(+ .blog-article-shell):not(#_) { padding-bottom: 32px; }
+  .blog-article-shell > :is(.blog-side, .blog-toc):not(#_) { margin-bottom: 1.75rem; }
+}
+/* « Articles liés » n'est plus collé au bouton « Ajoutez MSD Media à vos sources préférées » */
+.blog-preferred-source:not(#_) { margin-bottom: 2.5rem; }
+
+/* Études de cas, captures avant/après sur mobile : le cadre prend la hauteur de l'image quand elle est
+   plus courte (plus de bande grise vide dessous) et défile toujours quand elle est plus longue. */
+@media (max-width: 680px) {
+  .ba-side__frame:not(#_) { height: auto; max-height: min(58vh, 400px); }
+}
+
+/* Cartes « Les autres outils gratuits » : les trois jauges rétrécissent avec la carte au lieu de déborder (« 92 IA » était rogné) */
+.tile-mock--rings:not(#_) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tile-mock--rings .tool-ring:not(#_) { min-width: 0; }
+.tile-mock--rings .tool-ring__circle:not(#_) { width: min(84px, 100%); height: auto; aspect-ratio: 1; }
+
+/* Parrainage : l'image du formulaire garde son format 16:9 (le cadre s'étirait à la hauteur du formulaire et coupait le texte de l'écran) */
+.affiliate-page .split-layout__img:not(#_) { align-self: center; height: auto; min-height: 0; aspect-ratio: auto; }
+.affiliate-page .split-layout__img:not(#_) img { display: block; height: auto; aspect-ratio: 16 / 9; }
+
+/* Carrousel du blog sur mobile : flèches en haut de la carte, comme sur Réalisations, pour ne plus recouvrir le titre ni les étiquettes */
+@media (max-width: 680px) {
+  .blog-hero-carousel__arrow:not(#_) { top: 14px; transform: none; width: 36px; height: 36px; }
+}
+.tile-mock--rings .tool-ring__circle:not(#_) { container-type: inline-size; }
+.tile-mock--rings .tool-ring__circle:not(#_) > span { font-size: clamp(1rem, 31cqi, 1.6rem); }

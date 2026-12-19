@@ -587,9 +587,9 @@ function _msdConsentSignal(state){
     (function () {
       const params = new URLSearchParams(window.location.search);
       const rawName = (params.get("attendeeName") || params.get("name") || "").trim();
-      const firstName = rawName ? rawName.split(/\s+/)[0] : "Merci";
+      const firstName = rawName ? rawName.split(/\s+/)[0] : "";
       const firstNameEl = document.querySelector("[data-booking-firstname]");
-      if (firstNameEl) firstNameEl.innerHTML = `${firstName}<br>pour votre réservation`;
+      if (firstNameEl && firstName) firstNameEl.textContent = firstName, firstNameEl.insertAdjacentHTML("beforeend", "<br>pour votre réservation");
     })();
   </script>
   <script src="../assets/js/theme-v2.min.js?v=21fcba7d" defer></script>

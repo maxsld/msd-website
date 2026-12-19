@@ -260,7 +260,9 @@ def faq(body, d):
         title = f'Questions fréquentes : site internet pour {d["package"]["label"]}'
     else:
         topic = d['h1_lines'][0].split(',')[0].rstrip('.')
-        title = f'Questions fréquentes : {topic[0].lower() + topic[1:]}'
+        # Pas de minuscule sur un sigle (« SEO local… »)
+        first = topic[0] if topic[:2].isupper() else topic[0].lower()
+        title = f'Questions fréquentes : {first + topic[1:]}'
     sec = re.sub(r'<h2 class="h2">.*?</h2>', f'<h2 class="h2">{esc(title)}</h2>', sec, count=1)
     return body[:m.start()] + sec + body[m.end():]
 

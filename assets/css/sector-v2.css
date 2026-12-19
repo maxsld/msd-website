@@ -266,3 +266,16 @@ a.scard:hover .scard__link svg { transform: translateX(3px); }
 @media (prefers-reduced-motion: reduce) {
   .viz--page *, .viz--page *::before, .viz--page *::after { animation-duration: 1ms !important; animation-delay: 0s !important; }
 }
+
+/* Pages métier, mobile : le titre « On fait des sites web pour les … » passe à la ligne naturellement,
+   à la même taille sur toutes les pages (les intitulés longs étaient réduits à 22 px pour tenir sur deux lignes fixes). */
+@media (max-width: 820px) {
+  .sector-page--metier .hero h1.h1-split { font-size: clamp(1.75rem, 5.6vw, 4.5rem); }
+  .sector-page--metier .hero h1.h1-split .h1-line { display: inline; white-space: normal; }
+}
+
+/* Pages ville et service, mobile : la 2e partie du titre garde sa propre ligne, comme sur ordinateur
+   (sinon « Agence web à Chambéry sites internet… » se lisait d'un seul tenant, sans ponctuation). */
+@media (max-width: 820px) {
+  .hero h1.h1-split--wrap .h1-line { display: block; }
+}

@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "Structure de Landing Page SaaS : le Guide 2027"
+title: "Structure de landing page SaaS : le guide 2027"
 date: "2025-11-02"
 description: "La séquence de sections qui convertit pour un SaaS : hero, problème, produit, preuve, objections, prix. Avec ce qu'il faut éviter à chaque étape."
 image: "https://indieground.net/wp-content/uploads/2023/03/Freebie-GradientTextures-Preview-04.jpg"

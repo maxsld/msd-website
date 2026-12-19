@@ -11,6 +11,7 @@ Lis `seo-pilot/RULES.md`, `seo-pilot/STRATEGY.md`, `seo-pilot/KPIS.md`, `seo-pil
 
 Rends, dans cet ordre :
 
+0. **Tests de titres** (section « Tests de titres » du relevé, règles et registre `seo-pilot/tests.md`) : pour chaque test en cours, la ligne du relevé et la décision qu'impose la règle (ne pas conclure, prolonger, garder le titre B, revenir au titre A), avec les chiffres ; pour un test `prévu` arrivé à sa date, vérifie l'éligibilité (position ≤ 12 et au moins 100 impressions sur 28 jours, page propriétaire de la requête, pas modifiée depuis 21 jours) ; puis au plus 2 pages éligibles à un nouveau test, avec leur requête, leurs chiffres et ce que montre le titre affiché par Google. Aucune page éligible : dis-le.
 1. **Bilans à 21 jours** : pour chaque entrée du journal datée de 21 jours ou plus et sans ligne « Bilan », pars de la section « Tests en cours » du relevé (avant / après face au témoin), confronte le résultat à l'hypothèse de l'entrée, puis donne un verdict : `garder`, `corriger`, `annuler` ou `prolonger`, avec une phrase de justification. Règles de décision :
    - on juge sur l'**effet net** (corrigé du témoin), jamais sur l'évolution brute ;
    - un taux de clic ne se compare qu'à position proche (moins d'une place d'écart) ; sinon, c'est la position qui explique la différence ;

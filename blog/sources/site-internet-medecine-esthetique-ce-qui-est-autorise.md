@@ -1,6 +1,7 @@
 ---
 status: "published"
 title: "Médecine esthétique : ce que votre site peut afficher en 2027"
+seoTitle: "Médecine esthétique : ce que votre site peut afficher (2027)"
 date: "2026-09-27"
 description: "Photos avant/après, avis patients, tarifs : ce que le site d'un médecin esthétique peut afficher en 2027, et ce que change le décret du 23 septembre 2026."
 image: "https://msd-media.com/assets/img/stock/photo-1731514693674-a32211b63996.webp"

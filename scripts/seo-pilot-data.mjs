@@ -282,5 +282,71 @@ lines.push('', '## Tests en cours : changements du journal mesurés avant / apr�
   '| Page | Changement | Impressions / jour | Témoin | Effet net | Taux de clic | Position | Statut |', '|---|---|---|---|---|---|---|---|',
   ...(testRows.length ? testRows : ['| Aucun changement de moins de 90 jours | | | | | | | |']),
   '', '_Effet net = évolution de la page divisée par celle du témoin. Le taux de clic ne se compare qu\'à position proche (moins d\'une place d\'écart) : sinon, c\'est la position qui l\'explique._');
+// Tests de titres (registre seo-pilot/tests.md) : la page testée avant / après son nouveau titre,
+// face à un témoin apparié sur la position (les autres pages, les jours où elles étaient à ±2 places
+// de la position de départ de la page testée), et la probabilité que le titre B fasse mieux que le
+// titre A (lois bêta sur le taux de clic, tirages déterministes pour un résultat stable d'une semaine à l'autre).
+const registry = fs.existsSync('seo-pilot/tests.md') ? fs.readFileSync('seo-pilot/tests.md', 'utf8') : '';
+const abTests = [];
+for (const line of registry.split('\n')) {
+  // | ID | Page | Requête | Statut | Lancement | Fin prévue | …
+  const c = line.split('|').map((s) => s.trim());
+  if (c.length < 8 || !/^T\d+$/.test(c[1])) continue;
+  abTests.push({ id: c[1], page: c[2].replace(/`/g, ''), query: c[3], status: c[4].toLowerCase(), start: c[5], end: c[6] });
+}
+function mulberry32(seed) {
+  return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+function gammaSample(shape, rnd) {
+  // Marsaglia et Tsang (shape ≥ 1, toujours vrai ici : clics + 1 et non-clics + 1).
+  const d = shape - 1 / 3, c = 1 / Math.sqrt(9 * d);
+  for (;;) {
+    let x, v;
+    do { const u1 = rnd() || 1e-12, u2 = rnd(); x = Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2); v = 1 + c * x; } while (v <= 0);
+    v = v * v * v; const u = rnd();
+    if (u < 1 - 0.0331 * x ** 4 || Math.log(u) < 0.5 * x * x + d * (1 - v + Math.log(v))) return d * v;
+  }
+}
+function probBetter(clicksA, imprA, clicksB, imprB, draws = 20000) {
+  const rnd = mulberry32(42);
+  const beta = (a, b) => { const x = gammaSample(a, rnd); return x / (x + gammaSample(b, rnd)); };
+  let wins = 0;
+  for (let i = 0; i < draws; i++) if (beta(clicksB + 1, imprB - clicksB + 1) > beta(clicksA + 1, imprA - clicksA + 1)) wins++;
+  return wins / draws;
+}
+const testedPages = abTests.map((t) => t.page);
+function bandStats(from, to, lo, hi) {
+  // Témoin apparié : jours-pages hors pages testées dont la position du jour est dans [lo, hi].
+  const rows = daily.filter((r) => r.date >= from && r.date <= to && !testedPages.includes(r.page) && r.impressions && r.posSum / r.impressions >= lo && r.posSum / r.impressions <= hi);
+  const impressions = sum(rows, 'impressions'), clicks = sum(rows, 'clicks');
+  return { impressions, clicks, ctr: impressions ? clicks / impressions : 0 };
+}
+const abRows = [];
+for (const t of abTests.filter((x) => ['prévu', 'en cours'].includes(x.status))) {
+  const today = iso(end);
+  if (t.start > today) { abRows.push(`| ${t.id} | ${t.page} | prévu le ${t.start} | | | | | | | à lancer le ${t.start} si la page est toujours éligible |`); continue; }
+  const elapsed = Math.round((end - new Date(t.start)) / DAY);
+  const bFrom = addDays(t.start, -28), bTo = addDays(t.start, -1), aFrom = addDays(t.start, 3), aTo = [t.end, today].sort()[0];
+  const isPage = (p) => p === t.page;
+  const b = windowStats(isPage, bFrom, bTo), a = aFrom <= aTo ? windowStats(isPage, aFrom, aTo) : { impressions: 0, clicks: 0, perDay: 0, ctr: 0, position: 0 };
+  const lo = Math.max(1, b.position - 2), hi = b.position + 2;
+  const cb = bandStats(bFrom, bTo, lo, hi), ca = aFrom <= aTo ? bandStats(aFrom, aTo, lo, hi) : { ctr: 0 };
+  const p = a.impressions ? probBetter(b.clicks, b.impressions, a.clicks, a.impressions) : null;
+  const dPos = a.impressions && b.impressions ? a.position - b.position : 0;
+  let read;
+  if (elapsed < 21) read = `en cours (J+${elapsed}) : ne pas conclure avant J+21`;
+  else if (dPos > 2) read = `revenir au titre A : la page a perdu ${fmt(dPos)} places`;
+  else if (Math.abs(dPos) > 1) read = 'position changée de plus d\'une place : le taux de clic ne se compare pas, prolonger';
+  else if (a.impressions < 100) read = `prolonger : ${a.impressions} impressions après (minimum 100)`;
+  else if (p >= 0.9 && a.ctr - b.ctr > ca.ctr - cb.ctr) read = 'garder le titre B';
+  else if (p <= 0.3) read = 'revenir au titre A';
+  else read = elapsed < 56 ? 'prolonger (pas encore tranché)' : 'revenir au titre A : pas de gain net après 8 semaines';
+  abRows.push(`| ${t.id} | ${t.page} | J+${elapsed} | ${fmt(b.perDay)} → ${fmt(a.perDay)} | ${b.clicks} → ${a.clicks} | ${fmt(b.ctr * 100)} → ${fmt(a.ctr * 100)} % | ${fmt(cb.ctr * 100)} → ${fmt(ca.ctr * 100)} % | ${b.impressions ? fmt(b.position) : '-'} → ${a.impressions ? fmt(a.position) : '-'} | ${p === null ? '-' : `${fmt(p * 100, 0)} %`} | ${read} |`);
+}
+lines.push('', '## Tests de titres (registre `seo-pilot/tests.md`)', '',
+  'Avant = 28 jours précédant le lancement ; après = à partir de J+3. Témoin = les autres pages du site, les jours où leur position était à ±2 places de la position de départ de la page testée. P(B > A) = probabilité que le nouveau titre ait un meilleur taux de clic que l\'ancien.', '',
+  '| Test | Page | Durée | Impressions / jour | Clics | Taux de clic | Témoin (taux de clic) | Position | P(B > A) | Lecture |', '|---|---|---|---|---|---|---|---|---|---|',
+  ...(abRows.length ? abRows : ['| Aucun test prévu ou en cours | | | | | | | | | |']),
+  '', '_La « lecture » applique les règles de `seo-pilot/tests.md` ; le chef la confirme ou non dans le registre et le journal._');
 fs.writeFileSync(path.join(dir, 'latest.md'), lines.join('\n') + '\n');
 console.log(`Relevé écrit : ${data.current.pages.length} pages, ${data.current.queries.length} couples page/requête.`);

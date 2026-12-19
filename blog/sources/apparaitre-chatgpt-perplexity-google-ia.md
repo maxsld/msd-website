@@ -1,6 +1,7 @@
 ---
 status: "published"
 title: "Comment apparaître dans ChatGPT et Perplexity : la méthode"
+seoTitle: "Comment apparaître dans ChatGPT et Perplexity : la méthode"
 date: "2026-09-04"
 description: "Comment apparaître dans ChatGPT, Perplexity et les AI Overviews : 7 actions concrètes, testées sur notre propre site, avec les chiffres obtenus."
 image: "https://msd-media.com/assets/img/maxens-soldan-fondateur-ceo-msd-media-annecy.webp"

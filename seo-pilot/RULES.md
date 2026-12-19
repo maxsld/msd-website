@@ -13,6 +13,7 @@ Tous les agents les lisent et les appliquent. MSD Media est une agence web d'Ann
 - Supprimer une page en dehors de la procédure « Retirer ou fusionner une page » de `seo-pilot/PROMPT.md` (fusion, redirection 301 ajoutée à la fin des `redirects` de `vercel.json`, liens internes mis à jour, `node scripts/check-retraits.mjs` au vert). Hors de cette procédure : ne pas toucher à `vercel.json`, aux workflows, aux scripts, au CSS, au JS, à `llms.txt`, au footer ou au header ; les sitemaps ne changent que pour retirer une page retirée.
 - Créer une page ailleurs que sur le blog (un article = un fichier dans `blog/sources/`).
 - Toucher à une page modifiée il y a moins de 21 jours d'après `seo-pilot/journal.md`, sauf pour annuler un changement nuisible.
+- Toucher au title, à la description, au H1 ou au contenu d'une page en test de titre (`seo-pilot/tests.md`, statut `en cours`), sauf pour revenir au titre A.
 - Écrire une année de fondation autre que 2025 (juin 2025).
 
 ## Design

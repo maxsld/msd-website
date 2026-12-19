@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "Mise à Jour Google Août 2026 : Ce qui a Changé"
+title: "Mise à jour Google août 2026 : ce qui a changé"
 date: "2026-08-30"
 description: "Ce que cette mise à jour a réellement modifié dans les classements, quels types de sites ont perdu, et comment réagir sans paniquer."
 image: "https://msd-media.com/assets/img/stock/photo-1573164713988-8665fc963095.webp"

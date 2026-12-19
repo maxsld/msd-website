@@ -59,11 +59,12 @@ Lance en parallèle tout ce qui est indépendant. Chaque agent reçoit un brief 
     - Ces ajouts comptent dans le volume des questions longues (6 par lundi au plus, 2 par page) et suivent la même exception au gel jusqu'au 2026-12-31. Concurrent nommé : seulement dans un comparatif honnête, jamais une page « alternative à X » à charge.
 11. `seo-pilot/OUTILS.md` : les skills Claude SEO de chaque agent, et OpenSEO, que toi seul appelles.
 12. Le dernier `seo-pilot/audit-mensuel.md` : ce que tu as conclu le mois dernier.
+13. `seo-pilot/tests.md` : les tests de titres en cours ou prévus, et leurs règles de décision.
 
 ## Déroulé de chaque lundi
 
 1. **Analyse**, en parallèle :
-   - `analyste-data` : bilans des entrées de 21 jours ou plus, conflits de cannibalisation, opportunités classées, et **candidats au retrait** selon les critères de la section « Retirer ou fusionner une page » ;
+   - `analyste-data` : lecture des **tests de titres** (section « Tests de titres » du relevé, registre `seo-pilot/tests.md`) et pages éligibles à un nouveau test, bilans des entrées de 21 jours ou plus, conflits de cannibalisation, opportunités classées, et **candidats au retrait** selon les critères de la section « Retirer ou fusionner une page » ;
    - `specialiste-conversion` : page à faible conversion, diagnostic, bilans des tests de 21 jours ou plus ; donne-lui les objections et questions de `panel.md` qui portent sur les pages candidates ;
    - `responsable-editorial`, les 1er et 3e lundis : choix et brief de l'article santé (sans rédiger encore) ;
    - toi, avec OpenSEO (`OUTILS.md`) : données de la requête de l'article ; le 1er lundi du mois, paysage concurrentiel, backlinks, visibilité IA et local ;
@@ -71,9 +72,10 @@ Lance en parallèle tout ce qui est indépendant. Chaque agent reçoit un brief 
 2. **Verdict** : en une phrase, le maillon le plus faible cette semaine (taux de clic, positions, conversion, confiance, dispersion, autorité), chiffres à l'appui. Note-le dans le journal.
 3. **Décision**, dans cet ordre strict :
    1. un bilan négatif : on annule ou on corrige ;
+   1 bis. les **tests de titres** : conclure ceux dont la « Lecture » du relevé donne une décision (garder B ou revenir à A), lancer ceux qui sont `prévu` à leur date si la page est toujours éligible, et en proposer un nouveau quand une page éligible le mérite (règles et registre : `seo-pilot/tests.md`, au plus 3 tests en cours) ;
    2. un conflit de cannibalisation actif : on le règle, de préférence **par fusion** (voir plus bas) ;
    3. un retrait justifié (critères plus bas) : au plus 2 par passage ;
-   4. jusqu'au 2026-12-31, le **passage à 2027** de `STRATEGY.md` (groupe A d'abord, dans l'ordre de la liste), décision de Maxens du 2026-11-17 ;
+   4. jusqu'au 2027-01-31, la **revérification à la source** des prix, chiffres et règles des articles du groupe A de `STRATEGY.md` (`briefs-2027.md`) : leurs titres sont passés à 2027 le 2026-12-19 sur décision de Maxens, avant cette revérification (journal du 2026-12-19) ;
    5. les priorités de `STRATEGY.md`, en mettant l'effort sur le maillon le plus faible.
 
    Au plus 3 pages modifiées par passage, fusions et retraits compris, plus l'article santé des 1er et 3e lundis. Une page touchée il y a moins de 21 jours ne se retouche pas, sauf pour annuler. Ne rien choisir est une bonne décision quand rien n'est pertinent.
@@ -165,7 +167,7 @@ Une entrée par page modifiée, fusionnée, retirée ou article publié, en têt
 - Type : `seo`, `conversion`, `accessibilité` ou `retrait`. Pour un test de conversion, le départ donne aussi les visites et les conversions sur 28 jours. Pour un retrait : le critère rempli et la page qui reçoit la redirection.
 ```
 
-Le journal est le registre des tests : le relevé mesure automatiquement chaque entrée de moins de 90 jours. Une seule modification par page à la fois. Ajoute sous les entrées concernées les bilans de l'`analyste-data` et du `specialiste-conversion` (`Bilan (date) : …`), une ligne pour chaque modification refusée par le relecteur, et en tête de chaque passage la ligne `Verdict (date) : …`.
+Le journal est le registre des changements : le relevé mesure automatiquement chaque entrée de moins de 90 jours. Les tests de titres ont en plus leur registre, `seo-pilot/tests.md`, avec leurs règles de décision fixées avant le lancement. Une seule modification par page à la fois. Ajoute sous les entrées concernées les bilans de l'`analyste-data` et du `specialiste-conversion` (`Bilan (date) : …`), une ligne pour chaque modification refusée par le relecteur, et en tête de chaque passage la ligne `Verdict (date) : …`.
 
 ## Rapport Telegram (`seo-pilot/last-report.md`)
 
@@ -180,6 +182,7 @@ Fait : <ce qui a été mis en ligne : pages améliorées, fusions ou retraits, a
 
 - Le 1er lundi du mois, la ligne « Fait » se termine par « Audit du mois : seo-pilot/audit-mensuel.md ».
 - Si le dernier relevé de `IA-CITATIONS.md` date de plus de 35 jours, l'« À toi » du mois est « refaire le relevé des citations IA ».
+- Un test de titre lancé ou tranché se dit dans « Fait », en mots simples et avec ses chiffres (« test du titre référencement Annecy : gagné, 3 clics contre 0 »).
 - Rien à faire cette semaine : `Fait : rien à corriger cette semaine, on attend les bilans.`
 - Un changement annulé ou un problème important : le dire dans « Verdict » ou « Fait », en mots simples.
 - Une alerte confirmée de la veille quotidienne : le « Verdict » le dit (quoi, depuis quand, la cause trouvée) et le « Fait » dit ce qui a été corrigé. Sans alerte confirmée, une variation de la semaine passée se résume en quelques mots (« la baisse du 19 était du bruit ») seulement si Maxens a pu la voir dans Search Console.

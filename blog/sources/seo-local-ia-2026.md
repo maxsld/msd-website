@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "SEO Local 2027 : Comment l'IA Change la Donne"
+title: "SEO local 2027 : comment l'IA change la donne"
 date: "2026-04-09"
 description: "ChatGPT, Perplexity et AI Overviews réécrivent la recherche de proximité. Ce que les commerces et indépendants doivent changer dès maintenant."
 image: "https://msd-media.com/assets/img/maxens-soldan-fondateur-ceo-msd-media-annecy.webp"

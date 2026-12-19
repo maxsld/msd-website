@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "Schema.org : Pourquoi les IA le Lisent Mieux"
+title: "Schema.org : pourquoi les IA le lisent mieux"
 date: "2026-04-09"
 description: "Les données structurées ne servent plus seulement aux rich results. Comment les LLM s'en servent pour comprendre et citer votre entreprise."
 image: "https://msd-media.com/assets/img/maxens-soldan-fondateur-ceo-msd-media-annecy.webp"

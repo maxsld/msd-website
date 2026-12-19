@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "Agence, Freelance ou No-Code : Que Choisir ?"
+title: "Agence, freelance ou no-code : que choisir ?"
 date: "2026-04-09"
 description: "Budget, délais, autonomie, risques : les trois options comparées sans complaisance, avec les cas où chacune est objectivement le bon choix."
 image: "https://msd-media.com/assets/img/stock/photo-1776455569504-47b44afc8662.webp"

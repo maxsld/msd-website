@@ -1,6 +1,7 @@
 ---
 status: "published"
-title: "MSD Media dans Le Dauphiné Libéré : le Portrait"
+title: "MSD Media dans Le Dauphiné Libéré : le portrait"
+seoTitle: "MSD Media dans Le Dauphiné Libéré : le portrait"
 date: "2026-06-18"
 description: "Retour sur le portrait consacré à MSD Media et à son fondateur par Le Dauphiné Libéré : le parcours, l'agence et les projets en cours."
 image: "/assets/img/blog/maxens-soldan.webp"

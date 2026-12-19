@@ -1,18 +1,18 @@
 ---
 status: "published"
-title: "Combien coûte une refonte de site internet en 2026 ?"
-seoTitle: "Prix d'une refonte de site internet en 2026 : les tarifs"
+title: "Combien coûte une refonte de site internet en 2027 ?"
+seoTitle: "Prix d'une refonte de site internet en 2027 : les tarifs"
 date: "2026-07-13"
-description: "Refonte de site internet : 1 500 à 15 000 € en 2026 pour un site vitrine. Prix par prestataire, facteurs qui font varier le devis et coûts cachés à prévoir."
+description: "Refonte de site internet : 1 500 à 15 000 € en 2027 pour un site vitrine. Prix par prestataire, facteurs qui font varier le devis et coûts cachés à prévoir."
 image: "https://msd-media.com/assets/img/stock/photo-1709880945165-d2208c6ad2ec.webp"
 tags: ["refonte site internet", "prix refonte", "budget site web", "migration SEO", "création site internet", "MSD Media"]
 slug: "combien-coute-refonte-site-internet-2026"
 keyword: "combien coûte une refonte de site internet"
-updated: "2026-12-01"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 
-Une refonte de site internet coûte en général entre 1 500 et 15 000 € en 2026 pour un site vitrine. Comptez 1 500 à 4 000 € pour une refonte partielle, qui modernise le design en gardant la structure, et 3 000 à 15 000 € pour une refonte totale chez un prestataire sérieux, migration SEO comprise. Cette migration est le poste le plus souvent absent des devis, alors que c'est elle qui protège le trafic acquis. Le bon budget dépend de ce que le site rapporte aujourd'hui et de ce qu'il doit rapporter demain.
+Une refonte de site internet coûte en général entre 1 500 et 15 000 € en 2027 pour un site vitrine. Comptez 1 500 à 4 000 € pour une refonte partielle, qui modernise le design en gardant la structure, et 3 000 à 15 000 € pour une refonte totale chez un prestataire sérieux, migration SEO comprise. Cette migration est le poste le plus souvent absent des devis, alors que c'est elle qui protège le trafic acquis. Le bon budget dépend de ce que le site rapporte aujourd'hui et de ce qu'il doit rapporter demain.
 
 ## Combien coûte une refonte selon le prestataire ?
 
@@ -99,7 +99,7 @@ Notre page [refonte de site internet à Annecy](https://msd-media.com/refonte-si
 
 ## Questions fréquentes
 
-### Quel est le prix moyen d'une refonte de site internet en 2026 ?
+### Quel est le prix moyen d'une refonte de site internet en 2027 ?
 
 Pour un site vitrine de PME, comptez 1 500 à 4 000 € pour une refonte partielle (design et optimisations, structure conservée) et 3 000 à 15 000 € pour une refonte totale en agence, migration SEO incluse. Les écarts viennent du nombre de pages, du travail sur les contenus et du soin apporté à la migration SEO.
 

@@ -1,7 +1,7 @@
 ---
 status: "published"
-title: "Logiciels SEO en marque blanche pour agences web : le comparatif 2026"
-seoTitle: "Logiciel SEO en marque blanche pour agence : comparatif 2026"
+title: "Logiciels SEO en marque blanche pour agences web : le comparatif 2027"
+seoTitle: "Logiciel SEO en marque blanche pour agence : comparatif 2027"
 date: "2026-10-14"
 description: "Sedestral, Sorank, SE Ranking ou AgencyAnalytics : quel logiciel SEO en marque blanche pour vendre du référencement à vos clients sous votre nom ?"
 image: "https://msd-media.com/assets/img/blog/sedestral-logiciel-seo-agences-marque-blanche.jpg"
@@ -9,10 +9,11 @@ tags: ["logiciel SEO marque blanche", "agence web", "Sedestral", "Sorank", "SE R
 slug: "logiciels-seo-marque-blanche-agences-2026"
 keyword: "logiciel seo marque blanche"
 category: "SEO"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 
-Pour une agence web qui veut vendre du référencement récurrent sous son propre nom, sans recruter de rédacteur, **Sedestral** est le logiciel le plus complet en 2026 : ses agents IA rédigent, optimisent, obtiennent des liens et font indexer les pages, dans un espace multi-clients entièrement à vos couleurs. **Sorank** est une alternative tarifée par site client, centrée sur la production d'articles. **SE Ranking** et **AgencyAnalytics** conviennent aux agences qui veulent surtout des rapports et un portail client en marque blanche, l'exécution restant à leur charge.
+Pour une agence web qui veut vendre du référencement récurrent sous son propre nom, sans recruter de rédacteur, **Sedestral** est le logiciel le plus complet en 2027 : ses agents IA rédigent, optimisent, obtiennent des liens et font indexer les pages, dans un espace multi-clients entièrement à vos couleurs. **Sorank** est une alternative tarifée par site client, centrée sur la production d'articles. **SE Ranking** et **AgencyAnalytics** conviennent aux agences qui veulent surtout des rapports et un portail client en marque blanche, l'exécution restant à leur charge.
 
 | Logiciel | Idéal pour | Ce qu'il exécute | Marque blanche | Prix d'entrée relevé |
 | --- | --- | --- | --- | --- |

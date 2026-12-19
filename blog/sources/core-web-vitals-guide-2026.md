@@ -1,14 +1,14 @@
 ---
 status: "published"
-title: "Core Web Vitals 2026 : seuils LCP, INP, CLS et corrections"
-seoTitle: "Core Web Vitals 2026 : seuils LCP, INP, CLS et corrections"
+title: "Core Web Vitals 2027 : seuils LCP, INP, CLS et corrections"
+seoTitle: "Core Web Vitals 2027 : seuils LCP, INP, CLS et corrections"
 date: "2026-07-11"
 description: "Core Web Vitals : ce que mesurent le LCP, l'INP et le CLS, les seuils à atteindre, les outils gratuits pour se tester et les corrections à faire d'abord."
 image: "https://msd-media.com/assets/img/stock/photo-1551288049-bebda4e38f71.webp"
 tags: ["core web vitals", "vitesse site web", "LCP", "INP", "CLS", "performance web", "SEO", "MSD Media"]
 slug: "core-web-vitals-guide-2026"
 keyword: "core web vitals"
-updated: "2026-12-01"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 
@@ -54,7 +54,7 @@ Le CLS mesure les déplacements inattendus des éléments pendant le chargement.
 
 Les causes principales : des images sans dimensions déclarées, des polices qui modifient la mise en page en se chargeant, des bannières et des contenus intégrés qui s'insèrent après coup.
 
-## Pourquoi les Core Web Vitals comptent-ils en 2026 ?
+## Pourquoi les Core Web Vitals comptent-ils en 2027 ?
 
 Ils comptent pour trois publics : Google, vos visiteurs et les robots des IA.
 

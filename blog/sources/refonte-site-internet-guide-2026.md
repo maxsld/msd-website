@@ -148,7 +148,7 @@ Entre 4 et 10 semaines pour une refonte totale de site vitrine, selon l'ampleur 
 
 Non, si la migration est faite correctement : les adresses qui fonctionnent sont conservées, les autres sont redirigées en 301 page à page, le sitemap est soumis à Google et la Search Console est suivie pendant trois mois. Le risque de perdre du trafic apparaît quand les redirections manquent ou renvoient toutes vers la page d'accueil.
 
-### Combien coûte une refonte de site vitrine en 2026 ?
+### Combien coûte une refonte de site vitrine en 2027 ?
 
 Entre 1 500 et 5 000 € chez un freelance, et entre 3 000 et 15 000 € dans une agence sur mesure, migration SEO incluse. Le budget dépend du nombre de pages, du travail sur les contenus et de la complexité technique. Une refonte partielle, qui garde la structure et ne reprend que le design, coûte nettement moins cher qu'une refonte totale.
 

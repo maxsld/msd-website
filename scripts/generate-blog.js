@@ -1553,7 +1553,8 @@ function enforceTextOnlyPolicyOnAllArticlePages(allPosts = []) {
       const tagLabel = existingTag && existingTag.trim() ? existingTag.trim() : 'IA';
       // Chaque article garde sa propre image (frontmatter), plus de cover unique forcée.
       const postForImage = postsBySlug.get(slug);
-      const updatedDate = postForImage?.updated || dateRaw;
+      // Article sans source (ancien HTML) : la date de modification vient de son JSON-LD.
+      const updatedDate = postForImage?.updated || (html.match(/"dateModified"\s*:\s*"([^"]+)"/) || [])[1] || dateRaw;
       const coverSrc = postForImage
         ? imagePathForPage(resolvePostImage(postForImage), '../../../assets')
         : '../../../assets/img/img-cover.webp';

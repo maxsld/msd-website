@@ -1,9 +1,9 @@
 ---
 status: "published"
-title: "Site internet de dentiste : ce que l'Ordre autorise en 2026"
-seoTitle: "Site internet de dentiste : ce que l'Ordre autorise (2026)"
+title: "Site internet de dentiste : ce que l'Ordre autorise en 2027"
+seoTitle: "Site internet de dentiste : ce que l'Ordre autorise (2027)"
 date: "2026-10-18"
-updated: "2026-11-16"
+updated: "2026-12-19"
 description: "Tarifs obligatoires, avis patients, Google Ads et référencement : ce que le site internet d'un chirurgien-dentiste peut afficher selon l'Ordre."
 image: "https://msd-media.com/assets/img/stock/photo-1629909613654-28e377c37b09.webp"
 tags: ["site internet dentiste", "communication chirurgien-dentiste", "déontologie dentaire", "Ordre des chirurgiens-dentistes", "site web santé", "MSD Media"]

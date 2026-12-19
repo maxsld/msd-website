@@ -51,7 +51,7 @@ Le numéro lui-même n'est pas cité par l'article 19. C'est le code de déontol
 
 Attention au titre de psychothérapeute : l'[article 52 de la loi n° 2004-806 du 9 août 2004](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031930044) en réserve l'usage « aux professionnels inscrits au registre national des psychothérapeutes ».
 
-## ADELI ou RPPS : quel numéro indiquer en 2026 ?
+## ADELI ou RPPS : quel numéro indiquer en 2027 ?
 
 Le numéro RPPS. « Le répertoire ADELI n'existe plus », écrit l'ARS Pays de la Loire sur sa page mise à jour le 23 novembre 2026. La fiche d'Entreprendre Service Public sur le métier situe la bascule au 3 juin 2024 : depuis cette date, les numéros ADELI sont passés dans le répertoire partagé des professionnels de santé (RPPS).
 

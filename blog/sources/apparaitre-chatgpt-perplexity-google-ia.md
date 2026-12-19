@@ -11,7 +11,7 @@ updated: "2026-11-17"
 ---
 ## Réponse courte
 
-Pour apparaître dans ChatGPT en 2026, une entreprise doit être identifiable de façon cohérente sur le web (même nom, même activité, partout), citée par des sources tierces que le modèle reconnaît comme fiables (presse, annuaires sectoriels, Wikidata), et publier du contenu structuré qui répond directement aux questions plutôt que de tourner autour. ChatGPT ne "cherche" pas votre entreprise au moment de la requête : la plupart du temps il rappelle ce qu'il a appris pendant son entraînement, ou ce que son module de navigation web trouve rapidement. Dans les deux cas, la cohérence et la clarté comptent plus que l'optimisation technique pure.
+Pour apparaître dans ChatGPT en 2027, une entreprise doit être identifiable de façon cohérente sur le web (même nom, même activité, partout), citée par des sources tierces que le modèle reconnaît comme fiables (presse, annuaires sectoriels, Wikidata), et publier du contenu structuré qui répond directement aux questions plutôt que de tourner autour. ChatGPT ne "cherche" pas votre entreprise au moment de la requête : la plupart du temps il rappelle ce qu'il a appris pendant son entraînement, ou ce que son module de navigation web trouve rapidement. Dans les deux cas, la cohérence et la clarté comptent plus que l'optimisation technique pure.
 
 !!update **Mise à jour d'octobre 2026.** Les AI Overviews et l'AI Mode de Google sont disponibles en France depuis le 22 juillet 2026, sur ordinateur, mobile et dans l'application Google. Deux chiffres à garder en tête pour la suite : là où l'IA s'affiche, le clic sur le premier résultat chute jusqu'à **−58 %** ; mais **87 % des sources citées par l'IA ne figurent pas dans le top 10 classique** ([Semjuice](https://www.semjuice.com/preparer-sa-rentree-seo-2026-les-15-chantiers-a-lancer-avant-septembre/), [NEWP](https://www.newp.fr/actualites/referencement/ia-optimization/google-ai-overviews-france/)). Autrement dit, être cité ne demande pas d'être premier. C'est une bonne nouvelle pour les sites jeunes, et cela change l'ordre des priorités.
 
@@ -205,7 +205,7 @@ Posez vous-même aux deux outils les questions que vos clients poseraient, et re
 
 Le plus souvent, parce qu'il est cité par davantage de sources tierces (presse, annuaires, comparatifs) et que son nom, son activité et sa ville sont décrits de la même façon partout. ChatGPT recommande l'entreprise dont il peut confirmer l'existence et la spécialité de plusieurs manières. Pour comprendre pourquoi dans votre cas, posez à ChatGPT la question exacte de vos clients, puis demandez-lui ses sources : vous voyez quelles pages il lit chez votre concurrent, et lesquelles lui manquent chez vous.
 
-### Comment référencer son site sur Google et ChatGPT en 2026 ?
+### Comment référencer son site sur Google et ChatGPT en 2027 ?
 
 Avec les mêmes bases pour les deux : un site rapide, lisible sans JavaScript, qui répond directement aux questions de vos clients, avec des données structurées et un nom, une activité et une ville décrits de la même façon partout. Google classe des pages ; ChatGPT cite des sources qu'il juge fiables. Vérifiez enfin que les robots des IA ne sont pas bloqués : notre outil gratuit [ChatGPT peut-il lire mon site ?](https://msd-media.com/outils/chatgpt-peut-il-lire-mon-site/) le teste en quelques secondes.
 

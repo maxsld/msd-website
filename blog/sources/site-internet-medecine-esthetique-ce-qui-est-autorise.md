@@ -1,13 +1,14 @@
 ---
 status: "published"
-title: "Médecine esthétique : ce que votre site peut afficher en 2026"
+title: "Médecine esthétique : ce que votre site peut afficher en 2027"
 date: "2026-09-27"
-description: "Photos avant/après, avis patients, tarifs : ce que le site d'un médecin esthétique peut afficher en 2026, et ce que change le décret du 23 septembre 2026."
+description: "Photos avant/après, avis patients, tarifs : ce que le site d'un médecin esthétique peut afficher en 2027, et ce que change le décret du 23 septembre 2026."
 image: "https://msd-media.com/assets/img/stock/photo-1731514693674-a32211b63996.webp"
 tags: ["médecine esthétique", "site internet médecin esthétique", "publicité médecine esthétique", "photos avant après", "déontologie médicale", "chirurgie esthétique", "site web santé", "MSD Media"]
 slug: "site-internet-medecine-esthetique-ce-qui-est-autorise"
 keyword: "publicité médecine esthétique site internet"
 category: "Santé"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 

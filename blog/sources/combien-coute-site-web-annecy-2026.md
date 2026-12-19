@@ -1,14 +1,14 @@
 ---
 status: "published"
-title: "Combien coûte un site web à Annecy ? Les prix en 2026"
-seoTitle: "Prix d'un site web à Annecy en 2026 : tarifs par projet"
+title: "Combien coûte un site web à Annecy ? Les prix en 2027"
+seoTitle: "Prix d'un site web à Annecy en 2027 : tarifs par projet"
 date: "2026-02-08"
-description: "Prix d'un site web à Annecy en 2026 : 2 500 à 4 500 € pour un site vitrine, 1 500 à 3 500 € pour une landing page, et les coûts récurrents à prévoir."
+description: "Prix d'un site web à Annecy en 2027 : 2 500 à 4 500 € pour un site vitrine, 1 500 à 3 500 € pour une landing page, et les coûts récurrents à prévoir."
 image: "https://www.campingsannecy.com/wp-content/uploads/2025/05/vieille-ville-annecy-2-edited.jpg"
 tags: ["site web", "Annecy", "tarifs", "prix", "agence web"]
 slug: "combien-coute-site-web-annecy-2026"
 keyword: "site web Annecy"
-updated: "2026-12-01"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 

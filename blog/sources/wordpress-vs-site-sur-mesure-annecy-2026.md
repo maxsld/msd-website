@@ -1,14 +1,14 @@
 ---
 status: "published"
-title: "WordPress ou site sur mesure à Annecy : que choisir en 2026 ?"
-seoTitle: "WordPress ou site sur mesure : que choisir en 2026 ?"
+title: "WordPress ou site sur mesure à Annecy : que choisir en 2027 ?"
+seoTitle: "WordPress ou site sur mesure : que choisir en 2027 ?"
 date: "2026-06-28"
 description: "WordPress ou site sur mesure : coût, vitesse, sécurité, maintenance et autonomie comparés, avec les cas où WordPress reste le bon choix pour votre projet."
 image: "https://msd-media.com/assets/img/stock/photo-1547658719-da2b51169166.webp"
 tags: ["site web", "Annecy", "WordPress", "comparatif", "création site"]
 slug: "wordpress-vs-site-sur-mesure-annecy-2026"
 keyword: "WordPress vs développement sur mesure Annecy"
-updated: "2026-12-01"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 

@@ -3,16 +3,16 @@ status: "published"
 title: "Copywriting web : écrire des textes qui convertissent"
 seoTitle: "Copywriting web : écrire des textes qui convertissent"
 date: "2026-04-22"
-description: "Copywriting web : pourquoi vos textes ne convertissent pas, trois plans d'écriture (PAS, AIDA, BAB), l'ordre d'une page et ce que l'IA change en 2026."
+description: "Copywriting web : pourquoi vos textes ne convertissent pas, trois plans d'écriture (PAS, AIDA, BAB), l'ordre d'une page et ce que l'IA change en 2027."
 image: "https://i0.wp.com/css-tricks.com/wp-content/uploads/2020/11/css-gradient.png"
 tags: ["copywriting web", "textes qui convertissent", "rédaction web", "landing page", "conversion", "MSD Media"]
 slug: "copywriting-web-2026-textes-qui-convertissent"
 keyword: "copywriting web 2026"
-updated: "2026-12-01"
+updated: "2026-12-19"
 ---
 ## Réponse courte
 
-Un texte de site qui convertit dit vite à qui s'adresse l'offre, quel problème elle règle, pourquoi on peut y croire et quoi faire ensuite. Il parle du lecteur avant de parler de l'entreprise, remplace le jargon et les superlatifs par des faits, et se termine par un appel à l'action qui annonce ce que le visiteur va recevoir. En 2026, il doit aussi répondre directement aux questions, parce que Google AI Overviews, ChatGPT et Perplexity résument la page avant le clic. Un bon texte ne sauve pas une offre mal définie.
+Un texte de site qui convertit dit vite à qui s'adresse l'offre, quel problème elle règle, pourquoi on peut y croire et quoi faire ensuite. Il parle du lecteur avant de parler de l'entreprise, remplace le jargon et les superlatifs par des faits, et se termine par un appel à l'action qui annonce ce que le visiteur va recevoir. En 2027, il doit aussi répondre directement aux questions, parce que Google AI Overviews, ChatGPT et Perplexity résument la page avant le clic. Un bon texte ne sauve pas une offre mal définie.
 
 ## Pourquoi les textes d'un site ne convertissent-ils pas ?
 
@@ -118,7 +118,7 @@ C'est souvent là que la page perd des demandes, avec une formule trop général
 
 L'emplacement des boutons et la longueur du formulaire sont traités dans notre article sur le [taux de conversion d'un site web](https://msd-media.com/blog/articles/ameliorer-taux-conversion-site-web/).
 
-## Qu'est-ce que l'IA change au copywriting en 2026 ?
+## Qu'est-ce que l'IA change au copywriting en 2027 ?
 
 Trois choses : Google AI Overviews résume votre contenu avant le clic, ChatGPT et Perplexity recommandent des prestataires à partir de ce qu'ils lisent sur le web, et un texte court ne suffit plus à lui seul.
 

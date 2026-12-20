@@ -354,7 +354,14 @@
     "nav_dermatologists": "Dermatologues",
     "nav_psychologists": "Psychologues",
     "nav_aesthetic_surgery": "Chirurgie esthétique",
-    "nav_laser": "Centres laser"
+    "nav_laser": "Centres laser",
+    "nav_offers": "Offres",
+    "nav_offer_site": "Création de site internet",
+    "nav_offer_redesign": "Refonte de site",
+    "nav_offer_local_seo": "SEO local",
+    "nav_offer_audit": "Audit SEO",
+    "nav_offer_care": "Maintenance MSD Care",
+    "nav_offer_munich": "Agence web à Munich"
   },
   "en": {
     "cookie_text": "We use cookies to measure site traffic and improve your experience.",
@@ -711,6 +718,13 @@
     "nav_dermatologists": "Dermatologists",
     "nav_psychologists": "Psychologists",
     "nav_aesthetic_surgery": "Aesthetic surgery",
-    "nav_laser": "Laser clinics"
+    "nav_laser": "Laser clinics",
+    "nav_offers": "Services",
+    "nav_offer_site": "Website creation",
+    "nav_offer_redesign": "Website redesign",
+    "nav_offer_local_seo": "Local SEO",
+    "nav_offer_audit": "SEO audit",
+    "nav_offer_care": "MSD Care maintenance",
+    "nav_offer_munich": "Web agency in Munich"
   }
 }

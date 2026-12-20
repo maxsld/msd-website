@@ -435,27 +435,29 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading); font-w
 
 /* Logo Google Meet devant « Réserver une visio », sur le bouton de l'en-tête seulement (2026-12-04 ; limité à l'en-tête le 2026-12-06, demande de Maxens).
    En CSS et non dans le HTML : la traduction FR/EN réécrit le contenu des boutons (innerHTML). */
-header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]) {
+header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"]) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: .5em;
 }
-header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"])::before {
+header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"])::before {
   content: "";
   flex: none;
-  width: 1.15em;
-  height: .95em;
-  background: url("/assets/img/google-meet.svg") center / contain no-repeat;
+  width: 1.45em;
+  height: 1.25em;
+  border-radius: 4px;
+  background: #fff url("/assets/img/google-meet.svg") center / 74% no-repeat;
 }
 
-/* Bouton « Réserver une visio » de l'en-tête en gris (2026-12-04, demande de Maxens) : le logo Meet garde ses couleurs. */
-.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]):not(.msd-chat__book) {
-  color: #0f0f0f;
-  background: #ececec;
+/* Bouton « Réserver une visio » de l'en-tête : gris du 2026-12-04, bleu depuis le 2026-12-20 (revue UX, U3 :
+   une seule action principale sur tout le site). Le logo Meet garde ses couleurs sur une pastille blanche. */
+.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"]):not(.msd-chat__book) {
+  color: #fff;
+  background: #2d66f2;
 }
-.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"]):not(.msd-chat__book):hover {
-  background: #e0e0e0;
+.contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"]):not(.msd-chat__book):hover {
+  background: #1a54e8;
 }
 
 /* Bandeau cookies en carte flottante, en bas à gauche (2026-12-05, demande de Maxens), aux couleurs du site :
@@ -493,3 +495,84 @@ header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-
   .cookie-consent:not(#_) .cookie-consent__btn { height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { .cookie-consent:not(#_) { animation: none; } }
+
+
+/* =====================================================================================
+   Revue UI/UX du 2026-12-20 (U1 à U12, sauf U7), demande de Maxens.
+   :not(#_) pour passer devant style.css, responsive.css et light-v1.css sur les pages héritées.
+   ===================================================================================== */
+
+/* U4 : sur ordinateur, l'en-tête reste accessible : il se cache quand on descend, revient dès qu'on remonte.
+   Sticky (et non fixed) : pas de décalage de la page ; pas de transform, pour garder les méga-menus en position fixe. */
+@media (min-width: 1025px) {
+  header.nav:not(#_) { position: sticky; top: 0; transition: top .28s cubic-bezier(.22, 1, .36, 1), box-shadow .2s ease; }
+  header.nav.is-stuck:not(#_) { box-shadow: 0 1px 0 var(--line), 0 12px 32px -24px rgba(4, 8, 21, .28); }
+  header.nav.is-hidden:not(#_) { top: -84px; }
+}
+@media (prefers-reduced-motion: reduce) { header.nav:not(#_) { transition: none; } }
+
+/* U2 : sur mobile et tablette, un vrai bouton menu (44 px) à droite, après « Réserver une visio » */
+@media (max-width: 1024px) {
+  header.nav .nav__left:not(#_) { display: contents; }
+  header.nav .nav__logo:not(#_) { order: 0; }
+  header.nav .nav__right:not(#_) { order: 1; margin-left: auto; }
+  header.nav .nav-menu:not(#_) { order: 2; margin-left: .5rem; }
+  .nav-menu-toggle:not(#_) { width: 44px; height: 44px; border: 1px solid var(--border); border-radius: var(--btn-radius); background: var(--bg); }
+  .nav-menu-toggle__arrow:not(#_) { width: 18px; height: 2px; margin: 0; border: 0; border-radius: 2px; background: #0f0f0f; transform: none; box-shadow: 0 -6px 0 #0f0f0f, 0 6px 0 #0f0f0f; }
+  .nav-menu.is-open .nav-menu-toggle:not(#_) { visibility: hidden; }
+  .nav-menu-dropdown:not(#_) { justify-content: flex-start; gap: .15rem; padding: 5.25rem 0 2rem; overflow-y: auto; }
+  .nav-menu-close:not(#_) { top: 14px; left: auto; right: 14px; width: 48px; height: 48px; }
+  .nav-menu-close:not(#_)::before, .nav-menu-close:not(#_)::after { width: 26px; }
+  .nav-menu-dropdown a:not(#_) { margin-left: 1.5rem; font-size: clamp(1.45rem, 6vw, 2.2rem); }
+  .nav-menu-dropdown__label { margin: .7rem 1.5rem .1rem; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--text); }
+  .nav-menu-dropdown a.nav-menu-dropdown__sub:not(#_) { margin-left: 1.5rem; padding: .3rem 0; font-size: 1.05rem; font-weight: 500; letter-spacing: 0; color: #3f3f46; }
+  .nav-menu-dropdown a.nav-menu-dropdown__sub:not(#_):last-of-type { margin-bottom: .6rem; }
+  .nav-menu-dropdown__extra { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1.4rem 1.5rem 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+  .nav-menu-dropdown__extra a:not(#_) { margin: 0; padding: 0; font-size: .95rem; font-weight: 500; letter-spacing: 0; background-image: none; }
+  .nav-menu-dropdown__extra .contact-button:not(#_) { flex: 1 1 100%; height: 48px; padding: 0 1rem; font-size: .95rem; color: #fff; }
+  .nav-menu-dropdown__extra .whatsapp-nav-button:not(#_) { display: inline-flex; width: 44px; height: 44px; color: #fff; font-size: 1.4rem; }
+  .nav-menu-dropdown__lang:not(#_) { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; border: 1px solid var(--border); border-radius: var(--btn-radius); color: var(--heading); }
+  .nav-menu-dropdown__lang[aria-current="true"]:not(#_) { border-color: var(--heading); }
+}
+/* Sur téléphone : logo, « Réserver une visio », Menu. La langue et WhatsApp passent dans le menu. */
+@media (max-width: 560px) {
+  header.nav .nav__right .lang-switch:not(#_), header.nav .nav__right .whatsapp-nav-button:not(#_) { display: none; }
+  header.nav .nav__right .contact-button:not(#_) { height: 44px; padding: 0 .8rem; font-size: .8rem; font-weight: 500; }
+}
+@media (max-width: 360px) {
+  header.nav .nav__right .contact-button:not(#_) { padding: 0 .6rem; font-size: .74rem; }
+  header.nav .nav__right .contact-button:not(#_)::before { display: none; }
+}
+
+/* U4 : sur mobile, barre « Réserver une visio » en bas d'écran après le premier écran
+   (cachée tant que le bandeau cookies, l'assistant, le menu, la réservation ou le footer sont à l'écran) */
+.msd-sticky-cta { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 950; display: flex; gap: 8px; padding: 8px; border: 1px solid var(--border); border-radius: calc(var(--btn-radius) + 6px); background: var(--bg); box-shadow: 0 16px 40px -16px rgba(4, 8, 21, .35); transform: translateY(calc(100% + 30px)); visibility: hidden; transition: transform .32s cubic-bezier(.22, 1, .36, 1), visibility .32s; }
+.msd-sticky-cta.is-visible { transform: none; visibility: visible; }
+.msd-sticky-cta__book { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: .5em; height: 48px; border-radius: var(--btn-radius); background: #2d66f2; color: #fff; font-family: Inter, sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: -.02em; text-decoration: none; }
+.msd-sticky-cta__book::before { content: ""; flex: none; width: 1.45em; height: 1.25em; border-radius: 4px; background: #fff url("/assets/img/google-meet.svg") center / 74% no-repeat; }
+.msd-sticky-cta__book:hover { background: #1a54e8; color: #fff; text-decoration: none; }
+.msd-sticky-cta__wa { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: var(--btn-radius); background: #00b944; color: #fff; font-size: 1.5rem; }
+.msd-sticky-cta__wa:hover { color: #fff; }
+@media (min-width: 761px) { .msd-sticky-cta { display: none; } }
+@media (prefers-reduced-motion: reduce) { .msd-sticky-cta { transition: none; } }
+
+/* U6 : longueur de ligne lisible (68 caractères environ) dans les études de cas et le texte d'introduction */
+.case-study-detail-content:not(#_) > :is(p, ul, ol, blockquote), .case-study-ai-summary__text:not(#_) { max-width: 68ch; }
+.hero__sub:not(#_) { max-width: 62ch; }
+.blog-article-content:not(.case-study-detail-content):not(#_) > :is(p, ul, ol) { max-width: 72ch; }
+
+/* U8 : libellés visibles au-dessus des champs du formulaire de contact */
+.contact-field__label { display: block; margin: 0 0 6px; font-family: var(--font-body, Inter, sans-serif); font-size: 14px; font-weight: 600; line-height: 1.3; letter-spacing: 0; color: var(--heading); }
+
+/* U11 : zones de clic de 44 px sans changer la taille visible (icônes du footer, lien du classement) */
+.footer-social a:not(#_) { position: relative; }
+.footer-social a:not(#_)::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+.hero__ranking small a:not(#_) { position: relative; display: inline-block; }
+.hero__ranking small a:not(#_)::after { content: ""; position: absolute; left: -6px; right: -6px; top: 50%; height: 44px; transform: translateY(-50%); }
+
+/* U12 : bandeau cookies plus compact sur téléphone (environ 11 % de l'écran au lieu de 16 %) */
+@media (max-width: 720px) {
+  .cookie-consent:not(#_) { left: 8px; bottom: 8px; width: calc(100vw - 16px); padding: 12px 14px; }
+  .cookie-consent:not(#_) .cookie-consent__text { margin-bottom: 10px; font-size: 13px; line-height: 1.4; }
+  .cookie-consent:not(#_) .cookie-consent__btn { height: 40px; }
+}

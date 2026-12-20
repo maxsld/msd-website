@@ -846,37 +846,42 @@ function renderSiteHeader() {
           <div class="nav-menu-dropdown" data-nav-menu-dropdown>
             <button class="nav-menu-close" type="button" aria-label="Fermer le menu" data-nav-menu-close>×</button>
             <a href="https://msd-media.com/" data-i18n="nav_home">Accueil</a>
-            <a href="https://msd-media.com/presse/" data-i18n="nav_press">Presse</a>
+            <a href="https://msd-media.com/tarifs/" data-i18n="nav_pricing">Tarifs</a>
+            <span class="nav-menu-dropdown__label" data-i18n="nav_offers">Offres</span>
+            <a class="nav-menu-dropdown__sub" href="https://msd-media.com/creation-landing-page/" data-i18n="footer_landing_page">Création de landing page</a>
+            <a class="nav-menu-dropdown__sub" href="https://msd-media.com/creation-site-web-annecy/" data-i18n="nav_offer_site">Création de site internet</a>
+            <a class="nav-menu-dropdown__sub" href="https://msd-media.com/refonte-site-web-annecy/" data-i18n="nav_offer_redesign">Refonte de site</a>
+            <a class="nav-menu-dropdown__sub" href="https://msd-media.com/seo-local-annecy/" data-i18n="nav_offer_local_seo">SEO local</a>
+            <a class="nav-menu-dropdown__sub" href="https://msd-media.com/audit-seo-annecy/" data-i18n="nav_offer_audit">Audit SEO</a>
             <a href="https://msd-media.com/realisations/" data-i18n="nav_realisations">Réalisations</a>
             <a href="https://msd-media.com/plan-du-site/#secteurs" data-i18n="nav_sectors">Secteurs</a>
             <a href="https://msd-media.com/blog/" data-i18n="nav_blog">Blog</a>
             <a href="https://msd-media.com/contact/" data-i18n="nav_contact">Contact</a>
-            <a href="https://msd-media.com/recrutement/" data-i18n="nav_recruitment">Recrutement</a>
-            <a href="https://msd-media.com/affiliation/" data-i18n="nav_affiliation">Affiliation</a>
           </div>
         </div>
       </div>
 
       <nav class="nav-center" aria-label="Navigation principale">
         <div class="nav-dropdown-item">
-          <a href="https://msd-media.com/blog/"><span class="nav-link-label" data-i18n="nav_resources">Ressources</span> <i class="fa-solid fa-chevron-down nav-dropdown-arrow" aria-hidden="true"></i></a>
+          <a href="https://msd-media.com/tarifs/"><span class="nav-link-label" data-i18n="nav_offers">Offres</span> <i class="fa-solid fa-chevron-down nav-dropdown-arrow" aria-hidden="true"></i></a>
           <div class="nav-megamenu">
             <div class="nav-megamenu__inner">
               <div class="nav-megamenu__links">
-                <a href="https://msd-media.com/blog/" data-i18n="nav_blog">Blog</a>
-                <a href="https://msd-media.com/glossaire/" data-i18n="nav_glossary">Glossaire</a>
-                <a href="https://msd-media.com/outils/" data-i18n="nav_tools">Outils gratuits</a>
-                <a href="https://msd-media.com/presse/" data-i18n="nav_press">Presse</a>
-                <a href="https://msd-media.com/realisations/" data-i18n="nav_realisations">Réalisations</a>
-                <a href="https://msd-media.com/recrutement/" data-i18n="nav_recruitment">Recrutement</a>
-                <a href="https://msd-media.com/#faq" data-i18n="nav_faq">FAQ</a>
+                <a href="https://msd-media.com/creation-landing-page/" data-i18n="footer_landing_page">Création de landing page</a>
+                <a href="https://msd-media.com/creation-site-web-annecy/" data-i18n="nav_offer_site">Création de site internet</a>
+                <a href="https://msd-media.com/refonte-site-web-annecy/" data-i18n="nav_offer_redesign">Refonte de site</a>
+                <a href="https://msd-media.com/seo-local-annecy/" data-i18n="nav_offer_local_seo">SEO local</a>
+                <a href="https://msd-media.com/audit-seo-annecy/" data-i18n="nav_offer_audit">Audit SEO</a>
+                <a href="https://msd-media.com/tarifs/msd-care/" data-i18n="nav_offer_care">Maintenance MSD Care</a>
               </div>
               <div class="nav-megamenu__media">
-                <img width="1280" height="720" src="https://msd-media.com/assets/img/navbar-img.webp" alt="Aperçu des ressources MSD Media : blog, glossaire, réalisations" loading="lazy" decoding="async">
+                <img width="960" height="640" src="https://msd-media.com/assets/img/agence-3xl-photo.webp" alt="Landing page d'Agence 3XL réalisée par MSD Media, sur ordinateur et téléphone" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
         </div>
+        <a href="https://msd-media.com/tarifs/" data-i18n="nav_pricing">Tarifs</a>
+        <a href="https://msd-media.com/realisations/" data-i18n="nav_realisations">Réalisations</a>
         <div class="nav-dropdown-item">
           <a href="https://msd-media.com/plan-du-site/#secteurs"><span class="nav-link-label" data-i18n="nav_sector">Secteur</span> <i class="fa-solid fa-chevron-down nav-dropdown-arrow" aria-hidden="true"></i></a>
           <div class="nav-megamenu">
@@ -902,8 +907,23 @@ function renderSiteHeader() {
             </div>
           </div>
         </div>
-        <a href="https://msd-media.com/realisations/" data-i18n="nav_realisations">Réalisations</a>
-        <a href="https://msd-media.com/recrutement/" data-i18n="nav_recruitment">Recrutement</a>
+        <div class="nav-dropdown-item">
+          <a href="https://msd-media.com/blog/"><span class="nav-link-label" data-i18n="nav_resources">Ressources</span> <i class="fa-solid fa-chevron-down nav-dropdown-arrow" aria-hidden="true"></i></a>
+          <div class="nav-megamenu">
+            <div class="nav-megamenu__inner">
+              <div class="nav-megamenu__links">
+                <a href="https://msd-media.com/blog/" data-i18n="nav_blog">Blog</a>
+                <a href="https://msd-media.com/glossaire/" data-i18n="nav_glossary">Glossaire</a>
+                <a href="https://msd-media.com/outils/" data-i18n="nav_tools">Outils gratuits</a>
+                <a href="https://msd-media.com/a-propos/" data-i18n="footer_about">À propos</a>
+                <a href="https://msd-media.com/#faq" data-i18n="nav_faq">FAQ</a>
+              </div>
+              <div class="nav-megamenu__media">
+                <img width="1280" height="720" src="https://msd-media.com/assets/img/navbar-img.webp" alt="Aperçu des ressources MSD Media : blog, glossaire, réalisations" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
       </nav>
 
       <div class="nav__right">
@@ -1044,6 +1064,8 @@ function renderFullFooter(assetPrefix) {
           <li><a href="https://msd-media.com/glossaire/" data-i18n="footer_glossary">Glossaire</a></li>
           <li><a href="https://msd-media.com/outils/" data-i18n="footer_tools">Outils gratuits</a></li>
           <li><a href="https://msd-media.com/recrutement/" data-i18n="nav_recruitment">Recrutement</a></li>
+          <li><a href="https://msd-media.com/presse/" data-i18n="nav_press">Presse</a></li>
+          <li><a href="https://msd-media.com/affiliation/" data-i18n="nav_affiliation">Affiliation</a></li>
         </ul>
       </div>
     </div>

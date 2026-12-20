@@ -52,7 +52,7 @@ Aucun.
 
 ## Tirets cadratins dans le texte visible
 
-199 tirets dans 44 fichiers. On les retire quand on retouche une page pour une autre raison (deux phrases, ou deux-points), jamais en passe globale. Les plus touchés :
+193 tirets dans 41 fichiers. On les retire quand on retouche une page pour une autre raison (deux phrases, ou deux-points), jamais en passe globale. Les plus touchés :
 
 - `/terms/cgv.html` : 29
 - `/tarifs/` : 12

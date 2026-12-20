@@ -444,20 +444,19 @@ header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-
 header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"])::before {
   content: "";
   flex: none;
-  width: 1.45em;
-  height: 1.25em;
-  border-radius: 4px;
-  background: #fff url("/assets/img/google-meet.svg") center / 74% no-repeat;
+  width: 1.15em;
+  height: .95em;
+  background: url("/assets/img/google-meet.svg") center / contain no-repeat;
 }
 
-/* Bouton « Réserver une visio » de l'en-tête : gris du 2026-12-04, bleu depuis le 2026-12-20 (revue UX, U3 :
-   une seule action principale sur tout le site). Le logo Meet garde ses couleurs sur une pastille blanche. */
+/* Bouton « Réserver une visio » de l'en-tête en gris (2026-12-04, demande de Maxens ; passé en bleu puis remis en gris
+   le 2026-12-20 à sa demande). Le logo Meet garde ses couleurs. Les boutons des heros et la barre mobile restent bleus. */
 .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"]):not(.msd-chat__book) {
-  color: #fff;
-  background: #2d66f2;
+  color: #0f0f0f;
+  background: #ececec;
 }
 .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-call/"], [href*="cal.com/maxens-soldan-msd-media"], [href="#creneau"]):not(.msd-chat__book):hover {
-  background: #1a54e8;
+  background: #e0e0e0;
 }
 
 /* Bandeau cookies en carte flottante, en bas à gauche (2026-12-05, demande de Maxens), aux couleurs du site :
@@ -529,7 +528,7 @@ header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-
   .nav-menu-dropdown a.nav-menu-dropdown__sub:not(#_):last-of-type { margin-bottom: .6rem; }
   .nav-menu-dropdown__extra { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1.4rem 1.5rem 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
   .nav-menu-dropdown__extra a:not(#_) { margin: 0; padding: 0; font-size: .95rem; font-weight: 500; letter-spacing: 0; background-image: none; }
-  .nav-menu-dropdown__extra .contact-button:not(#_) { flex: 1 1 100%; height: 48px; padding: 0 1rem; font-size: .95rem; color: #fff; }
+  .nav-menu-dropdown__extra .contact-button:not(#_) { flex: 1 1 100%; height: 48px; padding: 0 1rem; font-size: .95rem; color: #0f0f0f; }
   .nav-menu-dropdown__extra .whatsapp-nav-button:not(#_) { display: inline-flex; width: 44px; height: 44px; color: #fff; font-size: 1.4rem; }
   .nav-menu-dropdown__lang:not(#_) { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; border: 1px solid var(--border); border-radius: var(--btn-radius); color: var(--heading); }
   .nav-menu-dropdown__lang[aria-current="true"]:not(#_) { border-color: var(--heading); }

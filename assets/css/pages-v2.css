@@ -59,7 +59,7 @@ main p, main li { font-family: var(--font-body); }
 .split-layout:not(#_) form { max-width: none; margin-left: 0; margin-right: 0; }
 .split-layout__img:not(#_) { border-radius: var(--radius); overflow: hidden; background: var(--tile); min-height: 360px; }
 .split-layout__img:not(#_) img { width: 100%; height: 100%; object-fit: cover; }
-.affiliate-recommendation__inner:not(#_) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 64px; width: min(1200px, calc(100% - 4rem)); margin: 0 auto; }
+.affiliate-recommendation__inner:not(#_) { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem 64px; width: min(860px, calc(100% - 4rem)); margin: 0 auto; }
 .affiliate-recommendation__heading:not(#_) { grid-column: 1 / -1; justify-self: stretch; width: auto; max-width: none; margin: 0; text-align: left; }
 .affiliate-recommendation__heading:not(#_) :is(h2, h3, p) { margin-left: 0; text-align: left; }
 .affiliate-recommendation__inner:not(#_) form { max-width: none; margin: 0; }

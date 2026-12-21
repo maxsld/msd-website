@@ -504,8 +504,8 @@ header.nav .contact-button:is([href*="/reserver-un-appel/"], [href*="/en/book-a-
 /* U4 : sur ordinateur, l'en-tête reste accessible : il se cache quand on descend, revient dès qu'on remonte.
    Sticky (et non fixed) : pas de décalage de la page ; pas de transform, pour garder les méga-menus en position fixe. */
 @media (min-width: 1025px) {
-  header.nav:not(#_) { position: sticky; top: 0; transition: top .28s cubic-bezier(.22, 1, .36, 1), box-shadow .2s ease; }
-  header.nav.is-stuck:not(#_) { box-shadow: 0 1px 0 var(--line), 0 12px 32px -24px rgba(4, 8, 21, .28); }
+  header.nav:not(#_) { position: sticky; top: 0; transition: top .28s cubic-bezier(.22, 1, .36, 1), background-color .2s ease; }
+  header.nav.is-stuck:not(#_) { background: #fff; box-shadow: none; }
   header.nav.is-hidden:not(#_) { top: -84px; }
 }
 @media (prefers-reduced-motion: reduce) { header.nav:not(#_) { transition: none; } }

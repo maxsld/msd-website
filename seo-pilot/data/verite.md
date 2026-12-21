@@ -7,7 +7,7 @@ Relevé automatique de `scripts/check-verite.py`, à comparer au registre `seo-p
 Aucun.
 ## À relire (preuve à vérifier dans FAITS.md)
 
-### Garantie (32)
+### Garantie (34)
 - `/en/` : « No agency can guarantee a citation, but these foundations clearly improve your chances." »
 - `/en/` : « No agency can guarantee a citation, but these foundations clearly improve your chances. »
 - `/tarifs/` : « Une position garantie sur Google ou une citation par les IA : aucune agence ne peut la promettre »
@@ -20,17 +20,15 @@ Aucun.
 - `/en/pricing/msd-care/` : « No ranking guarantee: we show you the numbers, month after month »
 - `/en/pricing/msd-care/` : « Guaranteed results from the first session »
 - `/en/landing-page-design/` : « name": "Does SEO guarantee visitors or customers? »
-- … et 20 autre(s)
+- … et 22 autre(s)
 
-### Note sur 5 attribuée à MSD Media (9)
+### Note sur 5 attribuée à MSD Media (7)
 - `/a-propos/` : « Chaque avis publié est réel et vérifiable, et chaque avis Trustpilot est noté 5 / 5. »
 - `/creation-landing-page/` : « Chaque avis Trustpilot est noté 5 / 5."}}, {"@type": "Question »
 - `/creation-landing-page/` : « Chaque avis Trustpilot est noté 5 / 5. »
 - `/en/about/` : « Every published review is real and verifiable, and every Trustpilot review is rated 5 / 5. »
 - `/en/landing-page-design/` : « Each Trustpilot review is rated 5 / 5." »
 - `/en/landing-page-design/` : « Each Trustpilot review is rated 5 / 5. »
-- `/blog/articles/agence-landing-page-site-web-france-msd-media/` : « Chaque avis Trustpilot est noté 5 / 5. »
-- `blog/sources/agence-landing-page-site-web-france-msd-media.md` : « Chaque avis Trustpilot est noté 5 / 5. »
 - `data/services.json` : « Chaque avis Trustpilot est noté 5 / 5.</p>" »
 
 ### Nombre de clients (2)
@@ -52,7 +50,7 @@ Aucun.
 
 ## Tirets cadratins dans le texte visible
 
-193 tirets dans 41 fichiers. On les retire quand on retouche une page pour une autre raison (deux phrases, ou deux-points), jamais en passe globale. Les plus touchés :
+183 tirets dans 39 fichiers. On les retire quand on retouche une page pour une autre raison (deux phrases, ou deux-points), jamais en passe globale. Les plus touchés :
 
 - `/terms/cgv.html` : 29
 - `/tarifs/` : 12
@@ -68,4 +66,4 @@ Aucun.
 - `/site-web-immobilier/` : 6
 - `/site-web-avocat/` : 5
 - `/site-web-medecin/` : 5
-- `/blog/articles/agence-landing-page-site-web-france-msd-media/` : 5
+- `/site-web-coach/` : 4

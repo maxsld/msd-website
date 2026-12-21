@@ -2081,6 +2081,16 @@
       "source": "/blog/articles/coaching-maxime-sciare-dirigeant-agence/",
       "destination": "/realisations/maxime-sciare/",
       "permanent": true
+    },
+    {
+      "source": "/blog/articles/agence-landing-page-site-web-france-msd-media",
+      "destination": "https://msd-media.com/creation-landing-page/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/articles/agence-landing-page-site-web-france-msd-media/",
+      "destination": "https://msd-media.com/creation-landing-page/",
+      "permanent": true
     }
   ],
   "headers": [

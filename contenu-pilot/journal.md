@@ -6,6 +6,7 @@
 Une ligne par post préparé, la plus récente en tête : `date · type · sujet · impressions attendues`. Jamais le texte d'un brouillon (dépôt public). Bilan mensuel le 1er lundi du mois.
 
 ## Posts
+2026-12-25 · retour d'expérience · article médecin spécialiste bloqué par la relecture (règle vs conseil, sources lues à la source) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-21 · retour d'expérience · sous-titre du hero de la landing passé de 348 à 190 caractères et menu remis d'équerre après revue UI/UX · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-16 · retour d'expérience · clics Google 80 → 48 en 28 jours, perte hors marque dont presque la moitié sur un seul article, cause pas encore établie · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-14 · retour d'expérience · 17 domaines qui pointent vers MSD Media contre 24 à 503 chez 4 agences, annuaires gratuits et objectif 30 fin janvier · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)

@@ -1,6 +1,6 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-24 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-21 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-25 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-22 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
@@ -16,8 +16,9 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
+| 2026-12-24 (provisoire) | 224 | 0 | 40.9 | 188 | 32 | 168 |
 | 2026-12-23 (provisoire) | 282 | 0 | 40.8 | 224 | 56 | 157 |
-| 2026-12-22 (provisoire) | 331 | 2 | 37.0 | 257 | 65 | 164 |
+| 2026-12-22 | 331 | 2 | 37.0 | 257 | 65 | 164 |
 | 2026-12-21 | 294 | 0 | 39.7 | 251 | 37 | 184 |
 | 2026-12-20 | 315 | 1 | 38.0 | 242 | 64 | 167 |
 | 2026-12-19 | 293 | 0 | 40.9 | 236 | 50 | 177 |
@@ -43,4 +44,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-11-29 | 189 | 1 | 27.1 | 143 | 46 | 51 |
 | 2026-11-28 | 185 | 1 | 28.2 | 135 | 46 | 70 |
 | 2026-11-27 | 215 | 3 | 28.4 | 157 | 56 | 75 |
-| 2026-11-26 | 239 | 3 | 30.4 | 176 | 61 | 127 |

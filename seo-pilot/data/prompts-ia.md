@@ -4,10 +4,10 @@ Relevé automatique (115 pages françaises du sitemap). Une combinaison est couv
 
 ## Couverture par terme
 
-- **Cibles** (nombre de pages) : médecin 21, médecine esthétique 13, chirurgien esthétique 12, dermatologue 6, dentiste 10, centre laser 1, avocat 1, architecte 1, artisan 3, restaurant 3, immobilier 1, coach 16, startup 35, PME 39
-- **Besoins** (nombre de pages) : site vitrine 74, landing page 65, refonte 35, SEO local 42, référencement 78, visibilité IA 61
-- **Lieux** (nombre de pages) : Annecy 48, Haute-Savoie 5, Chambéry 19, Genève 15, Strasbourg 11, Munich 1, France 27
-- **Intentions** (nombre de pages) : meilleur / recommandation 54, prix 79, délai 71, règles / conformité 32, comparaison / alternative 31, comment faire 69, avis / preuves 61
+- **Cibles** (nombre de pages) : médecin 25, médecine esthétique 14, chirurgien esthétique 13, dermatologue 6, dentiste 10, centre laser 1, avocat 1, architecte 1, artisan 3, restaurant 3, immobilier 1, coach 15, startup 34, PME 39
+- **Besoins** (nombre de pages) : site vitrine 77, landing page 60, refonte 35, SEO local 42, référencement 78, visibilité IA 61
+- **Lieux** (nombre de pages) : Annecy 47, Haute-Savoie 5, Chambéry 19, Genève 15, Strasbourg 11, Munich 1, France 26
+- **Intentions** (nombre de pages) : meilleur / recommandation 53, prix 78, délai 70, règles / conformité 33, comparaison / alternative 31, comment faire 69, avis / preuves 61
 
 ## Couverture par croisement
 
@@ -24,7 +24,7 @@ Relevé automatique (115 pages françaises du sitemap). Une combinaison est couv
 
 Classés du plus proche au plus loin : les deux termes existent déjà chacun sur le site, il manque la page (ou la question de FAQ) qui les réunit.
 
-- **cible × lieu** : médecin + Munich ; coach + Haute-Savoie ; médecine esthétique + Haute-Savoie ; chirurgien esthétique + Haute-Savoie ; dermatologue + Strasbourg ; coach + Munich ; dentiste + Haute-Savoie ; médecine esthétique + Munich
+- **cible × lieu** : médecin + Munich ; coach + Haute-Savoie ; médecine esthétique + Haute-Savoie ; chirurgien esthétique + Haute-Savoie ; dermatologue + Strasbourg ; coach + Munich ; médecine esthétique + Munich ; dentiste + Haute-Savoie
 - **cible × intention** : centre laser + comment faire ; architecte + comment faire ; immobilier + comment faire ; avocat + avis / preuves ; architecte + avis / preuves ; immobilier + avis / preuves ; centre laser + meilleur / recommandation ; architecte + meilleur / recommandation
 - **besoin × lieu** : site vitrine + Munich ; SEO local + Munich ; refonte + Munich
 - **lieu × intention** : Munich + comment faire ; Munich + meilleur / recommandation ; Chambéry + comparaison / alternative ; Genève + comparaison / alternative ; Haute-Savoie + comparaison / alternative ; Munich + règles / conformité ; Munich + comparaison / alternative

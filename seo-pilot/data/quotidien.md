@@ -1,23 +1,21 @@
 # Veille quotidienne Search Console
 
-Mise à jour le 2026-12-26 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-23 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
+Mise à jour le 2026-12-27 (workflow seo-quotidien.yml, chaque matin). Jours complets jusqu'au 2026-12-24 ; les jours suivants sont provisoires (Search Console les complète en 2 à 3 jours) et ne déclenchent pas d'alerte.
 
 Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affilée sous 75 % de la médiane des 14 jours précédents, hors bruit) justifie une action le lundi. Une alerte « bruit » ou « à suivre » se mentionne au plus en une ligne dans le compte rendu, jamais comme une chute.
 
 ## Alertes des 7 derniers jours complets
 
-- **info** · 2026-12-17 : 315 impressions contre 247 d'habitude (+28 %), 1 clic(s), position 38.0. Hausse.
-  - /site-web-dentiste/ : 7 → 18 impressions, position 38 → 43
-  - /agence-web-strasbourg/ : 7 → 18 impressions, position 60 → 66
-  - /blog/articles/ameliorer-taux-conversion-site-web/ : 0 → 11 impressions, position 0 → 28
-  - /creation-landing-page/ : 7 → 17 impressions, position 31 → 24
+Aucune : tous les jours sont à moins de 25 % de la normale.
+
 
 ## Jour par jour (28 jours)
 
 | Jour | Impressions | Clics | Position | Ordinateur | Mobile | Au-delà de la pos. 30 |
 |---|---|---|---|---|---|---|
+| 2026-12-26 (provisoire) | 236 | 1 | 43.0 | 188 | 40 | 137 |
 | 2026-12-25 (provisoire) | 217 | 0 | 40.0 | 174 | 39 | 134 |
-| 2026-12-24 (provisoire) | 225 | 0 | 40.7 | 189 | 32 | 168 |
+| 2026-12-24 | 225 | 0 | 40.7 | 189 | 32 | 168 |
 | 2026-12-23 | 282 | 0 | 40.8 | 224 | 56 | 157 |
 | 2026-12-22 | 331 | 2 | 37.0 | 257 | 65 | 164 |
 | 2026-12-21 | 294 | 0 | 39.7 | 251 | 37 | 184 |
@@ -43,4 +41,3 @@ Règle pour l'agence : seule une alerte **confirmée** (3 jours complets d'affil
 | 2026-12-01 | 293 | 0 | 34.2 | 219 | 69 | 142 |
 | 2026-11-30 | 224 | 3 | 28.9 | 170 | 52 | 95 |
 | 2026-11-29 | 189 | 1 | 27.1 | 143 | 46 | 51 |
-| 2026-11-28 | 185 | 1 | 28.2 | 135 | 46 | 70 |

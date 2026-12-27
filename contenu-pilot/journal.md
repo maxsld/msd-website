@@ -1,3 +1,4 @@
+2026-12-28 · retour d'expérience · refonte du site : retoucher page par page ne change pas un site qui fait template, et le coût du gel pendant la refonte · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-18 · retour d'expérience · les IA répètent des erreurs écrites sur mes fiches d'annuaires (confinement, 2 tours de retours, 14 jours) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-11 · retour d'expérience · numéro ADELI remplacé par le RPPS : ce qu'un site de psychologue doit afficher (article mentions légales) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)
 2026-12-23 · récit perso / opinion · retrait de l'article d'autopromotion du blog (0 impression sur 10 relevés Search Console) · non prédit (API dashboard 401, jeton refusé) · bilan du précédent : impossible (API injoignable)

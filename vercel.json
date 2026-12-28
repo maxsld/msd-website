@@ -2091,6 +2091,16 @@
       "source": "/blog/articles/agence-landing-page-site-web-france-msd-media/",
       "destination": "https://msd-media.com/creation-landing-page/",
       "permanent": true
+    },
+    {
+      "source": "/blog/articles/maillage-interne-guide-seo",
+      "destination": "https://msd-media.com/audit-seo-annecy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/articles/maillage-interne-guide-seo/",
+      "destination": "https://msd-media.com/audit-seo-annecy/",
+      "permanent": true
     }
   ],
   "headers": [

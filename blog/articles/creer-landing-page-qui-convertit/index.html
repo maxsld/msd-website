@@ -1576,7 +1576,7 @@ function _msdConsentSignal(state){
 .cookie-consent__btn:hover { opacity: .85; }
 body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le menu ouvert */
 @media (max-width: 767px) { /* téléphone : en bas, plus compact */
-  .cookie-consent { padding: 12px; }
+  .cookie-consent { padding: 12px; box-shadow: 0 0 0 4px #efefef; } /* bordure claire : ne se confond pas avec les boutons noirs dessous */
   .cookie-consent__text { margin-bottom: 10px; font-size: 13px; line-height: 18px; }
   .cookie-consent__btn { height: 38px; }
 }

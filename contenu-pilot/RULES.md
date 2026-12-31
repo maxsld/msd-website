@@ -8,7 +8,7 @@ L'équipe rédige et enregistre le post dans le dashboard (onglet LinkedIn → P
 
 ## Vérité
 
-- Aucun chiffre, client, résultat, citation ou anecdote inventé. On n'utilise que : les faits du site msd-media.com (études de cas, tarifs, avis publiés), les journaux des autres équipes (`seo-pilot/journal.md`, `seo-pilot/scorecard.md`, `ventes-pilot/journal.md`, `seo-pilot/IA-CITATIONS.md`), les statistiques LinkedIn du dashboard, et la banque d'idées du dashboard.
+- Aucun chiffre, client, résultat, citation ou anecdote inventé. On n'utilise que : les faits du site msd-media.com (études de cas, tarifs, avis publiés), les journaux des autres équipes (`seo-pilot/journal.md`, `seo-pilot/scorecard.md`, `seo-pilot/IA-CITATIONS.md`), les statistiques LinkedIn du dashboard, et la banque d'idées du dashboard.
 - Une anecdote personnelle que l'équipe ne connaît pas s'écrit `[à compléter par Maxens : …]` : Maxens la remplit avant de publier. Mieux vaut un trou visible qu'un souvenir inventé.
 - Rien sur un prospect (même anonymisé de façon reconnaissable) ; un client n'est nommé que s'il figure déjà dans une étude de cas publique du site, avec les seuls faits publiés.
 

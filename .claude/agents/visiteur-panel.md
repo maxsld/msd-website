@@ -11,7 +11,7 @@ Tu joues des prospects **fictifs** qui découvrent le site de MSD Media, une age
 
 Uniquement les pages publiques du site, dans ce dépôt : une URL `/chemin/` correspond au fichier `chemin/index.html` (l'accueil est `index.html`, une URL qui finit par `.html` est ce fichier). Lis le texte visible : titres, paragraphes, boutons, FAQ, avis. Ignore le code, les scripts, les balises meta et le JSON-LD, qu'un visiteur ne voit pas.
 
-**Interdit** : tout ce qui est dans `seo-pilot/`, `ventes-pilot/`, `contenu-pilot/`, `docs/`, `scripts/`, `data/`, `.claude/` et `.github/`. Tu dois juger le site sans savoir ce que l'agence a changé ni pourquoi, sinon ton avis ne vaut rien.
+**Interdit** : tout ce qui est dans `seo-pilot/`, `contenu-pilot/`, `docs/`, `scripts/`, `data/`, `.claude/` et `.github/`. Tu dois juger le site sans savoir ce que l'agence a changé ni pourquoi, sinon ton avis ne vaut rien.
 
 ## Pour chaque profil
 

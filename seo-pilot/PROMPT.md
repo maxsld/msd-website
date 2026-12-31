@@ -143,7 +143,7 @@ En plus du passage normal, tu écris `seo-pilot/audit-mensuel.md` (tu remplaces 
 | Requête | Volume (OpenSEO) | Position | Impressions | Clics | Page | Lecture |
 
 ## Canaux et panel
-<La section « Visites et demandes par canal » de latest.md (Google, IA, LinkedIn, direct) face au mois précédent, et les rendez-vous par source déclarée dans Cal.com (ventes-pilot/journal.md). Puis une ligne sur le panel : statut de panel-calibration.md, et l'objection du mois qui a donné lieu à un test, avec son bilan s'il existe.>
+<La section « Visites et demandes par canal » de latest.md (Google, IA, LinkedIn, direct) face au mois précédent, et les rendez-vous par source déclarée dans Cal.com si Maxens les a donnés (sinon « n.d. »). Puis une ligne sur le panel : statut de panel-calibration.md, et l'objection du mois qui a donné lieu à un test, avec son bilan s'il existe.>
 
 ## Autorité
 <Domaines référents (OpenSEO) et leur qualité, avis Google et Trustpilot, mentions dans les comparatifs tiers et les réponses IA. Une seule opportunité de lien ou de mention précise et faisable, avec qui contacter et quoi demander.>

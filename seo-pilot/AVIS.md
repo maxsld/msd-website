@@ -6,7 +6,7 @@ Objectif : 10 avis fin janvier 2027, 15 fin avril, 20 fin octobre, puis un avis 
 
 `[à ajouter par Maxens : fiche Google Business → « Demander des avis » → copier le lien]`
 
-L'équipe commerciale l'utilise dans les brouillons de demande d'avis, 7 jours après chaque livraison (`ventes-pilot/PROMPT.md`).
+Maxens l'utilise dans ses demandes d'avis, après chaque livraison. (L'équipe commerciale, qui les préparait en brouillon, est supprimée depuis le 2026-12-31.)
 
 ## Pourquoi des avis ont été supprimés
 

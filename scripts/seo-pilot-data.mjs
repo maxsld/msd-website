@@ -243,7 +243,7 @@ if (g('current')) {
       const top = [...v.sources].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([s, n]) => `${s} (${n})`).join(', ');
       lines.push(`| ${c} | ${v.visits} | ${prev.get(c).visits} | ${v.intents} | ${v.leads} | ${top || '-'} |`);
     }
-    lines.push('', '_Une IA qui cite le site sans qu\'on clique ne laisse aucune trace ici : voir `seo-pilot/IA-CITATIONS.md`. La source déclarée dans le questionnaire Cal.com (bilan mensuel de `ventes-pilot/journal.md`) reste la mesure de référence des réservations par canal._');
+    lines.push('', '_Une IA qui cite le site sans qu\'on clique ne laisse aucune trace ici : voir `seo-pilot/IA-CITATIONS.md`. La source déclarée dans le questionnaire Cal.com reste la mesure de référence des réservations par canal._');
   }
 }
 

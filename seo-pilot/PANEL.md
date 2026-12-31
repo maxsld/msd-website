@@ -64,7 +64,7 @@ Le panel n'a de valeur que s'il voit ce que voient les vrais visiteurs. Chaque m
    - ce que prévoyait le panel : part des profils arrivés sur la page qui partent dès le premier écran, et décisions finales ;
    - ce que montre la réalité : intentions et leads GA4, défilement moyen et retours rapides Clarity.
    Accord si les deux disent la même chose (le panel voit les visiteurs partir et Clarity montre un défilement faible ou des retours rapides, ou le panel voit des réservations et GA4 compte des intentions). Désaccord sinon. Pas assez de données : ne compte pas.
-2. **Canaux** : compare l'ordre des canaux dans le panel (lequel fait le plus avancer vers la réservation) à la section « Visites et demandes par canal » de `latest.md` et au dernier bilan de `ventes-pilot/journal.md` (rendez-vous par source déclarée dans Cal.com).
+2. **Canaux** : compare l'ordre des canaux dans le panel (lequel fait le plus avancer vers la réservation) à la section « Visites et demandes par canal » de `latest.md`.
 3. **Verdict** : ajoute en tête du fichier une entrée `## AAAA-MM` avec le tableau des pages comparées (page, panel, réalité, accord ou désaccord), la ligne des canaux, et le statut :
    - `fiable` : au moins 2 accords sur 3 comparaisons possibles ;
    - `à surveiller` : moins de 2 accords sur 3 ;

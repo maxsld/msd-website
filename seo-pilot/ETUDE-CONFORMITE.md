@@ -1,10 +1,10 @@
 # Étude : les sites de santé esthétique face aux règles de publicité
 
-Données de l'étude décidée par Maxens le 2026-11-29 (angle de la prospection, voir `ventes-pilot/CIBLES.md`) et projet du trimestre de l'agence SEO (`seo-pilot/STRATEGY.md`). **Totaux anonymes uniquement** : aucun nom de praticien, de cabinet, de site ni de ville. Le chef commercial ajoute les audits de chaque lot au tableau du mois ; l'agence SEO en tire l'article de données quand l'échantillon atteint 100 sites.
+Données de l'étude décidée par Maxens le 2026-11-29 et projet du trimestre de l'agence SEO (`seo-pilot/STRATEGY.md`). **Totaux anonymes uniquement** : aucun nom de praticien, de cabinet, de site ni de ville. L'équipe commerciale, supprimée le 2026-12-31, ajoutait les audits au tableau du mois : la collecte est arrêtée ; l'agence SEO en tire l'article de données quand l'échantillon atteint 100 sites.
 
 ## Protocole
 
-Pour chaque site audité par l'agent `chercheur-prospects` (accueil, une page d'acte, page contact ou mentions légales), on note si l'élément est présent (oui / non) :
+Pour chaque site audité (accueil, une page d'acte, page contact ou mentions légales), on note si l'élément est présent (oui / non) :
 
 | Code | Critère |
 |---|---|

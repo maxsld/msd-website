@@ -1093,6 +1093,18 @@ div.scard .scard__foot { display: none; }
 .ctable td:first-child { font-weight: 600; color: var(--fg); }
 .ctable td { color: var(--muted); }
 .ctable td.yes { color: var(--fg); }
+@media (max-width: 767px) { /* téléphone : le critère sur sa ligne, les 3 offres côte à côte dessous */
+  .ctable-wrap { overflow: visible; }
+  .ctable:not(.ctable--no) { min-width: 0; }
+  .ctable:not(.ctable--no), .ctable:not(.ctable--no) tbody { display: block; }
+  .ctable:not(.ctable--no) thead { display: contents; }
+  .ctable:not(.ctable--no) tr { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--divider); }
+  .ctable:not(.ctable--no) thead tr { position: sticky; top: 0; z-index: 2; align-items: center; background: var(--card); }
+  .ctable:not(.ctable--no) th, .ctable:not(.ctable--no) td { padding: 4px 6px 14px; border-bottom: 0; text-align: center; font-size: 14px; line-height: 20px; }
+  .ctable:not(.ctable--no) th { padding: 12px 6px; font-size: 13px; line-height: 17px; color: var(--fg); }
+  .ctable:not(.ctable--no) th:first-child { display: none; }
+  .ctable:not(.ctable--no) td:first-child { grid-column: 1 / -1; padding: 14px 6px 4px; }
+}
 .ctable--no { min-width: 0; } .ctable--no tr:first-child td { border-top: 1px solid var(--divider); }
 @media (max-width: 720px) { .ctable--no td { display: block; padding: 0 0 16px; } .ctable--no td:first-child { padding: 16px 0 2px; border-bottom: 0; } .ctable--no tr:first-child td + td { border-top: 0; } }
 .gloss { display: grid; grid-template-columns: 240px 1fr; border-top: 1px solid var(--divider); }

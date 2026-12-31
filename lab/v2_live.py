@@ -139,6 +139,16 @@ def add_canonical(html, dst_rel):
     return html.replace('</title>', '</title>\n<link rel="canonical" href="https://msd-media.com/' + path + '">', 1)
 
 
+def fix_dead_anchors(html, rel):
+    """Boutons repris de l'accueil (#contact, #realisations) sur une page sans ces sections : ils mènent à la vraie page."""
+    en = rel.startswith('en/')
+    for a, to in (('contact', '/en/book-a-call/' if en else '/reserver-un-appel/'),
+                  ('realisations', '/en/work/' if en else '/realisations/')):
+        if f'id="{a}"' not in html:
+            html = html.replace(f'href="#{a}"', f'href="{to}"')
+    return html
+
+
 def process(html, dst_rel, robots):
     """Page V2 générée -> page prête pour la racine du site."""
     lang = 'en' if dst_rel.startswith('en/') else 'fr'
@@ -167,7 +177,7 @@ def process(html, dst_rel, robots):
     if body_add:
         i = html.rindex('</body>')
         html = html[:i] + body_add + html[i:]
-    return html
+    return fix_dead_anchors(html, dst_rel)
 
 
 def skip(rel):

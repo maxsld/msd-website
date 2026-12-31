@@ -10,6 +10,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+if (fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8').includes('id="hands-data"')) {
+  console.log('V2 en ligne depuis le 2026-12-31 : ce générateur est retiré (il écrirait l’ancien modèle). Modifier les pages directement.');
+  process.exit(0);
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://msd-media.com';

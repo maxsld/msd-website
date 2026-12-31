@@ -50,7 +50,7 @@ Prévoyez l'hébergement, le nom de domaine et la maintenance chaque année, et 
 | Maintenance | 300 à 2 400 € par an |
 | SEO local à Annecy | 500 à 2 000 € par mois |
 
-Demandez à chaque prestataire ce qui est compris dans son prix et ce qui sera facturé ensuite. Chez MSD Media, la maintenance s'appelle [MSD Care](https://msd-media.com/tarifs/msd-care/). C'est une formule mensuelle en option, qui couvre notamment l'hébergement géré, la surveillance et les sauvegardes.
+Demandez à chaque prestataire ce qui est compris dans son prix et ce qui sera facturé ensuite.
 
 ## Qu'est-ce qui fait varier le prix d'un site web ?
 

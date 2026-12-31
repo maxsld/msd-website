@@ -128,7 +128,7 @@ Sans entretien, les problèmes s'accumulent :
 - les sauvegardes ne sont jamais faites, et une panne fait perdre les données ;
 - la position dans Google recule.
 
-Prévoyez un budget de maintenance dès le départ, ou confiez-la à votre prestataire. Chez MSD Media, c'est le rôle de [MSD Care](https://msd-media.com/tarifs/msd-care/), notre offre de maintenance, proposée en option.
+Prévoyez un budget de maintenance dès le départ, ou confiez-la à votre prestataire.
 
 ### Erreur 10 : ne pas mesurer les résultats
 

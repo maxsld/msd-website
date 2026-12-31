@@ -6,3 +6,7 @@ contenu-pilot/
 # Documentation interne (jamais publiée)
 docs/
 CLAUDE.md
+# Générateur de la V2 (jamais servi)
+lab/
+# Carte interne du code (jamais servie)
+graphify-out/

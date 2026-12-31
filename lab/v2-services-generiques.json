@@ -1,0 +1,320 @@
+{
+ "creation-site-web": {
+  "title": "Création de site internet sur mesure, en 21 jours | MSD Media",
+  "description": "Site internet sur mesure : design, textes et SEO inclus. Première version en 7 jours, en ligne en 21 jours. Code, domaine et accès vous sont remis.",
+  "h1": "Création de site web sur mesure.",
+  "subtitle": "Design, textes et SEO inclus. Première version en 7 jours, en ligne en 21.",
+  "section_title": "Ce qui fait un site qui rapporte.",
+  "focus": {
+   "title": "Avant le design, la structure.",
+   "paragraphs": [
+    "Un site qui convertit part d'une question simple : que doit faire le visiteur en arrivant ? Nous fixons d'abord les pages, le message de chacune et le chemin jusqu'à la prise de contact. Le design vient ensuite servir cette structure.",
+    "Vous avez déjà un site ? La <a href=\"/refonte-site-web/\">refonte</a> part de l'existant au lieu de repartir de zéro."
+   ],
+   "links": [
+    {
+     "href": "/refonte-site-web/",
+     "label": "Refondre un site"
+    },
+    {
+     "href": "/creation-landing-page/",
+     "label": "Créer une landing page"
+    },
+    {
+     "href": "/audit-seo/",
+     "label": "Faire un audit SEO"
+    },
+    {
+     "href": "/seo-local/",
+     "label": "Travailler le SEO local"
+    }
+   ],
+   "nav_label": "Choisir votre prestation"
+  },
+  "story": [
+   {
+    "eyebrow": "Sur mesure",
+    "title": "Aucun template, aucun thème acheté",
+    "paragraphs": [
+     "Chaque page est dessinée puis codée pour votre activité. Pas de thème WordPress à mettre à jour, pas d'extensions à surveiller."
+    ]
+   },
+   {
+    "eyebrow": "Textes et SEO",
+    "title": "Écrit pour vos clients, construit pour Google",
+    "paragraphs": [
+     "Les textes sont rédigés avec vous, à partir de ce que vos clients cherchent. Vitesse, balises et maillage sont posés pendant la construction, pas après."
+    ]
+   },
+   {
+    "eyebrow": "7 jours, puis 21",
+    "title": "Une première version dès le 7e jour",
+    "paragraphs": [
+     "Vous validez la direction sur une vraie page. La version finale est en ligne 21 jours après la réception de vos éléments.",
+     "À la livraison, le code source, le nom de domaine et les accès vous sont remis."
+    ]
+   }
+  ],
+  "cards": [],
+  "faq": [
+   {
+    "q": "Combien coûte un site internet sur mesure ?",
+    "a": "<p>Le prix dépend du nombre de pages et des contenus à produire. Chaque projet est chiffré après un premier appel ; nos offres sont détaillées sur la <a href=\"/tarifs/\">page tarifs</a>.</p>"
+   },
+   {
+    "q": "En combien de temps mon site est-il en ligne ?",
+    "a": "<p>Une première version est prête en 7 jours, la version finale en 21 jours à compter de la réception de vos éléments.</p>"
+   },
+   {
+    "q": "Le site m'appartient-il ?",
+    "a": "<p>Oui. Le code source, le nom de domaine et les accès vous sont remis à la livraison. Aucun abonnement n'est obligatoire.</p>"
+   },
+   {
+    "q": "Pourrai-je modifier mon site moi-même ?",
+    "a": "<p>Oui. Vous recevez un site simple à gérer, avec un accès complet et des consignes claires pour votre équipe.</p>"
+   },
+   {
+    "q": "Site vitrine ou landing page ?",
+    "a": "<p>Le site vitrine présente toute votre activité sur plusieurs pages. La <a href=\"/creation-landing-page/\">landing page</a> pousse une seule offre vers une seule action. Nous vous aidons à choisir lors du premier appel.</p>"
+   },
+   {
+    "q": "Comment se passent les échanges ?",
+    "a": "<p>En visio. Le premier appel dure 30 minutes, il est gratuit et sans engagement.</p>"
+   }
+  ]
+ },
+ "refonte-site-web": {
+  "title": "Refonte de site internet sans perdre son référencement",
+  "description": "Refonte de site : on garde ce qui marche, on refait le reste. Diagnostic, redirections 301, nouveau design et SEO. En ligne en 21 jours.",
+  "h1": "Refonte de site web, sans perdre Google.",
+  "subtitle": "On garde ce qui marche, on refait le reste. En ligne en 21 jours.",
+  "section_title": "Une refonte en trois temps.",
+  "focus": {
+   "title": "Garder ce qui marche, refaire le reste.",
+   "paragraphs": [
+    "Avant de toucher au design, nous relevons ce que votre site actuel vous rapporte : les pages qui reçoivent des visites Google, celles qui génèrent des demandes, les adresses déjà connues. Ce socle est conservé, tout le reste peut changer."
+   ],
+   "links": [
+    {
+     "href": "/creation-site-web/",
+     "label": "Créer un site"
+    },
+    {
+     "href": "/creation-landing-page/",
+     "label": "Créer une landing page"
+    },
+    {
+     "href": "/audit-seo/",
+     "label": "Faire un audit SEO"
+    },
+    {
+     "href": "/seo-local/",
+     "label": "Travailler le SEO local"
+    }
+   ],
+   "nav_label": "Choisir votre prestation"
+  },
+  "story": [
+   {
+    "eyebrow": "Le diagnostic",
+    "title": "On commence par mesurer",
+    "paragraphs": [
+     "Vitesse, indexation, contenus et parcours de contact : le site actuel est passé en revue avant toute proposition. Vous savez précisément ce qui freine."
+    ]
+   },
+   {
+    "eyebrow": "Les redirections",
+    "title": "Chaque ancienne adresse a sa nouvelle place",
+    "paragraphs": [
+     "Les pages qui changent d'adresse sont redirigées en 301 vers leur équivalent, pour garder les positions acquises sur Google."
+    ]
+   },
+   {
+    "eyebrow": "21 jours",
+    "title": "Un nouveau site, sans repartir de zéro",
+    "paragraphs": [
+     "Première version en 7 jours, mise en ligne en 21 jours, redirections comprises."
+    ]
+   }
+  ],
+  "cards": [],
+  "faq": [
+   {
+    "q": "Combien coûte une refonte ?",
+    "a": "<p>Elle est chiffrée sur devis, après le diagnostic de votre site. Le prix dépend du nombre de pages à reprendre, des redirections à poser et des contenus à réécrire. Repères sur la <a href=\"/tarifs/\">page tarifs</a> et dans notre article sur le <a href=\"/blog/articles/combien-coute-refonte-site-internet-2026/\">prix d'une refonte</a>.</p>"
+   },
+   {
+    "q": "Vais-je perdre mes positions Google ?",
+    "a": "<p>Les anciennes adresses sont redirigées en 301 vers les nouvelles, pour garder les positions acquises.</p>"
+   },
+   {
+    "q": "Peut-on garder une partie de mes textes ?",
+    "a": "<p>Oui. Les contenus qui fonctionnent déjà sont conservés et renforcés ; seuls ceux qui ne servent pas sont réécrits.</p>"
+   },
+   {
+    "q": "Faut-il un audit avant la refonte ?",
+    "a": "<p>C'est utile si votre site reçoit déjà du trafic Google : l'<a href=\"/audit-seo/\">audit SEO</a> montre quelles pages et quelles recherches protéger.</p>"
+   },
+   {
+    "q": "Combien de temps dure une refonte ?",
+    "a": "<p>Une première version en 7 jours, la version finale en 21 jours à compter de la réception de vos éléments.</p>"
+   },
+   {
+    "q": "Pourrai-je modifier le nouveau site moi-même ?",
+    "a": "<p>Oui. Vous recevez un accès complet et des consignes claires pour votre équipe.</p>"
+   }
+  ]
+ },
+ "seo-local": {
+  "title": "SEO local et Google Maps : être trouvé près de chez vous",
+  "description": "SEO local : fiche Google Business Profile, informations cohérentes sur le web et pages locales. Premier appel de 30 minutes en visio, gratuit.",
+  "h1": "SEO local : être trouvé sur Google Maps.",
+  "subtitle": "Fiche Google, informations cohérentes, pages locales. Premier appel offert.",
+  "section_title": "Trois leviers, travaillés ensemble.",
+  "focus": {
+   "title": "Quand Google hésite, vous reculez dans Maps.",
+   "paragraphs": [
+    "Votre fiche Google, vos informations publiées sur le web et les pages de votre site envoient des signaux à Google. Quand ils se contredisent, il vous classe plus bas. Nous les alignons, puis nous suivons les résultats."
+   ],
+   "links": [
+    {
+     "href": "/creation-site-web/",
+     "label": "Créer un site"
+    },
+    {
+     "href": "/refonte-site-web/",
+     "label": "Refondre un site"
+    },
+    {
+     "href": "/creation-landing-page/",
+     "label": "Créer une landing page"
+    },
+    {
+     "href": "/audit-seo/",
+     "label": "Faire un audit SEO"
+    }
+   ],
+   "nav_label": "Choisir votre prestation"
+  },
+  "story": [
+   {
+    "eyebrow": "Fiche Google",
+    "title": "Une fiche Business Profile juste et complète",
+    "paragraphs": [
+     "C'est la première chose que vos clients voient dans Maps : services, horaires, photos et description doivent être exacts et à jour."
+    ]
+   },
+   {
+    "eyebrow": "Cohérence",
+    "title": "Le même nom, la même adresse, partout",
+    "paragraphs": [
+     "Annuaires, réseaux sociaux, site : des informations différentes d'un endroit à l'autre brouillent Google. Nous les harmonisons."
+    ]
+   },
+   {
+    "eyebrow": "Pages locales",
+    "title": "Une page pour chaque recherche qui compte",
+    "paragraphs": [
+     "Les pages du site répondent aux recherches réelles de vos clients, reliées entre elles par un maillage clair."
+    ]
+   }
+  ],
+  "cards": [],
+  "faq": [
+   {
+    "q": "Avez-vous un exemple de résultat ?",
+    "a": "<p><a href=\"/realisations/laurence-daien-maestripieri/\">Laurence Daien Maestripieri</a>, coach en prise de parole, était absente de la première page de Google sur mobile avant notre intervention. Elle est 1re sur « coach prise de parole annecy » (position relevée le 28 novembre 2026).</p>"
+   },
+   {
+    "q": "Garantissez-vous une position ?",
+    "a": "<p>Non. Personne ne peut garantir une position sur Google. Nous posons les bases techniques dès le premier jour et suivons l'évolution.</p>"
+   },
+   {
+    "q": "Qu'est-ce que le pack local ?",
+    "a": "<p>Ce sont les 3 résultats Google Maps affichés en haut des recherches locales, là où se concentrent la majorité des clics.</p>"
+   },
+   {
+    "q": "Combien coûte le SEO local ?",
+    "a": "<p>Le suivi SEO est sur devis, selon votre point de départ et votre concurrence.</p>"
+   },
+   {
+    "q": "Par quoi commencer ?",
+    "a": "<p>Si votre site est déjà en ligne, par un <a href=\"/audit-seo/\">audit SEO</a> : il classe les priorités avant d'investir.</p>"
+   }
+  ]
+ },
+ "audit-seo": {
+  "title": "Audit SEO : quoi corriger, et dans quel ordre | MSD Media",
+  "description": "Audit SEO : technique, contenus, Search Console et SEO local passés en revue. Un plan d'action classé par impact, directement exploitable.",
+  "h1": "Audit SEO : quoi corriger, et dans quel ordre.",
+  "subtitle": "Technique, contenus, SEO local. Un plan d'action classé par impact.",
+  "section_title": "Ce que l'audit regarde.",
+  "focus": {
+   "title": "Un audit pour décider, pas pour remplir un dossier.",
+   "paragraphs": [
+    "Le livrable répond à trois questions : quelles pages travailler, sur quelles recherches, dans quel ordre. Chaque point est classé par impact, pour que vous sachiez par où commencer."
+   ],
+   "links": [
+    {
+     "href": "/creation-site-web/",
+     "label": "Créer un site"
+    },
+    {
+     "href": "/refonte-site-web/",
+     "label": "Refondre un site"
+    },
+    {
+     "href": "/creation-landing-page/",
+     "label": "Créer une landing page"
+    },
+    {
+     "href": "/seo-local/",
+     "label": "Travailler le SEO local"
+    }
+   ],
+   "nav_label": "Choisir votre prestation"
+  },
+  "story": [
+   {
+    "eyebrow": "Technique",
+    "title": "Ce qui empêche Google de bien lire votre site",
+    "paragraphs": [
+     "Vitesse, indexation, structure des pages et balises."
+    ]
+   },
+   {
+    "eyebrow": "Contenus",
+    "title": "Ce que vos pages disent, et ce qu'il leur manque",
+    "paragraphs": [
+     "Sémantique, maillage interne et données de Search Console : on voit quelles recherches vous amènent déjà des visites, et lesquelles vous échappent."
+    ]
+   },
+   {
+    "eyebrow": "Plan d'action",
+    "title": "Une liste classée, pas un rapport de 50 pages",
+    "paragraphs": [
+     "Les corrections, dans l'ordre. Vous les faites en interne, ou vous nous confiez la mise en œuvre, cadrée séparément."
+    ]
+   }
+  ],
+  "cards": [],
+  "faq": [
+   {
+    "q": "Que contient l'audit ?",
+    "a": "<p>La technique (vitesse, indexation, structure), les contenus (sémantique, maillage interne), les données de Search Console et le référencement local (fiche Google Business Profile, cohérence des informations). Le tout débouche sur un plan d'action classé par impact.</p>"
+   },
+   {
+    "q": "À quoi sert-il avant une refonte ?",
+    "a": "<p>À savoir quelles pages et quelles recherches protéger. Voyez notre page <a href=\"/refonte-site-web/\">refonte de site web</a>.</p>"
+   },
+   {
+    "q": "Pouvez-vous corriger ce que l'audit trouve ?",
+    "a": "<p>Oui. La mise en œuvre est cadrée séparément, et vous pouvez nous la confier.</p>"
+   },
+   {
+    "q": "Combien coûte un audit SEO ?",
+    "a": "<p>Il est chiffré sur devis, selon la taille du site. Le premier appel de 30 minutes en visio est gratuit et sans engagement.</p>"
+   }
+  ]
+ }
+}

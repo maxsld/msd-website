@@ -12,6 +12,26 @@
   },
   "redirects": [
     {
+      "source": "/tarifs/msd-care/",
+      "destination": "/tarifs/",
+      "permanent": true
+    },
+    {
+      "source": "/tarifs/msd-care",
+      "destination": "/tarifs/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pricing/msd-care/",
+      "destination": "/en/pricing/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pricing/msd-care",
+      "destination": "/en/pricing/",
+      "permanent": true
+    },
+    {
       "source": "/websitev2/",
       "destination": "/",
       "permanent": true
@@ -2197,6 +2217,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/downloads/template-landing-page-(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }

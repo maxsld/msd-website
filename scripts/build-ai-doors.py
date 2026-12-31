@@ -17,7 +17,9 @@ Ne mettre ici que des faits déjà publiés sur le site (pas de prix : ils reste
 """
 import html
 import json
+import os
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -258,5 +260,8 @@ def plan():
 
 
 if __name__ == '__main__':
+    if 'id="hands-data"' in open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'index.html'), encoding='utf-8').read():
+        print('V2 en ligne depuis le 2026-12-31 : ce générateur est retiré (il écrirait l’ancien modèle). Modifier les pages directement.')
+        sys.exit(0)
     doors()
     plan()

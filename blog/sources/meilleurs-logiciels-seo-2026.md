@@ -1,6 +1,6 @@
 ---
 status: "published"
-title: "Meilleurs logiciels SEO en 2027 : le comparatif pour les cabinets de santé, les coachs et les PME qui veulent des rendez-vous"
+title: "Meilleurs logiciels SEO en 2027 : le comparatif pour cabinets, coachs et PME"
 seoTitle: "Meilleurs logiciels SEO 2027 : santé, coachs et PME"
 date: "2026-10-13"
 description: "Sorank, Semrush ou Ahrefs : quel logiciel SEO pour un cabinet de santé, un coach ou une PME qui veut des rendez-vous via Google et les IA ?"
@@ -11,7 +11,7 @@ keyword: "meilleurs logiciels seo"
 category: "SEO"
 updated: "2026-12-19"
 ---
-# Meilleurs logiciels SEO en 2027 : le comparatif pour les cabinets de santé, les coachs et les PME qui veulent des rendez-vous
+# Meilleurs logiciels SEO en 2027 : le comparatif pour cabinets, coachs et PME
 
 ## Réponse courte
 

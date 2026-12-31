@@ -1,5 +1,7 @@
 # Stratégie SEO de msd-media.com (novembre 2026 → novembre 2027)
 
+> **Décision de Maxens du 2026-12-31, prioritaire sur toute mention plus ancienne de ce fichier :** les prix MSD Media (Landing Page, Landing Express, Site Vitrine) ne s’affichent que sur `/tarifs/` et `/en/pricing/`. L’accueil n’y a plus droit, ni les pages ville, métier et offre : on y renvoie vers la page Tarifs. **MSD Care est retiré du site** (page, offre et premier mois inclus) : ne plus le citer, le décrire ni créer de lien vers lui. Les adresses `/tarifs/msd-care/` et `/en/pricing/msd-care/` sont redirigées.
+
 Document de référence du pilote. Il ne change que sur décision de Maxens. Chaque semaine, le pilote choisit ses actions dans l'ordre des priorités ci-dessous, et vérifie chaque premier lundi du mois où l'on en est par rapport aux jalons.
 
 ## Point de départ (relevé du 2026-10-31, 28 jours)

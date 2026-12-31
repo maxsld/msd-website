@@ -1,0 +1,20 @@
+{
+  "_note": "Pages métier de la V2 : groupes de cartes retirés partout (remove) et groupes ajoutés par page (add, placés en tête). Les cartes ajoutées reprennent des réponses de la FAQ de la page (data/sectors.json), rien d'autre.",
+  "remove": ["specialites", "guides-sante"],
+  "add": {
+    "site-web-medecine-esthetique": [
+      {
+        "id": "pages",
+        "title": "Les pages que nous construisons pour vous",
+        "intro": [],
+        "outro": [],
+        "cards": [
+          {"title": "Une page par soin", "text": "Injections, peeling, épilation laser : une page par soin pour répondre aux recherches précises de vos patients."},
+          {"title": "L'équipe du centre", "text": "Chaque praticien présenté avec son parcours, pour donner un visage à votre centre."},
+          {"title": "Tarifs et information écrite", "text": "Des prix « à partir de » par acte, avec la mention de l'information écrite remise avant le soin."},
+          {"title": "Prise de rendez-vous", "text": "Doctolib, Planity, Treatwell ou votre propre agenda, intégré au parcours sans redirection."}
+        ]
+      }
+    ]
+  }
+}

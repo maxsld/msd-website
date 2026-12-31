@@ -86,7 +86,7 @@ Dans le second cas, le sur mesure retire les problèmes de performance et de sé
 
 Nous ne proposons que du sur mesure parce que les entreprises que nous accompagnons attendent d'abord un site rapide et fiable, qui amène des demandes, sans logiciel à entretenir.
 
-Nous traitons la question de l'autonomie dès le départ. Un site vitrine MSD Media inclut un CMS : vous modifiez vos textes et vos images vous-même, sans coder. Seuls les changements de structure passent par un développeur. Sur la dépendance, le code source, le nom de domaine et les accès vous sont remis dès le règlement du solde. Si vous préférez tout déléguer après la mise en ligne, la maintenance passe par [MSD Care](https://msd-media.com/tarifs/msd-care/), en option.
+Nous traitons la question de l'autonomie dès le départ. Un site vitrine MSD Media inclut un CMS : vous modifiez vos textes et vos images vous-même, sans coder. Seuls les changements de structure passent par un développeur. Sur la dépendance, le code source, le nom de domaine et les accès vous sont remis dès le règlement du solde.
 
 Un exemple de ce que donne cette approche : sur le site vitrine sur mesure d'[Aristoï Academia](https://msd-media.com/realisations/aristoi-academia/), cabinet de conseil à Nice, le score PageSpeed mobile est passé de 74 à 98/100 et le poids de la page de 31,9 Mo à 0,61 Mo (mesures du 28 novembre 2026, méthode détaillée sur la page de la réalisation).
 

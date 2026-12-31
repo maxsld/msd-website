@@ -13,6 +13,7 @@ Usage : python3 scripts/build-sector-pages.py [slug…]   puis   node scripts/ve
 À relancer quand l'accueil change, pour que les pages secteur restent alignées.
 """
 import html
+import os
 import json
 import re
 import sys
@@ -293,6 +294,9 @@ def build(slug):
 
 
 if __name__ == '__main__':
+    if 'id="hands-data"' in open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'index.html'), encoding='utf-8').read():
+        print('V2 en ligne depuis le 2026-12-31 : ce générateur est retiré (il écrirait l’ancien modèle). Modifier les pages directement.')
+        sys.exit(0)
     slugs = sys.argv[1:] or sorted(DATA)
     for slug in slugs:
         n = build(slug)

@@ -1,6 +1,16 @@
 # Règles communes de l'agence SEO de msd-media.com
 
+> **Décision de Maxens du 2026-12-31, prioritaire sur toute mention plus ancienne de ce fichier :** les prix MSD Media (Landing Page, Landing Express, Site Vitrine) ne s’affichent que sur `/tarifs/` et `/en/pricing/`. L’accueil n’y a plus droit, ni les pages ville, métier et offre : on y renvoie vers la page Tarifs. **MSD Care est retiré du site** (page, offre et premier mois inclus) : ne plus le citer, le décrire ni créer de lien vers lui. Les adresses `/tarifs/msd-care/` et `/en/pricing/msd-care/` sont redirigées.
+
 Tous les agents les lisent et les appliquent. MSD Media est une agence web d'Annecy, fondée en juin 2025 par Maxens Soldan. Maxens a demandé que le travail parte en ligne sans validation de sa part : la qualité et la prudence reposent entièrement sur l'agence. Le site est en HTML statique, déployé sur Vercel à chaque push sur `main`. Aucun agent ne fait de commit ni de push : le workflow s'en charge à la fin, si les contrôles passent.
+
+
+## Refonte V2 en ligne (2026-12-31)
+
+- Le site est passé sur la V2 le 2026-12-31. Les pages se modifient directement dans leur HTML, en gardant leur structure V2.
+- `scripts/build-sector-pages.py`, `scripts/build-en-pages.mjs` et le plan du site de `scripts/build-ai-doors.py` sont retirés : ils écriraient l’ancien modèle et s’arrêtent d’eux-mêmes.
+- Le blog passe toujours par le générateur (`npm run blog:build`) : il écrit l’ancien gabarit, puis `lab/v2-blog.py` convertit les articles et la page du blog au modèle V2.
+- La page MSD Care est supprimée (redirigée vers `/tarifs/`).
 
 ## Interdits absolus
 

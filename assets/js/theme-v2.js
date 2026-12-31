@@ -39,7 +39,7 @@
 })();
 
 // Revue UI/UX du 2026-12-20 (U2, U4) : en-tête qui revient quand on remonte (ordinateur),
-// réservation, WhatsApp et langue dans le menu mobile, barre « Réserver une visio » en bas d'écran (mobile).
+// réservation, WhatsApp et langue dans le menu mobile, barre « Réserver un appel » en bas d'écran (mobile).
 (function () {
   var nav = document.getElementById('nav');
   if (!nav) return;
@@ -82,13 +82,13 @@
     if (Math.abs(y - lastY) > 6) lastY = y;
   }
 
-  // Mobile : barre « Réserver une visio » après le premier écran
+  // Mobile : barre « Réserver un appel » après le premier écran
   var bar = null;
   var blocked = new Set();
   if (!onBooking) {
     bar = document.createElement('div');
     bar.className = 'msd-sticky-cta';
-    bar.innerHTML = '<a class="msd-sticky-cta__book" href="' + bookUrl + '">' + (en ? 'Book a video call' : 'Réserver une visio') + '</a>' +
+    bar.innerHTML = '<a class="msd-sticky-cta__book" href="' + bookUrl + '">' + (en ? 'Book a call' : 'Réserver un appel') + '</a>' +
       '<a class="msd-sticky-cta__wa" href="https://wa.me/33783141287" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>';
     document.body.appendChild(bar);
     if ('IntersectionObserver' in window) {

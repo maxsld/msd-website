@@ -1,8 +1,9 @@
 ---
 status: "published"
 title: "Avis Google médecin : comment le supprimer et que répondre"
+seoTitle: "Avis Google médecin : comment le supprimer et que répondre"
 date: "2026-10-07"
-description: "Comment supprimer un avis Google quand on est médecin, et que répondre sans violer le secret médical : la procédure pas à pas, les recours et des modèles conformes."
+description: "Comment supprimer un avis Google quand on est médecin, et que répondre sans violer le secret médical : la procédure, les recours et des modèles conformes."
 image: "https://msd-media.com/assets/img/stock/photo-1576091160399-112ba8d25d1d.webp"
 tags: ["avis Google médecin", "e-réputation médecin", "secret médical", "Google Business Profile", "déontologie médicale", "site web santé", "MSD Media"]
 slug: "avis-google-medecin-que-repondre"
@@ -16,7 +17,7 @@ Un médecin ne peut pas supprimer lui-même un avis Google : il peut le signaler
 
 *Cet article décrit l'état des textes au 18 octobre 2026 ; la procédure de signalement de Google a été revérifiée le 14 décembre 2026. Il ne remplace ni l'avis de votre conseil départemental de l'Ordre, ni celui d'un avocat.*
 
-Votre site de cabinet reprend des avis de patients ou affiche un widget Google ? Cela peut vous exposer (voir [la section « Fiche Google et site internet »](https://msd-media.com/blog/articles/avis-google-medecin-que-repondre/#fiche-google-et-site-internet-deux-regles-differentes) plus bas). [Réserver une visio de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
+Votre site de cabinet reprend des avis de patients ou affiche un widget Google ? Cela peut vous exposer (voir [la section « Fiche Google et site internet »](https://msd-media.com/blog/articles/avis-google-medecin-que-repondre/#fiche-google-et-site-internet-deux-regles-differentes) plus bas). [Réserver un appel de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
 
 ---
 
@@ -119,7 +120,7 @@ Ce qui rassure un patient sur votre site, ce sont des informations vérifiables 
 
 Nous concevons des sites pour les [médecins](https://msd-media.com/site-web-medecin/), les [cabinets de médecine esthétique](https://msd-media.com/site-web-medecine-esthetique/), les [dermatologues](https://msd-media.com/site-web-dermatologue/) et les [cabinets dentaires](https://msd-media.com/site-web-dentiste/). Si votre site affiche des avis de patients, un widget Google ou des formulations promotionnelles, nous faisons un audit de conformité : ce qui vous expose, ce qu'il faut retirer, et ce qu'il faut ajouter pour rassurer vos patients autrement.
 
-[Réserver une visio de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
+[Réserver un appel de 30 min pour faire vérifier votre site →](https://msd-media.com/reserver-un-appel/)
 
 ## Questions fréquentes
 

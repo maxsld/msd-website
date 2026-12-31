@@ -1,0 +1,136 @@
+{
+ "tarifs": {
+  "lead": "Prix fixes, SEO inclus, livraison en 21 jours. Aucun abonnement obligatoire."
+ },
+ "tarifs/msd-care": {
+  "lead": "Votre site reste rapide, sûr et à jour, avec un rapport chaque mois."
+ },
+ "realisations": {
+  "h1": "Des sites alignés sur vos objectifs business.",
+  "lead": "Landing pages, sites vitrines et refontes, pensés pour convertir."
+ },
+ "creation-landing-page": {
+  "h1": "Création de landing page sur mesure.",
+  "lead": "Une offre, un objectif : transformer vos visiteurs en demandes. Livrée en 21 jours."
+ },
+ "creation-site-web-annecy": {
+  "h1": "Création de site web à Annecy.",
+  "lead": "Un site sur mesure, pensé pour le SEO local et la conversion. Livré en 21 jours."
+ },
+ "refonte-site-web-annecy": {
+  "h1": "Refonte de site web à Annecy.",
+  "lead": "Nouveau design, SEO et vitesse, sans perdre votre visibilité. Livrée en 21 jours."
+ },
+ "seo-local-annecy": {
+  "h1": "Agence SEO à Annecy : Google Maps et leads.",
+  "lead": "Fiche Google, pages locales et SEO technique. Premier appel en visio offert."
+ },
+ "audit-seo-annecy": {
+  "h1": "Audit SEO à Annecy et plan d'action.",
+  "lead": "Technique, contenu et SEO local : vos freins trouvés, vos actions classées."
+ },
+ "site-web-avocat": {
+  "lead": "Des sites qui inspirent confiance et amènent des prises de contact qualifiées."
+ },
+ "site-web-medecin": {
+  "lead": "Un site qui rassure vos patients et simplifie la prise de rendez-vous."
+ },
+ "site-web-medecine-esthetique": {
+  "h1": "Sites conformes pour la médecine esthétique.",
+  "lead": "Avant/après, allégations, rendez-vous : un site conforme qui remplit votre agenda."
+ },
+ "site-web-dentiste": {
+  "h1": "On fait des sites web pour les dentistes.",
+  "lead": "Traitements expliqués, devis préparé, dans le cadre de la déontologie dentaire."
+ },
+ "site-web-dermatologue": {
+  "lead": "Chaque patient vers le bon rendez-vous, dans le respect de la déontologie."
+ },
+ "site-web-psychologue": {
+  "lead": "Un site qui explique votre approche et rassure avant la première séance."
+ },
+ "site-web-chirurgie-esthetique": {
+  "h1": "Sites web pour la chirurgie esthétique.",
+  "lead": "Un site qui prépare la consultation, conforme au décret de septembre 2026."
+ },
+ "site-web-centre-laser": {
+  "lead": "Un site qui rassure sur la sécurité et remplit votre agenda, dans le cadre légal."
+ },
+ "site-web-immobilier": {
+  "lead": "Des sites qui valorisent vos biens et génèrent des contacts qualifiés."
+ },
+ "site-web-restaurant": {
+  "lead": "Un site qui donne envie de venir et simplifie la réservation en ligne."
+ },
+ "site-web-artisan": {
+  "lead": "Des demandes de devis qualifiées et vos réalisations mises en avant."
+ },
+ "site-web-architecte": {
+  "lead": "Vos projets en portfolio et des demandes qualifiées sur vos spécialités."
+ },
+ "site-web-coach": {
+  "h1": "Sites web pour coachs et consultants.",
+  "lead": "Votre expertise est réelle, mais votre site la sous-vend. Nous la remettons en ordre."
+ },
+ "blog": {
+  "lead": "Des guides concrets pour gagner en visibilité et faire de votre site un levier."
+ },
+ "glossaire": {
+  "lead": "Les termes du web et du SEO, expliqués simplement."
+ },
+ "a-propos": {
+  "lead": "Agence web fondée à Annecy en juin 2025 par Maxens Soldan."
+ },
+ "agence-web-annecy": {
+  "h1": "Agence web à Annecy.",
+  "lead": "Sites et landing pages SEO sur mesure en Haute-Savoie. Livrés en 21 jours."
+ },
+ "landing-page-annecy": {
+  "h1": "Landing page à Annecy.",
+  "lead": "Une page pensée pour convertir, avec le SEO local. Livrée en 21 jours."
+ },
+ "agence-web-chambery": {
+  "h1": "Agence web à Chambéry.",
+  "lead": "Sites et landing pages sur mesure pour la Savoie, en visio. Livrés en 21 jours."
+ },
+ "agence-web-geneve": {
+  "h1": "Agence web à Genève.",
+  "lead": "Sites et landing pages sur mesure, en français ou en anglais."
+ },
+ "agence-web-munich": {
+  "h1": "Agence web française à Munich.",
+  "lead": "Sites et landing pages pour les francophones, en français ou en anglais."
+ },
+ "agence-web-strasbourg": {
+  "h1": "Agence web à Strasbourg.",
+  "lead": "Sites et landing pages sur mesure pour l’Alsace, en visio. Livrés en 21 jours."
+ },
+ "creation-site-web-strasbourg": {
+  "h1": "Création de site web à Strasbourg.",
+  "lead": "Un site sur mesure, pensé pour le SEO local et la conversion. Livré en 21 jours."
+ },
+ "refonte-site-web-strasbourg": {
+  "h1": "Refonte de site web à Strasbourg.",
+  "lead": "Nouveau design, SEO et vitesse, sans perdre votre visibilité. Livrée en 21 jours."
+ },
+ "seo-local-strasbourg": {
+  "h1": "SEO local à Strasbourg.",
+  "lead": "Fiche Google, pages locales et SEO technique pour des leads en Alsace."
+ },
+ "audit-seo-strasbourg": {
+  "h1": "Audit SEO à Strasbourg et plan d’action.",
+  "lead": "Technique, contenu et SEO local : vos freins trouvés, vos actions classées."
+ },
+ "landing-page-strasbourg": {
+  "h1": "Landing page à Strasbourg.",
+  "lead": "Une page pensée pour convertir, avec le SEO local. Livrée en 21 jours."
+ },
+ "en/munich": {
+  "h1": "French web agency in Munich.",
+  "lead": "Websites and landing pages for French speakers, in French or English."
+ },
+ "en/landing-page-design": {
+  "h1": "Custom landing page design.",
+  "lead": "One offer, one goal: turning your visitors into enquiries. Delivered in 21 days."
+ }
+}

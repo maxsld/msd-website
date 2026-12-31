@@ -46,3 +46,7 @@ npm-debug.log*
 # Documentation interne (jamais sur GitHub)
 /docs/
 /CLAUDE.md
+
+# Générateur V2 : pages générées (publiées à la racine par lab/v2_live.py)
+/lab/v2/
+__pycache__/

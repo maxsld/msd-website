@@ -128,7 +128,7 @@ Autres KPI mensuels :
 
 ## Indicateurs OpenSEO (décision de Maxens du 2026-12-12)
 
-Maxens a pris OpenSEO Pro pour voir le référencement **monter semaine après semaine**, avant que les clics suivent. Ces indicateurs viennent des suivis programmés (lecture gratuite, `OUTILS.md`), relevés sur mobile. Ils ne remplacent pas les objectifs de clics, de leads et de clients ci-dessus : ils disent si on va dans le bon sens et où mettre l'effort. Une ligne dans chaque rapport Telegram, avec l'évolution depuis la semaine précédente.
+Maxens a pris OpenSEO Pro pour voir le référencement **monter semaine après semaine**, avant que les clics suivent. Ces indicateurs viennent des suivis programmés (lecture gratuite, `OUTILS.md`), relevés sur mobile. Ils ne remplacent pas les objectifs de clics, de leads et de clients ci-dessus : ils disent si on va dans le bon sens et où mettre l'effort. Une ligne dans le journal à chaque passage, avec l'évolution depuis la semaine précédente, et le détail dans l'audit mensuel (plus dans le rapport Telegram, raccourci sur décision de Maxens du 2026-12-31).
 
 Point de départ : premiers relevés du 2026-12-12.
 
@@ -192,7 +192,7 @@ Calculées à partir de la Search Console : 28 jours au 2026-12-09 = **47 clics,
 
 Repères : le scénario prudent tient à peu près les minimums de ce fichier, le central les cibles, l'ambitieux correspond à la « 1re place partout » de Maxens. Le taux de clic est le levier le plus rapide : à impressions égales, passer de 0,65 % à 1,3 % double les clics.
 
-Chaque rapport Telegram situe le mois en cours face à ces trois courbes (au-dessus, entre, en dessous) avec les chiffres. Maxens veut **des chiffres à chaque fois** : chaque constat du rapport porte son nombre, son évolution et l'objectif qui va avec.
+L'audit mensuel situe le mois en cours face à ces trois courbes (au-dessus, entre, en dessous) avec les chiffres ; le rapport Telegram donne seulement les clics face au minimum du mois. Maxens veut **des chiffres à chaque fois** : chaque constat du rapport porte son nombre, son évolution et l'objectif qui va avec.
 
 ## KPI de chaque trimestre (le bilan)
 

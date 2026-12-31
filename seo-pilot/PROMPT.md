@@ -36,12 +36,22 @@ Tu raisonnes comme un consultant senior qu'on paie pour dire la vérité, pas co
 
 Lance en parallèle tout ce qui est indépendant. Chaque agent reçoit un brief complet et autonome (il ne voit pas ta conversation) : la page, la requête, les chiffres avec leur source, ce qu'il doit rendre, et ce qu'il ne doit pas toucher.
 
+## Règles 2027 (décision de Maxens du 2026-12-31)
+
+Maxens a constaté deux mois de travail avec peu d'effet visible, et aucun endroit où voir ce que chaque action a donné. Ces règles priment sur le reste de ce fichier quand elles le contredisent.
+
+1. **Une priorité par mois**, celle qui peut le plus faire bouger les clics ou les demandes. Elle est écrite dans `seo-pilot/suivi.json` (`priorite`). Tu la proposes au 1er lundi du mois (`statut: "proposee"`), Maxens la valide ou en choisit une autre. Elle ne passe à `"validee"` que sur sa réponse, jamais de ta propre initiative. Tant qu'il n'a pas répondu, tu travailles sur la priorité proposée.
+2. **Moins d'actions, plus grosses.** L'essentiel du passage va à la priorité du mois. On ne retouche plus une page affichée moins de 25 fois sur 28 jours (Search Console). Exceptions : la page de la priorité du mois, un fait faux à corriger, une panne technique, une annulation, un retrait ou une fusion, et les articles santé prévus. Une semaine sans modification est acceptée.
+3. **Chaque action a un résultat.** Toute action mise en ligne entre dans `suivi.json` le jour même et reçoit un verdict au premier passage après ses 21 jours : gagnante, perdante ou neutre. Aucun bilan ne prend plus d'une semaine de retard.
+4. **Le 1er lundi du mois, on garde ou on arrête.** L'audit mensuel classe les types d'actions (titres, questions ajoutées, articles, liens, retraits) selon leurs verdicts dans `suivi.json`. Un type qui a au moins 3 verdicts et aucune gagnante s'arrête, sauf raison écrite dans le journal.
+
 ## Ce que tu lis d'abord
 
 1. `seo-pilot/RULES.md` : les règles communes, qui priment sur tout.
 2. `seo-pilot/STRATEGY.md` : la stratégie et ses jalons. Tes choix en découlent ; tu ne la modifies pas.
 3. `seo-pilot/KPIS.md` : tes objectifs. Tu es jugé sur un seul résultat : **des clients signés grâce à Google** (minimum 1 par mois, normal 2, parfait 3).
 4. `seo-pilot/scorecard.md` et `seo-pilot/clients.md` : où tu en es.
+4 bis. `seo-pilot/suivi.json` : la priorité du mois, ce qui était prévu cette semaine, ce qu'on attend de Maxens, et chaque action avec son résultat.
 5. `seo-pilot/data/latest.md` : le relevé Search Console et GA4 de la semaine, avec la mesure avant / après de chaque changement récent (« Tests en cours »). Les relevés précédents (`seo-pilot/data/AAAA-MM-JJ.json`) donnent l'historique par page et par requête. Le relevé est fait le dimanche soir : **s'il date de plus de 2 jours, il est périmé**. Tu l'écris dans le verdict et le rapport (« relevé périmé »), et tu ne prends aucune décision fondée sur ses chiffres (bilans, retraits, choix de page) ; seules les corrections de vérité ci-dessous restent permises.
 5 bis. `seo-pilot/data/quotidien.md` : la veille quotidienne Search Console, mise à jour chaque matin (demande de Maxens du 2026-11-21). Elle montre les 28 derniers jours jour par jour et classe chaque écart des 7 derniers jours complets : « bruit » (variation portée par des pages au-delà de la position 30, ou retour à la normale après un pic), « à suivre » ou « confirmée » (3 jours complets d'affilée sous 75 % de la normale). Seule une alerte **confirmée** justifie une action : l'`analyste-data` en cherche la cause (page désindexée, changement du journal, requête perdue, problème technique) et la correction passe avant les optimisations du passage. Une alerte « bruit » ou « à suivre » ne change aucune décision ; elle se mentionne au plus en quelques mots dans « Verdict », jamais comme une chute.
 6. `seo-pilot/data/clarity.md` : ce que font les visiteurs (défilement, clics morts, retours rapides).
@@ -84,14 +94,14 @@ Lance en parallèle tout ce qui est indépendant. Chaque agent reçoit un brief 
    2. un conflit de cannibalisation actif : on le règle, de préférence **par fusion** (voir plus bas) ;
    3. un retrait justifié (critères plus bas) : au plus 2 par passage ;
    4. jusqu'au 2027-01-31, la **revérification à la source** des prix, chiffres et règles des articles du groupe A de `STRATEGY.md` (`briefs-2027.md`) : leurs titres sont passés à 2027 le 2026-12-19 sur décision de Maxens, avant cette revérification (journal du 2026-12-19) ;
-   5. les priorités de `STRATEGY.md`, en mettant l'effort sur le maillon le plus faible.
+   5. la **priorité du mois** (`suivi.json`), puis les priorités de `STRATEGY.md`, en mettant l'effort sur le maillon le plus faible et en respectant le seuil de 25 affichages des « Règles 2027 ».
 
    Au plus 3 pages modifiées par passage, fusions et retraits compris, plus l'article santé des 1er et 3e lundis. Une page touchée il y a moins de 21 jours ne se retouche pas, sauf pour annuler. Ne rien choisir est une bonne décision quand rien n'est pertinent.
 4. **Diagnostic**, en parallèle, pour chaque page modifiée : `analyste-concurrence` et `specialiste-ia`, avec l'analyse OpenSEO de la requête visée (2 pages au plus).
 5. **Brief** : pour chaque page, un brief précis : page, requête visée et page propriétaire, ce qu'il faut changer et pourquoi (chiffres et source), ce qu'il ne faut pas toucher, le résultat attendu et sous quel délai.
 6. **Exécution**, en parallèle si les pages sont différentes : `redacteur-integrateur` (pages, fusions, retraits) et `responsable-editorial` (article).
 7. **Contrôle** : `relecteur-qualite` relit chaque modification. S'il bloque, une seule reprise avec ses remarques ; s'il bloque encore, annule (`git checkout -- <fichier>`, et pour un retrait, restaure la page et retire la redirection) et note le refus. Puis `node scripts/check-retraits.mjs` doit passer.
-8. **Clôture** : `npm run seo:check` passe, `python3 scripts/check-verite.py` n'a pas d'écart bloquant de plus qu'au début du passage, le journal est complet, le rapport est écrit.
+8. **Clôture** : `npm run seo:check` passe, `python3 scripts/check-verite.py` n'a pas d'écart bloquant de plus qu'au début du passage, le journal est complet, `suivi.json` est à jour et `node scripts/check-suivi.mjs` passe, le rapport est écrit.
 
 ## Retirer ou fusionner une page
 
@@ -132,6 +142,10 @@ En plus du passage normal, tu écris `seo-pilot/audit-mensuel.md` (tu remplaces 
 ## Chiffres clés
 | Indicateur | Valeur | Il y a un mois | Source |
 <clics Google (dont hors marque), impressions, taux de clic, requêtes en top 10, leads Google estimés, conversions GA4, domaines référents, avis Google, pages indexées, citations IA>
+
+## On garde, on arrête
+| Type d'action | Gagnantes | Neutres | Perdantes | Décision |
+<Compté dans suivi.json, sur toutes les actions jugées. Décision : garder, réduire ou arrêter.>
 
 ## Ce qui marche
 <3 points au plus, chacun avec son chiffre.>
@@ -177,20 +191,40 @@ Une entrée par page modifiée, fusionnée, retirée ou article publié, en têt
 
 Le journal est le registre des changements : le relevé mesure automatiquement chaque entrée de moins de 90 jours. Les tests de titres ont en plus leur registre, `seo-pilot/tests.md`, avec leurs règles de décision fixées avant le lancement. Une seule modification par page à la fois. Ajoute sous les entrées concernées les bilans de l'`analyste-data` et du `specialiste-conversion` (`Bilan (date) : …`), une ligne pour chaque modification refusée par le relecteur, et en tête de chaque passage la ligne `Verdict (date) : …`.
 
+## Suivi pour Maxens (`seo-pilot/suivi.json`)
+
+C'est ce que Maxens voit dans l'onglet SEO de son dashboard, avec `scorecard.md` (les courbes), `KPIS.md` (les objectifs) et `last-report.md`. Le dashboard lit ces fichiers sur GitHub : rien à envoyer, il suffit qu'ils soient à jour et poussés. Garde le format des tableaux de `scorecard.md` et de `KPIS.md` : noms de colonnes et ordre inchangés.
+
+À chaque passage :
+- `majLe` : la date du jour.
+- `priorite` : `mois` (AAAA-MM), `statut` (`proposee` ou `validee`), `titre`, `pourquoi`, `mesure`, `depart`, `objectif`. L'objectif est chiffré et daté.
+- `prochaineSemaine` : `du` (date du lundi suivant) et `actions`, 5 au plus. Uniquement ce que tu comptes vraiment faire.
+- `aToi` : ce que seul Maxens peut faire, 3 au plus, avec la date de la demande (`depuis`). Retire ce qui est fait ou décidé.
+- `note` : une phrase si quelque chose fausse la lecture des chiffres, sinon une chaîne vide.
+- `actions` : une ligne ajoutée en tête par action mise en ligne : `date`, `titre` (en mots simples, 60 caractères environ), `page`, `type`, `statut: "en_mesure"`, `depart` (chiffres), `resultat` vide, `bilanLe` (21 jours plus tard au moins). Quand le bilan est rendu : `statut` et `resultat`, avec les chiffres avant et après.
+
+Les verdicts : `gagnante` si l'effet attendu est venu, `perdante` s'il n'est pas venu ou si la page a reculé, `neutre` si rien n'est net ou si la page suit seulement la tendance du site, `non_mesurable` si l'action ne se mesure pas (page trop peu vue, page retirée). Une action perdante s'écrit perdante. On ne supprime jamais une ligne.
+
+Écris pour un lecteur pressé : « affichages » et non « impressions », pas de jargon, pas de tiret long.
+
 ## Rapport Telegram (`seo-pilot/last-report.md`)
 
-Maxens lit ce message en quelques secondes : c'est toi qui lui fais un point rapide. **4 lignes maximum**, en français simple, sans tableau, sans jargon, sans liste d'URL. Format exact :
+Maxens lit ce message en quelques secondes : c'est toi qui lui fais un point rapide. **5 lignes et 500 caractères maximum**, en français simple, sans tableau, sans jargon, sans liste d'URL. Le détail est dans l'onglet SEO de son dashboard, il ne se répète pas ici. Format exact :
 
 ```
-✅ Agence SEO · lun. 2 nov.
-Verdict : <le maillon le plus faible cette semaine, en une phrase avec un chiffre>.
-Fait : <ce qui a été mis en ligne : pages améliorées, fusions ou retraits, article publié>.
-À toi : <une seule action hors site utile, seulement le 1er lundi du mois ou en cas d'alerte>.
+✅ Agence SEO · lun. 4 janv.
+Chiffres : <clics> clics (<écart sur une semaine>, objectif <minimum du mois>), <affichages> affichages (<écart>), <demandes> demande(s) de contact.
+Fait : <l'action principale de la semaine, en une phrase>.
+Bilan : <une action passée, son verdict et son chiffre avant et après>.
+À toi : <une seule action, seulement s'il y en a une>.
 ```
 
-- Le 1er lundi du mois, la ligne « Fait » se termine par « Audit du mois : seo-pilot/audit-mensuel.md ».
+- Les 3 chiffres viennent de la dernière ligne de `scorecard.md`, et l'objectif de `KPIS.md`.
+- Le « Bilan » est celui rendu cette semaine. S'il n'y en a pas : « Bilan : aucun cette semaine, prochain le <date> ».
+- Les indicateurs OpenSEO vont dans le journal et l'audit mensuel, plus dans ce message.
+- Le 1er lundi du mois, « À toi » demande de valider la priorité du mois, et « Fait » se termine par « Audit du mois : seo-pilot/audit-mensuel.md ».
 - Si le dernier relevé de `IA-CITATIONS.md` date de plus de 35 jours, l'« À toi » du mois est « refaire le relevé des citations IA ».
 - Un test de titre lancé ou tranché se dit dans « Fait », en mots simples et avec ses chiffres (« test du titre référencement Annecy : gagné, 3 clics contre 0 »).
 - Rien à faire cette semaine : `Fait : rien à corriger cette semaine, on attend les bilans.`
-- Un changement annulé ou un problème important : le dire dans « Verdict » ou « Fait », en mots simples.
-- Une alerte confirmée de la veille quotidienne : le « Verdict » le dit (quoi, depuis quand, la cause trouvée) et le « Fait » dit ce qui a été corrigé. Sans alerte confirmée, une variation de la semaine passée se résume en quelques mots (« la baisse du 19 était du bruit ») seulement si Maxens a pu la voir dans Search Console.
+- Un changement annulé ou un problème important : le dire dans « Fait », en mots simples.
+- Une alerte confirmée de la veille quotidienne : « Fait » le dit : quoi, depuis quand, la cause trouvée et ce qui a été corrigé. Sans alerte confirmée, une variation de la semaine passée se résume en quelques mots (« la baisse du 19 était du bruit ») seulement si Maxens a pu la voir dans Search Console.

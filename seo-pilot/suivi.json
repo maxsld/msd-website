@@ -1,0 +1,571 @@
+{
+  "majLe": "2026-12-31",
+  "priorite": {
+    "mois": "2027-01",
+    "statut": "validee",
+    "titre": "Récupérer les clics de l’article avis Google médecin",
+    "pourquoi": "C’est la page qui a perdu le plus de clics : 28 au meilleur relevé, 4 aujourd’hui.",
+    "mesure": "Clics Google de l’article sur 28 jours",
+    "depart": "4 clics, position 18,3 (28 déc.)",
+    "objectif": "15 clics, position 10 ou mieux au relevé du 1er février"
+  },
+  "prochaineSemaine": {
+    "du": "2027-01-04",
+    "actions": [
+      "Bilan de l’article avis Google médecin, de la page agence SEO Annecy et du parcours de contact",
+      "Audit du mois : ce qu’on garde, ce qu’on arrête",
+      "Article décret chirurgie esthétique mis à jour (106 → 73 affichages)",
+      "Titre de l’article prix d’une landing page : gardé ou remplacé selon sa position",
+      "Article « 10 erreurs » (0 affichage) fusionné dans la page création de site Annecy"
+    ]
+  },
+  "aToi": [
+    {
+      "texte": "Dire quoi faire des anciens comparatifs d’agences : leur redirection a perdu les positions",
+      "depuis": "2026-12-28"
+    }
+  ],
+  "note": "Le site passe à son nouveau design le 1er janvier 2027. Les bilans rendus après cette date mélangent l’effet de l’action et celui du nouveau site.",
+  "actions": [
+    {
+      "date": "2026-12-28",
+      "titre": "Article médecine esthétique mis à jour avec le décret du 12 novembre 2026",
+      "page": "/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "84 affichages, position 5,1 (15 nov.)",
+      "resultat": "",
+      "bilanLe": "2027-01-18"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Lien posé vers la page agence SEO Annecy",
+      "page": "/audit-seo-annecy/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "114 affichages, 0 clic, position 10,7",
+      "resultat": "",
+      "bilanLe": "2027-01-18"
+    },
+    {
+      "date": "2026-12-28",
+      "titre": "Article maillage interne retiré (jamais affiché depuis octobre)",
+      "page": "/blog/articles/maillage-interne-guide-seo/",
+      "type": "retrait",
+      "statut": "en_mesure",
+      "depart": "0 affichage, 0 clic",
+      "resultat": "",
+      "bilanLe": "2027-01-18"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Nouvel article : site internet de médecin spécialiste",
+      "page": "/blog/articles/site-internet-medecin-specialiste/",
+      "type": "article",
+      "statut": "en_mesure",
+      "depart": "Nouvel article",
+      "resultat": "",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "Article autopromotion retiré, redirigé vers la page landing page",
+      "page": "/blog/articles/agence-landing-page-site-web-france-msd-media/",
+      "type": "retrait",
+      "statut": "en_mesure",
+      "depart": "Page qui reçoit : 185 affichages, 1 clic, position 27,0",
+      "resultat": "",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "2 questions ajoutées : prix d’une refonte, Annecy-le-Vieux",
+      "page": "/refonte-site-web-annecy/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "107 affichages, 0 clic, position 31,8",
+      "resultat": "",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "2 questions ajoutées : référencement et clinique",
+      "page": "/site-web-chirurgie-esthetique/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "51 affichages, 0 clic, position 30,9",
+      "resultat": "",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-12-20",
+      "titre": "Textes du haut de page et menu refaits (revue UI/UX)",
+      "page": "",
+      "type": "conversion",
+      "statut": "en_mesure",
+      "depart": "",
+      "resultat": "",
+      "bilanLe": "2027-01-10"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Titres de 22 articles passés à 2027",
+      "page": "",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "Relevé du 14 déc.",
+      "resultat": "",
+      "bilanLe": "2027-01-18"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Titre avec les prix : « 800 à 2 500 € en agence »",
+      "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "341 affichages, 0 clic, position 15,8",
+      "resultat": "",
+      "bilanLe": "2027-01-09"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "Article Maxime Sciare redirigé vers son étude de cas",
+      "page": "/realisations/maxime-sciare/",
+      "type": "retrait",
+      "statut": "en_mesure",
+      "depart": "",
+      "resultat": "",
+      "bilanLe": "2027-01-06"
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "Article avis Google médecin rafraîchi",
+      "page": "/blog/articles/avis-google-medecin-que-repondre/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "815 affichages, 8 clics, position 12,7",
+      "resultat": "",
+      "bilanLe": "2027-01-04"
+    },
+    {
+      "date": "2026-12-14",
+      "titre": "Page réorientée vers « agence SEO Annecy »",
+      "page": "/seo-local-annecy/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "Absente du top 50 à Annecy",
+      "resultat": "Point au 28 déc. : entrée à la 22e place à Annecy.",
+      "bilanLe": "2027-01-04"
+    },
+    {
+      "date": "2026-12-13",
+      "titre": "Inscriptions dans des annuaires et demandes de liens",
+      "page": "",
+      "type": "hors site",
+      "statut": "en_mesure",
+      "depart": "17 sites renvoient vers msd-media.com",
+      "resultat": "",
+      "bilanLe": "2027-01-04"
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Titre « délais et méthode »",
+      "page": "/blog/articles/referencement-naturel-annecy/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "169 affichages en 3 mois, 0 clic, position 7,5",
+      "resultat": "",
+      "bilanLe": "2027-01-02"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Titre « Audit de site internet et SEO à Strasbourg »",
+      "page": "/audit-seo-strasbourg/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "141 affichages en 3 mois, 0 clic",
+      "resultat": "",
+      "bilanLe": "2027-01-01"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Nouvel article : mentions légales d’un site de psychologue",
+      "page": "/blog/articles/mentions-legales-site-psychologue/",
+      "type": "article",
+      "statut": "en_mesure",
+      "depart": "Nouvel article",
+      "resultat": "",
+      "bilanLe": "2027-01-17"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Question ajoutée : créer un site en Haute-Savoie",
+      "page": "/creation-site-web-annecy/",
+      "type": "contenu",
+      "statut": "perdante",
+      "depart": "55 affichages, 0 clic sur 3 mois",
+      "resultat": "La recherche visée n’a plus aucun affichage. La page recule (position 43,6 → 67,9), mais elle reculait déjà avant.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Question ajoutée : que contient un audit SEO",
+      "page": "/audit-seo-annecy/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "156 affichages, 0 clic, position 23,4",
+      "resultat": "Point au 28 déc. : « audit référencement naturel annecy » passe de 59,4 à 11,7, toujours 0 clic.",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Formulaire de contact plus accessible",
+      "page": "/contact/",
+      "type": "conversion",
+      "statut": "non_mesurable",
+      "depart": "",
+      "resultat": "Gardé, trop peu de visites pour mesurer.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Page À propos refaite",
+      "page": "/a-propos/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "102 affichages, 2 clics, position 4,5",
+      "resultat": "",
+      "bilanLe": "2027-01-17"
+    },
+    {
+      "date": "2026-12-06",
+      "titre": "Question ajoutée : quelle agence web en Haute-Savoie",
+      "page": "/agence-web-annecy/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "159 affichages, 1 clic, position 34,5",
+      "resultat": "",
+      "bilanLe": "2027-01-10"
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "Anciens comparatifs redirigés vers le nouveau",
+      "page": "/blog/articles/meilleures-agences-landing-page/",
+      "type": "retrait",
+      "statut": "perdante",
+      "depart": "77 affichages en position 3,1 sur « top 10 agences landing page »",
+      "resultat": "Le nouvel article plafonne à 63 affichages en position 54,9. Les anciennes positions sont perdues.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Articles réécrits, réponses courtes et sources ajoutées",
+      "page": "",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "",
+      "resultat": "",
+      "bilanLe": "2026-12-23"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Nouvelle mise en page des articles du blog",
+      "page": "",
+      "type": "conversion",
+      "statut": "en_mesure",
+      "depart": "",
+      "resultat": "",
+      "bilanLe": "2026-12-22"
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "13 pages métiers restructurées",
+      "page": "",
+      "type": "conversion",
+      "statut": "non_mesurable",
+      "depart": "",
+      "resultat": "Dentiste 16 → 234 affichages, médecin 18 → 48, mais trop peu de visites pour juger les réservations.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Paragraphe de conversion dans l’article avis Google",
+      "page": "/blog/articles/avis-google-medecin-que-repondre/",
+      "type": "conversion",
+      "statut": "en_mesure",
+      "depart": "855 affichages, 22 clics, position 7,7",
+      "resultat": "Point au 21 déc. : pas jugeable, 2 visites Google sur 28 jours contre 18 avant.",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Titre « Combien coûte une landing page ? »",
+      "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "260 affichages, 0 clic, position 12,2",
+      "resultat": "Toujours 0 clic, position 15,8. Titre remplacé le 19 déc.",
+      "bilanLe": "2026-12-19"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Titre « délais réels et erreurs »",
+      "page": "/blog/articles/referencement-naturel-annecy/",
+      "type": "titre",
+      "statut": "non_mesurable",
+      "depart": "78 affichages, 0 clic, position 7,1",
+      "resultat": "Arrêté au bout de 12 jours, remplacé le 12 déc.",
+      "bilanLe": "2026-12-12"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "« WordPress » remis dans le titre",
+      "page": "/blog/articles/maintenance-site-web-annecy/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "52 affichages, 0 clic, position 6,2",
+      "resultat": "Point au 21 déc. : neutre, la recherche visée tient (3,9 → 4,5), 0 clic.",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Titre d’octobre corrigé",
+      "page": "/audit-seo-annecy/",
+      "type": "titre",
+      "statut": "en_mesure",
+      "depart": "222 affichages, 0 clic, position 26,5",
+      "resultat": "Point au 28 déc. : « audit seo annecy » remonte de 17,4 à 2,9, toujours 0 clic.",
+      "bilanLe": "2027-01-11"
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Titre d’octobre corrigé",
+      "page": "/refonte-site-web-annecy/",
+      "type": "titre",
+      "statut": "neutre",
+      "depart": "« refonte de site internet annecy » en position 44,3",
+      "resultat": "Les recherches « refonte » passent de 50 à 60 affichages, mais pas de retour en première page.",
+      "bilanLe": "2026-12-21"
+    },
+    {
+      "date": "2026-11-24",
+      "titre": "Parcours de contact plus court",
+      "page": "/",
+      "type": "conversion",
+      "statut": "en_mesure",
+      "depart": "3 clics vers la réservation en 28 jours",
+      "resultat": "Point au 21 déc. : 2 clics, pas d’écart significatif.",
+      "bilanLe": "2027-01-04"
+    },
+    {
+      "date": "2026-11-23",
+      "titre": "Réponse directe en haut de la page landing page",
+      "page": "/creation-landing-page/",
+      "type": "contenu",
+      "statut": "en_mesure",
+      "depart": "57 affichages, 0 clic, position 15,0",
+      "resultat": "Point au 28 déc. : plus d’affichages, mais position 17,9 → 31,8.",
+      "bilanLe": "2027-01-10"
+    },
+    {
+      "date": "2026-11-23",
+      "titre": "Lien vers la page refonte (deux pages se concurrençaient)",
+      "page": "/creation-site-web-annecy/",
+      "type": "contenu",
+      "statut": "neutre",
+      "depart": "",
+      "resultat": "Conflit réglé et lien gardé, sans effet visible sur les clics.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-11-22",
+      "titre": "Nouvelle page : site internet pour psychologue",
+      "page": "/site-web-psychologue/",
+      "type": "page",
+      "statut": "en_mesure",
+      "depart": "Nouvelle page",
+      "resultat": "Point au 21 déc. : 40 affichages, position 59,8.",
+      "bilanLe": "2027-01-03"
+    },
+    {
+      "date": "2026-11-17",
+      "titre": "Question ajoutée : se référencer sur Google et ChatGPT",
+      "page": "/blog/articles/apparaitre-chatgpt-perplexity-google-ia/",
+      "type": "contenu",
+      "statut": "gagnante",
+      "depart": "1 affichage, position 33 sur la recherche visée",
+      "resultat": "L’article passe de la position 32,6 à 18,7.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-11-16",
+      "titre": "Nouvel article : landing page de dispositif médical",
+      "page": "/blog/articles/landing-page-dispositif-medical/",
+      "type": "article",
+      "statut": "non_mesurable",
+      "depart": "Nouvel article",
+      "resultat": "4 affichages en six semaines.",
+      "bilanLe": "2026-12-21"
+    },
+    {
+      "date": "2026-11-16",
+      "titre": "Réponse sur le référencement des dentistes",
+      "page": "/blog/articles/site-internet-dentiste-ce-qui-est-autorise/",
+      "type": "contenu",
+      "statut": "perdante",
+      "depart": "186 affichages, 3 clics, position 11,6",
+      "resultat": "Première page visée, « référencement dentiste » tombe à 26,0. Toutes les pages santé ont reculé en même temps.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-11-09",
+      "titre": "Nouvel article : webdesigner ou agence à Annecy",
+      "page": "/blog/articles/webdesigner-annecy-ou-agence/",
+      "type": "article",
+      "statut": "en_mesure",
+      "depart": "Nouvel article",
+      "resultat": "1 affichage depuis la publication.",
+      "bilanLe": "2026-12-21"
+    },
+    {
+      "date": "2026-11-05",
+      "titre": "Questions ajoutées sur les pages métiers et légales",
+      "page": "",
+      "type": "contenu",
+      "statut": "neutre",
+      "depart": "241 affichages (11 pages métiers)",
+      "resultat": "167 affichages : −8 % une fois la tendance du site retirée.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-11-03",
+      "titre": "Nouvel article : décret chirurgie esthétique",
+      "page": "/blog/articles/publicite-chirurgie-esthetique-decret-2026/",
+      "type": "article",
+      "statut": "gagnante",
+      "depart": "Nouvel article",
+      "resultat": "106 affichages, 5 clics, position 5,8 : 3e page du site en clics hors marque. En baisse depuis (73 affichages, 1 clic fin déc.).",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-11-03",
+      "titre": "Titre de l’ancien comparatif d’agences",
+      "page": "/blog/articles/agences-landing-page-prix-france-2026/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "430 affichages, 0 clic, position 12,2",
+      "resultat": "0 clic, position 17,5. Page redirigée depuis.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-11-03",
+      "titre": "Pages Munich, en français et en anglais",
+      "page": "/agence-web-munich/",
+      "type": "page",
+      "statut": "non_mesurable",
+      "depart": "Nouvelle page",
+      "resultat": "Aucune recherche sur Munich ne l’affiche.",
+      "bilanLe": "2026-12-21"
+    },
+    {
+      "date": "2026-11-02",
+      "titre": "Nouvelle page d’accueil",
+      "page": "/",
+      "type": "page",
+      "statut": "neutre",
+      "depart": "301 affichages (hors requête parasite)",
+      "resultat": "243 affichages, −19 % comme le reste du site.",
+      "bilanLe": "2026-11-23"
+    },
+    {
+      "date": "2026-11-01",
+      "titre": "Titre et liens vers la page création de site",
+      "page": "/creation-site-web-annecy/",
+      "type": "titre",
+      "statut": "neutre",
+      "depart": "265 affichages, 0 clic, position 42,5",
+      "resultat": "« création site internet annecy » 36 → 114 affichages, position stable (39,6 → 41,2), 0 clic.",
+      "bilanLe": "2026-11-23"
+    },
+    {
+      "date": "2026-11-01",
+      "titre": "Page médecine esthétique devenue la page centrale santé",
+      "page": "/site-web-medecine-esthetique/",
+      "type": "contenu",
+      "statut": "non_mesurable",
+      "depart": "19 affichages, 0 clic, position 8,3",
+      "resultat": "16 affichages par mois fin décembre : trop peu pour juger.",
+      "bilanLe": "2026-12-28"
+    },
+    {
+      "date": "2026-11-01",
+      "titre": "Liens depuis les 6 pages santé",
+      "page": "/blog/articles/avis-google-medecin-que-repondre/",
+      "type": "contenu",
+      "statut": "gagnante",
+      "depart": "284 affichages, 2 clics",
+      "resultat": "938 affichages, 28 clics, position 7,5. L’article est retombé depuis (4 clics fin déc.).",
+      "bilanLe": "2026-11-23"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre et description réécrits",
+      "page": "/creation-landing-page/",
+      "type": "titre",
+      "statut": "non_mesurable",
+      "depart": "Aucune donnée",
+      "resultat": "44 affichages après le changement, trop peu pour juger.",
+      "bilanLe": "2026-11-23"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre « de 0 à 15 000 € »",
+      "page": "/blog/articles/combien-coute-landing-page-france-2026/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "475 affichages, 1 clic, position 8,6",
+      "resultat": "260 affichages, 0 clic, position 12,2. Titre remplacé.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre et description réécrits",
+      "page": "/refonte-site-web-annecy/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "« refonte de site internet annecy » en position 3,0",
+      "resultat": "Tombée à 44,3. Titre corrigé le 30 nov.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre « Testez votre site gratuitement »",
+      "page": "/audit-seo-annecy/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "« audit seo annecy » en position 3,6",
+      "resultat": "Tombée à 17,4. Titre corrigé le 30 nov.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre et description réécrits",
+      "page": "/blog/articles/referencement-naturel-annecy/",
+      "type": "titre",
+      "statut": "gagnante",
+      "depart": "15 affichages, position 9,4",
+      "resultat": "78 affichages, position 7,1. Toujours 0 clic.",
+      "bilanLe": "2026-11-30"
+    },
+    {
+      "date": "2026-10-30",
+      "titre": "Titre et description réécrits",
+      "page": "/blog/articles/maintenance-site-web-annecy/",
+      "type": "titre",
+      "statut": "perdante",
+      "depart": "67 affichages, 0 clic, position 7,3",
+      "resultat": "52 affichages, 0 clic. Les recherches « WordPress » perdues. Titre corrigé le 30 nov.",
+      "bilanLe": "2026-11-30"
+    }
+  ]
+}

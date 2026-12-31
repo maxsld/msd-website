@@ -1000,7 +1000,8 @@ function _msdConsentSignal(state){
   if(!banner)return;
   function show(){banner.hidden=false;}
   function hide(){banner.hidden=true;}
-  show();
+  // telephone : le visiteur voit d'abord la page, le bandeau arrive apres 5 secondes
+  if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
     _msdConsentSignal('accepted');
@@ -1017,14 +1018,21 @@ function _msdConsentSignal(state){
 })();
 </script>
 <style>
-.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #fff; color: #000; border: 1px solid #000; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #232323; color: #fff; border: 1px solid #232323; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
 .cookie-consent[hidden] { display: none; }
-.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #000; }
-.cookie-consent__text a { color: #000; text-decoration: underline; text-underline-offset: 3px; }
+.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #fff; }
+.cookie-consent__text a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .cookie-consent__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #000; background: #fff; color: #000; cursor: pointer; }
-.cookie-consent__btn--accept { background: #000; color: #fff; }
+.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+.cookie-consent__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.cookie-consent__btn--accept { background: #fff; color: #232323; }
 .cookie-consent__btn:hover { opacity: .85; }
+body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le menu ouvert */
+@media (max-width: 767px) { /* téléphone : en bas, plus compact */
+  .cookie-consent { padding: 12px; }
+  .cookie-consent__text { margin-bottom: 10px; font-size: 13px; line-height: 18px; }
+  .cookie-consent__btn { height: 38px; }
+}
 </style>
 <meta property="og:url" content="https://msd-media.com/creation-site-web/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://msd-media.com/#organization", "name": "MSD Media", "url": "https://msd-media.com", "logo": {"@type": "ImageObject", "url": "https://msd-media.com/assets/img/logo-black.webp"}}, {"@type": "WebPage", "@id": "https://msd-media.com/creation-site-web/#webpage", "url": "https://msd-media.com/creation-site-web/", "name": "Création de site internet sur mesure, en 21 jours | MSD Media", "description": "Site internet sur mesure : design, textes et SEO inclus. Première version en 7 jours, en ligne en 21 jours. Code, domaine et accès vous sont remis.", "inLanguage": "fr", "isPartOf": {"@id": "https://msd-media.com/#website"}, "publisher": {"@id": "https://msd-media.com/#organization"}, "breadcrumb": {"@id": "https://msd-media.com/creation-site-web/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://msd-media.com/creation-site-web/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msd-media.com/"}, {"@type": "ListItem", "position": 2, "name": "Création de site web", "item": "https://msd-media.com/creation-site-web/"}]}, {"@type": "Service", "@id": "https://msd-media.com/creation-site-web/#service", "name": "Création de site web", "serviceType": "Création de site web sur mesure", "url": "https://msd-media.com/creation-site-web/", "description": "Site internet sur mesure : design, textes et SEO inclus. Première version en 7 jours, en ligne en 21 jours. Code, domaine et accès vous sont remis.", "provider": {"@id": "https://msd-media.com/#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Suisse"}, {"@type": "Country", "name": "Belgique"}]}, {"@type": "FAQPage", "@id": "https://msd-media.com/creation-site-web/#faq", "mainEntity": [{"@type": "Question", "name": "Combien coûte un site internet sur mesure ?", "acceptedAnswer": {"@type": "Answer", "text": "Le prix dépend du nombre de pages et des contenus à produire. Chaque projet est chiffré après un premier appel ; nos offres sont détaillées sur la page tarifs."}}, {"@type": "Question", "name": "En combien de temps mon site est-il en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Une première version est prête en 7 jours, la version finale en 21 jours à compter de la réception de vos éléments."}}, {"@type": "Question", "name": "Le site m'appartient-il ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le code source, le nom de domaine et les accès vous sont remis à la livraison. Aucun abonnement n'est obligatoire."}}, {"@type": "Question", "name": "Pourrai-je modifier mon site moi-même ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous recevez un site simple à gérer, avec un accès complet et des consignes claires pour votre équipe."}}, {"@type": "Question", "name": "Site vitrine ou landing page ?", "acceptedAnswer": {"@type": "Answer", "text": "Le site vitrine présente toute votre activité sur plusieurs pages. La landing page pousse une seule offre vers une seule action. Nous vous aidons à choisir lors du premier appel."}}, {"@type": "Question", "name": "Comment se passent les échanges ?", "acceptedAnswer": {"@type": "Answer", "text": "En visio. Le premier appel dure 30 minutes, il est gratuit et sans engagement."}}]}]}</script>

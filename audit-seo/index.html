@@ -1000,7 +1000,8 @@ function _msdConsentSignal(state){
   if(!banner)return;
   function show(){banner.hidden=false;}
   function hide(){banner.hidden=true;}
-  show();
+  // telephone : le visiteur voit d'abord la page, le bandeau arrive apres 5 secondes
+  if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
     _msdConsentSignal('accepted');
@@ -1017,14 +1018,21 @@ function _msdConsentSignal(state){
 })();
 </script>
 <style>
-.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #fff; color: #000; border: 1px solid #000; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #232323; color: #fff; border: 1px solid #232323; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
 .cookie-consent[hidden] { display: none; }
-.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #000; }
-.cookie-consent__text a { color: #000; text-decoration: underline; text-underline-offset: 3px; }
+.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #fff; }
+.cookie-consent__text a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .cookie-consent__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #000; background: #fff; color: #000; cursor: pointer; }
-.cookie-consent__btn--accept { background: #000; color: #fff; }
+.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+.cookie-consent__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.cookie-consent__btn--accept { background: #fff; color: #232323; }
 .cookie-consent__btn:hover { opacity: .85; }
+body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le menu ouvert */
+@media (max-width: 767px) { /* téléphone : en bas, plus compact */
+  .cookie-consent { padding: 12px; }
+  .cookie-consent__text { margin-bottom: 10px; font-size: 13px; line-height: 18px; }
+  .cookie-consent__btn { height: 38px; }
+}
 </style>
 <meta property="og:url" content="https://msd-media.com/audit-seo/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://msd-media.com/#organization", "name": "MSD Media", "url": "https://msd-media.com", "logo": {"@type": "ImageObject", "url": "https://msd-media.com/assets/img/logo-black.webp"}}, {"@type": "WebPage", "@id": "https://msd-media.com/audit-seo/#webpage", "url": "https://msd-media.com/audit-seo/", "name": "Audit SEO : quoi corriger, et dans quel ordre | MSD Media", "description": "Audit SEO : technique, contenus, Search Console et SEO local passés en revue. Un plan d'action classé par impact, directement exploitable.", "inLanguage": "fr", "isPartOf": {"@id": "https://msd-media.com/#website"}, "publisher": {"@id": "https://msd-media.com/#organization"}, "breadcrumb": {"@id": "https://msd-media.com/audit-seo/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://msd-media.com/audit-seo/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msd-media.com/"}, {"@type": "ListItem", "position": 2, "name": "Audit SEO", "item": "https://msd-media.com/audit-seo/"}]}, {"@type": "Service", "@id": "https://msd-media.com/audit-seo/#service", "name": "Audit SEO", "serviceType": "Audit SEO", "url": "https://msd-media.com/audit-seo/", "description": "Audit SEO : technique, contenus, Search Console et SEO local passés en revue. Un plan d'action classé par impact, directement exploitable.", "provider": {"@id": "https://msd-media.com/#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Suisse"}, {"@type": "Country", "name": "Belgique"}]}, {"@type": "FAQPage", "@id": "https://msd-media.com/audit-seo/#faq", "mainEntity": [{"@type": "Question", "name": "Que contient l'audit ?", "acceptedAnswer": {"@type": "Answer", "text": "La technique (vitesse, indexation, structure), les contenus (sémantique, maillage interne), les données de Search Console et le référencement local (fiche Google Business Profile, cohérence des informations). Le tout débouche sur un plan d'action classé par impact."}}, {"@type": "Question", "name": "À quoi sert-il avant une refonte ?", "acceptedAnswer": {"@type": "Answer", "text": "À savoir quelles pages et quelles recherches protéger. Voyez notre page refonte de site web."}}, {"@type": "Question", "name": "Pouvez-vous corriger ce que l'audit trouve ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. La mise en œuvre est cadrée séparément, et vous pouvez nous la confier."}}, {"@type": "Question", "name": "Combien coûte un audit SEO ?", "acceptedAnswer": {"@type": "Answer", "text": "Il est chiffré sur devis, selon la taille du site. Le premier appel de 30 minutes en visio est gratuit et sans engagement."}}]}]}</script>

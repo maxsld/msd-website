@@ -121,7 +121,8 @@ function _msdLoadTracking(){
   if(!banner)return;
   function show(){banner.hidden=false;}
   function hide(){banner.hidden=true;}
-  show();
+  // telephone : le visiteur voit d'abord la page, le bandeau arrive apres 5 secondes
+  if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
     hide();

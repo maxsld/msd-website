@@ -1000,7 +1000,8 @@ function _msdConsentSignal(state){
   if(!banner)return;
   function show(){banner.hidden=false;}
   function hide(){banner.hidden=true;}
-  show();
+  // telephone : le visiteur voit d'abord la page, le bandeau arrive apres 5 secondes
+  if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
     _msdConsentSignal('accepted');
@@ -1017,14 +1018,21 @@ function _msdConsentSignal(state){
 })();
 </script>
 <style>
-.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #fff; color: #000; border: 1px solid #000; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
+.cookie-consent { position: fixed; left: 16px; bottom: 16px; z-index: 9999; width: min(400px, calc(100vw - 32px)); background: #232323; color: #fff; border: 1px solid #232323; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; }
 .cookie-consent[hidden] { display: none; }
-.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #000; }
-.cookie-consent__text a { color: #000; text-decoration: underline; text-underline-offset: 3px; }
+.cookie-consent__text { margin: 0 0 16px; font-size: 14px; line-height: 20px; color: #fff; }
+.cookie-consent__text a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .cookie-consent__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #000; background: #fff; color: #000; cursor: pointer; }
-.cookie-consent__btn--accept { background: #000; color: #fff; }
+.cookie-consent__btn { font: inherit; font-size: 14px; font-weight: 500; height: 40px; border: 1px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+.cookie-consent__btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.cookie-consent__btn--accept { background: #fff; color: #232323; }
 .cookie-consent__btn:hover { opacity: .85; }
+body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le menu ouvert */
+@media (max-width: 767px) { /* téléphone : en bas, plus compact */
+  .cookie-consent { padding: 12px; }
+  .cookie-consent__text { margin-bottom: 10px; font-size: 13px; line-height: 18px; }
+  .cookie-consent__btn { height: 38px; }
+}
 </style>
 <meta property="og:url" content="https://msd-media.com/refonte-site-web/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://msd-media.com/#organization", "name": "MSD Media", "url": "https://msd-media.com", "logo": {"@type": "ImageObject", "url": "https://msd-media.com/assets/img/logo-black.webp"}}, {"@type": "WebPage", "@id": "https://msd-media.com/refonte-site-web/#webpage", "url": "https://msd-media.com/refonte-site-web/", "name": "Refonte de site internet sans perdre son référencement", "description": "Refonte de site : on garde ce qui marche, on refait le reste. Diagnostic, redirections 301, nouveau design et SEO. En ligne en 21 jours.", "inLanguage": "fr", "isPartOf": {"@id": "https://msd-media.com/#website"}, "publisher": {"@id": "https://msd-media.com/#organization"}, "breadcrumb": {"@id": "https://msd-media.com/refonte-site-web/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://msd-media.com/refonte-site-web/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msd-media.com/"}, {"@type": "ListItem", "position": 2, "name": "Refonte de site web", "item": "https://msd-media.com/refonte-site-web/"}]}, {"@type": "Service", "@id": "https://msd-media.com/refonte-site-web/#service", "name": "Refonte de site web", "serviceType": "Refonte de site web", "url": "https://msd-media.com/refonte-site-web/", "description": "Refonte de site : on garde ce qui marche, on refait le reste. Diagnostic, redirections 301, nouveau design et SEO. En ligne en 21 jours.", "provider": {"@id": "https://msd-media.com/#organization"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Suisse"}, {"@type": "Country", "name": "Belgique"}]}, {"@type": "FAQPage", "@id": "https://msd-media.com/refonte-site-web/#faq", "mainEntity": [{"@type": "Question", "name": "Combien coûte une refonte ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle est chiffrée sur devis, après le diagnostic de votre site. Le prix dépend du nombre de pages à reprendre, des redirections à poser et des contenus à réécrire. Repères sur la page tarifs et dans notre article sur le prix d'une refonte."}}, {"@type": "Question", "name": "Vais-je perdre mes positions Google ?", "acceptedAnswer": {"@type": "Answer", "text": "Les anciennes adresses sont redirigées en 301 vers les nouvelles, pour garder les positions acquises."}}, {"@type": "Question", "name": "Peut-on garder une partie de mes textes ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Les contenus qui fonctionnent déjà sont conservés et renforcés ; seuls ceux qui ne servent pas sont réécrits."}}, {"@type": "Question", "name": "Faut-il un audit avant la refonte ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est utile si votre site reçoit déjà du trafic Google : l'audit SEO montre quelles pages et quelles recherches protéger."}}, {"@type": "Question", "name": "Combien de temps dure une refonte ?", "acceptedAnswer": {"@type": "Answer", "text": "Une première version en 7 jours, la version finale en 21 jours à compter de la réception de vos éléments."}}, {"@type": "Question", "name": "Pourrai-je modifier le nouveau site moi-même ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous recevez un accès complet et des consignes claires pour votre équipe."}}]}]}</script>

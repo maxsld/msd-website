@@ -28,8 +28,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://msd-media.com'
 
-# Accueil FR et EN : autorisé par Maxens le 2026-11-20 pour les prix Landing et Landing Express (RULES.md).
-PRICE_PAGES = {'/tarifs/', '/en/pricing/'}
+# Prix MSD Media : affichés sur les pages du site (accueil, villes, métiers, offres, tarifs), pas dans le blog, data/ ni llms.txt
+# (décision de Maxens du 2026-12-31 au soir, RULES.md).
+def price_ok(label):
+    return label.startswith('/') and not label.startswith('/blog/')
+
+
 # Pages où un montant en euros n'est pas un prix MSD (indemnité légale, fourchettes de formulaire).
 EURO_OK = {'/terms/cgv.html', '/en/legal/terms-of-sale.html', '/affiliation/', '/en/referral-program/',
            # Comparatif d'agences (décision de Maxens du 2026-12-01) : les montants sont les prix publics des autres agences.
@@ -108,9 +112,9 @@ def main():
             if s in seen:
                 continue
             seen.add(s)
-            if label not in PRICE_PAGES and label not in EURO_OK:
+            if not price_ok(label) and label not in EURO_OK:
                 if MSD_PRICE.search(s) or (EURO.search(s) and SELF.search(s)):
-                    block['Prix MSD Media hors de /tarifs/'].append((label, short(s)))
+                    block['Prix MSD Media dans un article, data/ ou llms.txt'].append((label, short(s)))
             for name, rx in BLOCKERS:
                 if rx.search(s) and not (name == 'Année de fondation' and '2025' in rx.search(s).group(0)) \
                         and not re.search(r"(n'est pas|non|not) contractu", s, re.I):

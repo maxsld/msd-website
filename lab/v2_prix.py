@@ -1,4 +1,6 @@
-"""Décision de Maxens du 2026-12-31 : les prix MSD Media ne s'affichent que sur /tarifs/ et /en/pricing/,
+"""Avant la mise en ligne seulement : depuis le 2026-12-31 au soir, les prix sont de nouveau affichés sur les pages du site.
+
+Décision de Maxens du 2026-12-31 : les prix MSD Media ne s'affichent que sur /tarifs/ et /en/pricing/,
 et MSD Care est retiré de la V2.
 
 - accueil (lab/home-v2/index.html) et pages qui en reprennent la section tarifs : cartes sans prix, lien vers les tarifs ;

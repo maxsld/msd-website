@@ -709,7 +709,13 @@ h1, h2, h3, h4, p { margin: 0; }
   .stat-num { font-size: 70.2px; line-height: 70.2px; letter-spacing: -0.5px; }
   .btn--sm { padding: 18px 24px; font-size: 15px; letter-spacing: -0.24px; }
   .hero { padding: 0 0 56px; }
-  .hero__grid { padding: 24px 0 48px; }
+  /* hero sur tout l'écran : illustration au milieu de la place libre, titre et boutons en bas (comme sur ordinateur) */
+  .hero__grid { display: flex; flex-direction: column; min-height: calc(100vh - 108px); min-height: calc(100svh - 108px); padding: 24px 0; }
+  .hero__art { flex: none; min-height: 0; width: 180vw; margin: auto calc(50% - 90vw) !important; }
+  /* vues de ville : elles remplissent tout l'espace entre le menu et le titre, monument au centre (--fx, en % de l'image) */
+  .hero__art[style] { flex: 1 1 0; position: relative; width: 100vw; min-height: 180px; aspect-ratio: auto !important; margin: -24px calc(50% - 50vw) -8px !important; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
+  .hero__art[style] canvas { position: absolute; top: 0; left: 50%; width: auto; height: 100%; aspect-ratio: 690 / 186; transform: translateX(calc(var(--fx, 50) * -1%)); }
+  .hero__row { margin-top: 24px; }
   .hero__cta { flex-direction: column-reverse; }
   .hero__cta .btn { width: 100%; }
   .badge { height: auto; min-height: 32px; line-height: 18px; padding: 7px 12px; }
@@ -2185,7 +2191,7 @@ function _msdConsentSignal(state){
         <article class="plan">
           <h3 class="plan__name h3">Landing Page</h3>
           <p class="plan__desc t17">A single page built to turn your visitors into clients.</p>
-          <p class="plan__see t14"><a href="/en/pricing/" data-prix="landing">See pricing <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+          <p class="plan__price h1"><small>from</small>€1,990</p>
           <p class="plan__note t14">Delivered in 21 days · Pay in 2 instalments, no fees</p>
           <div class="rows">
             <div class="row"><span class="mono">Pages</span>1 page</div>
@@ -2203,7 +2209,7 @@ function _msdConsentSignal(state){
           <span class="plan__tag mono">Most popular</span>
           <h3 class="plan__name h3">Showcase Website</h3>
           <p class="plan__desc t17">A complete website to establish your presence and generate requests.</p>
-          <p class="plan__see t14"><a href="/en/pricing/" data-prix="vitrine">See pricing <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+          <p class="plan__price h1"><small>from</small>€3,990</p>
           <p class="plan__note t14">Delivered in 21 days</p>
           <div class="rows">
             <div class="row"><span class="mono">Pages</span>Up to 10 custom pages</div>
@@ -2222,7 +2228,7 @@ function _msdConsentSignal(state){
         <article class="extra">
           <span class="mono">Only one slot a month</span>
           <h3 class="plan__name h3">Landing Express: live in 7 days.</h3>
-          <p class="t17">The same landing page, with your project ahead of the others.</p>
+          <p class="t17">The same landing page, with your project ahead of the others. €2,990.</p>
           <a class="btn btn--line btn--sm" href="#contact">Book this month's slot</a>
         </article>
         <article class="extra">
@@ -2233,6 +2239,7 @@ function _msdConsentSignal(state){
         </article>
       </div>
       <p class="legal-note t13">Your website belongs to you: source code, domain name and access are handed over at delivery. No mandatory subscription.</p>
+      <p class="legal-note t13">Net prices: VAT not applicable (article 293 B of the French tax code). 50% deposit on signing, balance at delivery.</p>
     </div>
   </section>
 
@@ -2404,7 +2411,7 @@ function _msdConsentSignal(state){
   var ctx = cv.getContext('2d'), reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches, T = 0, prev = 0, W, H, cell;
   function size() { var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); cell = W / NX; }
   function draw(now) {
-    var t = T, p = reduce ? 9 : t / 1.6, g = Math.max(1, cell * .8);
+    var t = T, p = reduce ? 9 : t / 1.6, g = cell * .8; /* sans minimum : sur téléphone les points se toucheraient et les mains seraient noires */
     ctx.clearRect(0, 0, W, H); ctx.fillStyle = '#232323';
     for (var i = 0; i < on.length; i++) {
       var o = on[i], edge = 1 - Math.abs(o[0] / NX - .5) * 2;

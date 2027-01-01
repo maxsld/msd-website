@@ -12,6 +12,26 @@
   },
   "redirects": [
     {
+      "source": "/realisations/celeritup/",
+      "destination": "/realisations/",
+      "permanent": false
+    },
+    {
+      "source": "/realisations/celeritup",
+      "destination": "/realisations/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/celeritup/",
+      "destination": "/en/work/",
+      "permanent": false
+    },
+    {
+      "source": "/en/work/celeritup",
+      "destination": "/en/work/",
+      "permanent": false
+    },
+    {
       "source": "/tarifs/msd-care/",
       "destination": "/tarifs/",
       "permanent": true

@@ -1184,8 +1184,13 @@ function _msdLoadTracking(){
 // Signal de consentement pour Google Tag Manager. Les balises qui deposent des
 // cookies (Clarity, GA4) doivent se declencher sur msd_consent_accepted et non
 // sur le chargement de la page.
+// Consent Mode v2 de Google : tout est refuse par defaut, puis accorde si le visiteur accepte les cookies.
+window.dataLayer=window.dataLayer||[];
+function _msdGtag(){window.dataLayer.push(arguments);}
+function _msdConsentValues(v){return {ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v};}
+_msdGtag('consent','default',_msdConsentValues('denied'));
 function _msdConsentSignal(state){
-  window.dataLayer=window.dataLayer||[];
+  _msdGtag('consent','update',_msdConsentValues(state==='accepted'?'granted':'denied'));
   window.dataLayer.push({
     event: state==='accepted' ? 'msd_consent_accepted' : 'msd_consent_refused',
     msd_consent: state
@@ -1193,6 +1198,8 @@ function _msdConsentSignal(state){
 }
 (function(){
   var consent=localStorage.getItem('msd_cookie_consent');
+  // Accord donne avant l'ajout des publicites a la politique de confidentialite (janvier 2027) : on le redemande.
+  if(consent==='accepted'&&localStorage.getItem('msd_cookie_consent_v')!=='2'){localStorage.removeItem('msd_cookie_consent');consent=null;}
   if(consent==='accepted'){_msdConsentSignal('accepted');_msdLoadTracking();return;}
   if(consent==='refused'){_msdConsentSignal('refused');return;}
   function init(){
@@ -1204,6 +1211,7 @@ function _msdConsentSignal(state){
   if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
+    localStorage.setItem('msd_cookie_consent_v','2');
     _msdConsentSignal('accepted');
     hide();
     _msdLoadTracking();

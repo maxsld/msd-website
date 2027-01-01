@@ -111,9 +111,19 @@ function _msdLoadTracking(){
     gtag('config','G-VKSH9YQXZS');
   })();
 }
+// Consent Mode v2 de Google : tout est refuse par defaut, puis accorde si le visiteur accepte les cookies.
+window.dataLayer=window.dataLayer||[];
+function _msdGtag(){window.dataLayer.push(arguments);}
+function _msdConsentValues(v){return {ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v};}
+_msdGtag('consent','default',_msdConsentValues('denied'));
+function _msdConsentSignal(state){
+  _msdGtag('consent','update',_msdConsentValues(state==='accepted'?'granted':'denied'));
+}
 (function(){
   var consent=localStorage.getItem('msd_cookie_consent');
-  if(consent==='accepted'){_msdLoadTracking();return;}
+  // Accord donne avant l'ajout des publicites a la politique de confidentialite (janvier 2027) : on le redemande.
+  if(consent==='accepted'&&localStorage.getItem('msd_cookie_consent_v')!=='2'){localStorage.removeItem('msd_cookie_consent');consent=null;}
+  if(consent==='accepted'){_msdConsentSignal('accepted');_msdLoadTracking();return;}
   if(consent==='refused'){return;}
   if(window.innerWidth<=680){_msdLoadTracking();return;}
   function init(){
@@ -125,6 +135,8 @@ function _msdLoadTracking(){
   if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
+    localStorage.setItem('msd_cookie_consent_v','2');
+    _msdConsentSignal('accepted');
     hide();
     _msdLoadTracking();
   });

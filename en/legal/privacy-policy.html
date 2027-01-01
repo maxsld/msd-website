@@ -1612,8 +1612,13 @@ function _msdLoadTracking(){
 // Signal de consentement pour Google Tag Manager. Les balises qui deposent des
 // cookies (Clarity, GA4) doivent se declencher sur msd_consent_accepted et non
 // sur le chargement de la page.
+// Consent Mode v2 de Google : tout est refuse par defaut, puis accorde si le visiteur accepte les cookies.
+window.dataLayer=window.dataLayer||[];
+function _msdGtag(){window.dataLayer.push(arguments);}
+function _msdConsentValues(v){return {ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v};}
+_msdGtag('consent','default',_msdConsentValues('denied'));
 function _msdConsentSignal(state){
-  window.dataLayer=window.dataLayer||[];
+  _msdGtag('consent','update',_msdConsentValues(state==='accepted'?'granted':'denied'));
   window.dataLayer.push({
     event: state==='accepted' ? 'msd_consent_accepted' : 'msd_consent_refused',
     msd_consent: state
@@ -1621,6 +1626,8 @@ function _msdConsentSignal(state){
 }
 (function(){
   var consent=localStorage.getItem('msd_cookie_consent');
+  // Accord donne avant l'ajout des publicites a la politique de confidentialite (janvier 2027) : on le redemande.
+  if(consent==='accepted'&&localStorage.getItem('msd_cookie_consent_v')!=='2'){localStorage.removeItem('msd_cookie_consent');consent=null;}
   if(consent==='accepted'){_msdConsentSignal('accepted');_msdLoadTracking();return;}
   if(consent==='refused'){_msdConsentSignal('refused');return;}
   function init(){
@@ -1632,6 +1639,7 @@ function _msdConsentSignal(state){
   if(window.matchMedia('(max-width: 767px)').matches){setTimeout(show,5000);}else{show();}
   document.getElementById('cookie-accept').addEventListener('click',function(){
     localStorage.setItem('msd_cookie_consent','accepted');
+    localStorage.setItem('msd_cookie_consent_v','2');
     _msdConsentSignal('accepted');
     hide();
     _msdLoadTracking();
@@ -1988,7 +1996,8 @@ body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le
             <ul>
                 <li>Respond to your requests via the contact form</li>
                 <li>Improve the user experience</li>
-                <li>Analyse website traffic (Google Analytics)</li>
+                <li>Analyse website traffic and usage (Google Analytics, Microsoft Clarity)</li>
+                <li>Measure and adapt our advertising (Google Ads), with your consent</li>
                 <li>Comply with legal obligations</li>
             </ul>
         </div>
@@ -2011,8 +2020,18 @@ body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le
         <div class="lsec">
             <h2 id="5-cookies">5 — Cookies</h2>
             <p>
-                The website uses cookies to improve browsing and measure audience. You can accept or refuse their use via the cookie banner displayed on your first visit.
+                The website uses cookies to improve browsing, measure audience and measure our advertising. The banner displayed on your first visit gives you the choice: “Accept” allows all the cookies below, “Refuse” allows none of them. The website works the same way in both cases.
             </p>
+            <ul>
+                <li><strong>Google Analytics</strong>: measures website traffic and the requests sent (cookies kept for up to 2 years).</li>
+                <li><strong>Microsoft Clarity</strong>: analyses how pages are used (clicks, scrolling, recording of browsing) to improve the website (cookies kept for up to 1 year).</li>
+                <li><strong>Google Ads</strong>: measures the results of our advertising (for example, knowing that a request comes from an ad) and shows ads adapted to your visits (advertising cookies generally kept for 90 days).</li>
+            </ul>
+            <p>
+                These cookies are based on your consent. If you accept, the corresponding browsing data is sent to Google and Microsoft, which may process it in the United States. Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">how Google uses this data</a> and <a href="https://privacy.microsoft.com/en-us/privacystatement" target="_blank" rel="noopener noreferrer">privacy at Microsoft</a>.
+            </p>
+            <p>You can change your mind at any time with this button, which shows the banner again:</p>
+            <p><button type="button" onclick="localStorage.removeItem('msd_cookie_consent');location.reload()" style="font:inherit;font-size:15px;font-weight:500;padding:12px 18px;border:1px solid #232323;background:transparent;color:#232323;cursor:pointer">Change my cookie choice</button></p>
             <p>
                 Site assistant: questions asked to the assistant are sent to Groq, which generates the answers. If you have accepted cookies, each question and its answer are also recorded, without name, email or IP address, together with the page where it was asked, to improve the site and the assistant. They are kept for 180 days. If you refuse cookies, nothing is recorded.
             </p>
@@ -2050,7 +2069,7 @@ body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le
         </div>
 
         <div class="lsec">
-            <p>Last updated: <strong>9 August 2026</strong>.</p>
+            <p>Last updated: <strong>1 January 2027</strong>.</p>
             <div class="llinks">
                 <a href="/en/legal/legal-notice.html">Legal notice</a>
                 <a href="/en/legal/privacy-policy.html">Privacy policy</a>

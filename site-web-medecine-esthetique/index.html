@@ -25,7 +25,8 @@
 <meta name="twitter:site" content="@MaxensSoldan" />
 <meta name="twitter:creator" content="@MaxensSoldan" />
 <meta name="twitter:image:alt" content="Interface moderne de landing page réalisée par MSD Media" />
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -48,7 +49,7 @@
         "url": "https://msd-media.com/blog/articles/maxens-soldan/",
         "sameAs": [
           "https://maxens-soldan.com/",
-          "https://www.linkedin.com/in/maxens-soldan/",
+          "https://www.linkedin.com/in/maxens-soldan",
           "https://www.instagram.com/maxens.sld/",
           "https://www.youtube.com/channel/UCibAcGjBdCl3K8nhlNDYC-w",
           "https://linktr.ee/maxens_soldan",
@@ -89,13 +90,49 @@
           "name": "Strasbourg"
         }
       ],
-      "serviceType": [
-        "Création de site web sur mesure",
-        "Landing page à fort taux de conversion",
-        "Refonte de site web",
-        "SEO local",
-        "GEO — Generative Engine Optimization",
-        "Copywriting web"
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création de site web sur mesure"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Landing page à fort taux de conversion"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Refonte de site web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "SEO local"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "GEO — Generative Engine Optimization"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Copywriting web"
+          }
+        }
       ],
       "knowsAbout": [
         "Création de site web",
@@ -128,6 +165,37 @@
         "@type": "Organization",
         "name": "French Tech Alpes",
         "url": "https://lafrenchtechalpes.fr/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://msd-media.com/#website",
+      "url": "https://msd-media.com",
+      "name": "MSD Media – Agence Web & Landing Pages",
+      "description": "Agence web spécialisée en création de sites web et landing pages sur mesure en France",
+      "publisher": {
+        "@id": "https://msd-media.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://msd-media.com/site-web-medecine-esthetique/#webpage",
+      "url": "https://msd-media.com/site-web-medecine-esthetique/",
+      "name": "Site Web Médecine Esthétique : Remplir Votre Agenda",
+      "isPartOf": {
+        "@id": "https://msd-media.com/#website"
+      },
+      "about": {
+        "@id": "https://msd-media.com/#organization"
+      },
+      "description": "Création de site internet pour médecins et professionnels de santé. Informations claires, prise de rendez-vous fluide et référencement local optimisé.",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".hero__title",
+          ".scroll-manifesto__text",
+          ".section-title"
+        ]
       },
       "mentions": [
         {
@@ -176,45 +244,6 @@
           "url": "https://msd-media.com/realisations/hairtattoo/"
         }
       ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://msd-media.com/#website",
-      "url": "https://msd-media.com",
-      "name": "MSD Media – Agence Web & Landing Pages",
-      "description": "Agence web spécialisée en création de sites web et landing pages sur mesure en France",
-      "publisher": {
-        "@id": "https://msd-media.com/#organization"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "https://msd-media.com/blog/?s={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://msd-media.com/site-web-medecine-esthetique/#webpage",
-      "url": "https://msd-media.com/site-web-medecine-esthetique/",
-      "name": "Site Web Médecine Esthétique : Remplir Votre Agenda",
-      "isPartOf": {
-        "@id": "https://msd-media.com/#website"
-      },
-      "about": {
-        "@id": "https://msd-media.com/#organization"
-      },
-      "description": "Création de site internet pour médecins et professionnels de santé. Informations claires, prise de rendez-vous fluide et référencement local optimisé.",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".hero__title",
-          ".scroll-manifesto__text",
-          ".section-title"
-        ]
-      }
     },
     {
       "@type": "FAQPage",
@@ -302,7 +331,8 @@
       ]
     }
   ]
-}</script>
+}
+</script>
 <script id="schema-localbusiness-auto" type="application/ld+json">{"@context": "https://schema.org", "@type": ["Organization", "LocalBusiness"], "@id": "https://msd-media.com/#organization", "name": "MSD Media", "url": "https://msd-media.com/", "image": "https://msd-media.com/assets/img/logo-black.webp", "email": "maxens.soldan@msd-media.com", "priceRange": "Sur devis", "address": {"@type": "PostalAddress", "streetAddress": "6 Rue Paul Guiton", "addressLocality": "Annecy", "postalCode": "74000", "addressRegion": "Haute-Savoie", "addressCountry": "FR"}, "geo": {"@type": "GeoCoordinates", "latitude": 45.8992, "longitude": 6.1294}, "areaServed": ["Annecy", "France", "Suisse", "Belgique"], "sameAs": ["https://www.linkedin.com/company/msd-media-agency/", "https://www.instagram.com/msdmedia.agency/", "https://www.facebook.com/profile.php?id=61583486653079", "https://fr.trustpilot.com/review/msd-media.com", "https://share.google/xqjORxmtKbIlxybrm", "https://www.sortlist.com/agency/msd-media", "https://www.lafabriquedunet.fr/agences/agence/msd-media", "https://clutch.co/profile/msd-media", "https://www.pagesjaunes.fr/pros/64795316", "https://www.designrush.com/agency/profile/msd-media", "https://lafrenchtechalpes.fr/annuaire/01a15924-cfef-7b8f-934e-6788da8a897b"], "memberOf": {"@type": "Organization", "name": "French Tech Alpes", "url": "https://lafrenchtechalpes.fr/"}, "mainEntityOfPage": "https://msd-media.com/"}</script>
 <script id="schema-service-auto" type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Site web pour médecins et professionnels de santé | MSD Media", "serviceType": "Création de site web pour médecins et professionnels de santé", "provider": {"@type": "Organization", "name": "MSD Media", "url": "https://msd-media.com/"}, "areaServed": "France", "url": "https://msd-media.com/site-web-medecine-esthetique/"}</script>
 <script id="schema-breadcrumb-auto" type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://msd-media.com/"}, {"@type": "ListItem", "position": 2, "name": "Site Web Médecine Esthétique : Remplir Votre Agenda", "item": "https://msd-media.com/site-web-medecine-esthetique/"}]}</script>
@@ -1895,10 +1925,10 @@ body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le
       <a class="rank t14" href="https://www.sorank.com/fr/blog-geo-seo/meilleures-agences-creation-de-sites-france">Top 7 des agences web en France<small>Classement Sorank 2026</small></a>
     </div>
     <div class="footer__cols">
-      <div class="fcol"><h4>Pages</h4><ul><li><a href="/">Accueil</a></li><li><a href="/realisations/">Réalisations</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/blog/">Blog</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
+      <div class="fcol"><h4>Pages</h4><ul><li><a href="/">Accueil</a></li><li><a href="/realisations/">Réalisations</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/blog/">Blog</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/presse/">Presse</a></li><li><a href="/recrutement/">Recrutement</a></li></ul></div>
       <div class="fcol"><h4>Offres</h4><ul><li><a href="/creation-landing-page/">Landing page</a></li><li><a href="/creation-site-web/">Site internet</a></li><li><a href="/refonte-site-web/">Refonte</a></li><li><a href="/seo-local/">SEO local</a></li><li><a href="/audit-seo/">Audit SEO</a></li></ul></div>
       <div class="fcol"><h4>Demander à une IA</h4><ul><li><a data-ai="https://chatgpt.com/?q=" href="#">ChatGPT</a></li><li><a data-ai="https://claude.ai/new?q=" href="#">Claude</a></li><li><a data-ai="https://www.perplexity.ai/search?q=" href="#">Perplexity</a></li><li><a data-ai="https://www.google.com/search?udm=50&amp;q=" href="#">Gemini</a></li></ul></div>
-      <div class="fcol"><h4>Contact</h4><ul><li><a href="#contact">Réserver un appel</a></li><li><a href="https://wa.me/33783141287">WhatsApp</a></li><li><a href="mailto:maxens.soldan@msd-media.com">E-mail</a></li><li><a href="https://www.facebook.com/profile.php?id=61583486653079" target="_blank" rel="noopener noreferrer">Facebook</a></li></ul><div class="social" style="margin-top:20px"><a href="https://www.linkedin.com/in/maxens-soldan/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://www.instagram.com/msdmedia.agency/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/profile.php?id=61583486653079" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a><a href="https://wa.me/33783141287" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+      <div class="fcol"><h4>Contact</h4><ul><li><a href="#contact">Réserver un appel</a></li><li><a href="https://wa.me/33783141287">WhatsApp</a></li><li><a href="mailto:maxens.soldan@msd-media.com">E-mail</a></li><li><a href="https://www.facebook.com/profile.php?id=61583486653079" target="_blank" rel="noopener noreferrer">Facebook</a></li></ul><div class="social" style="margin-top:20px"><a href="https://www.linkedin.com/in/maxens-soldan" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://www.instagram.com/msdmedia.agency/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/profile.php?id=61583486653079" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a><a href="https://wa.me/33783141287" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
       <div class="fcol"><h4>Légal</h4><ul><li><a href="/terms/mentions.html">Mentions légales</a></li><li><a href="/terms/politique-confidentialite.html">Confidentialité</a></li><li><a href="/plan-du-site/">Plan du site</a></li></ul></div>
     </div>
   </div>

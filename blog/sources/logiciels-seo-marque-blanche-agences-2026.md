@@ -54,7 +54,7 @@ Pour une agence, l'intérêt tient à l'espace multi-clients : tous les sites so
 
 ![Page marque blanche de Sorank, logiciel SEO qui rédige et publie des articles pour les clients des agences](https://msd-media.com/assets/img/blog/sorank-marque-blanche-agences.jpg "Sorank produit les contenus de chaque client sous le logo et le domaine de l'agence.")
 
-[Sorank](https://www.sorank.com/fr/marque-blanche) propose aux agences de livrer du SEO et du GEO à chaque client sous leur propre marque. Chaque site client reçoit 20 articles par mois, des backlinks et une publication sur son propre site ; l'agence garde la relation, Sorank produit en coulisses.
+[Sorank](https://www.sorank.com/fr/tarifs) propose aux agences de livrer du SEO et du GEO à chaque client sous leur propre marque. Chaque site client reçoit 20 articles par mois, des backlinks et une publication sur son propre site ; l'agence garde la relation, Sorank produit en coulisses.
 
 **Idéal pour** : les agences qui veulent un prix par site, simple à refacturer client par client.
 
@@ -141,6 +141,6 @@ Oui, s'il propose une intégration par webhook ou API. Sedestral et Sorank publi
 ## Sources
 
 - Sedestral, page agences, consultée en octobre 2026 : [sedestral.com](https://sedestral.com/fr/agency)
-- Sorank, page marque blanche, consultée en octobre 2026 : [sorank.com](https://www.sorank.com/fr/marque-blanche)
+- Sorank, page marque blanche consultée en octobre 2026, retirée depuis : [tarifs actuels](https://www.sorank.com/fr/tarifs)
 - SE Ranking, Pack Agence, consulté en octobre 2026 : [seranking.com](https://seranking.com/fr/agency-pack.html)
 - AgencyAnalytics, page tarifs, consultée en octobre 2026 : [agencyanalytics.com](https://agencyanalytics.com/pricing)

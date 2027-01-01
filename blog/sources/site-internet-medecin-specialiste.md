@@ -38,7 +38,7 @@ Aucun des textes cités ne fixe de liste de pages. Nous en conseillons sept dans
 | Information santé | Contenus pédagogiques datés et sourcés sur votre discipline | Article R4127-19-1, II |
 | Mentions légales et données personnelles | Identité, coordonnées, hébergeur, titre et ordre d'inscription | Fiche Entreprendre Service Public |
 
-Pour la page d'information santé, l'article R4127-19-1 demande des informations « scientifiquement étayées », formulées « avec prudence et mesure ». La [fiche pratique de l'Ordre](https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/communication-medecin-internet) de juin 2026 rappelle aussi au médecin d'informer sur ses liens d'intérêt.
+Pour la page d'information santé, l'article R4127-19-1 demande des informations « scientifiquement étayées », formulées « avec prudence et mesure ». La [fiche pratique de l'Ordre](https://www.conseil-national.medecin.fr/sites/default/files/CNOM-COMMUNICATION-MEDECIN.pdf) de juin 2026 rappelle aussi au médecin d'informer sur ses liens d'intérêt.
 
 Ces contenus se tiennent à jour. Les recommandations de l'Ordre demandent de « s'astreindre à une actualisation régulière de l'information délivrée en ligne » : il est recommandé au médecin « de dater les informations mises en ligne, en citant ses sources et références et de les vérifier régulièrement », et de supprimer ce qui est obsolète. Pour les liens sortants, il lui est « vivement recommandé de créer des liens renvoyant vers les sites des autorités publiques ou sanitaires ou des sites officiels d'information en matière de santé ».
 
@@ -155,7 +155,7 @@ Les pages de l'Ordre, de Légifrance et d'Entreprendre Service Public ont été 
 - [Article R4127-53, honoraires](https://www.conseil-national.medecin.fr/code-deontologie/devoirs-patients-art-32-55/article-53-honoraires), Conseil national de l'Ordre des médecins
 - [Article R4127-79, ordonnances et documents professionnels](https://www.conseil-national.medecin.fr/code-deontologie/lexercice-profession-art-69-108/1-regles-communes-modes-dexercice-art-69-84-11), Conseil national de l'Ordre des médecins
 - [Article R4127-80, annuaires](https://www.conseil-national.medecin.fr/code-deontologie/lexercice-profession-art-69-108/1-regles-communes-modes-dexercice-art-69-84-12), Conseil national de l'Ordre des médecins
-- [Fiche pratique « Communication du médecin sur internet »](https://www.conseil-national.medecin.fr/publications/documentation/fiches-pratiques/communication-medecin-internet), Conseil national de l'Ordre des médecins, juin 2026
+- [Fiche pratique « Communication du médecin sur internet »](https://www.conseil-national.medecin.fr/sites/default/files/CNOM-COMMUNICATION-MEDECIN.pdf), Conseil national de l'Ordre des médecins, juin 2026
 - [Mentions obligatoires sur le site internet d'une entreprise](https://entreprendre.service-public.gouv.fr/vosdroits/F37351), Entreprendre Service Public
 - [Qu'est-ce qu'une donnée de santé ?](https://www.cnil.fr/fr/quest-ce-ce-quune-donnee-de-sante), CNIL, lue le 6 décembre 2026
 - [Donnée sensible](https://www.cnil.fr/fr/definition/donnee-sensible), CNIL, lue le 6 décembre 2026

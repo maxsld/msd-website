@@ -24,7 +24,7 @@ Le décret emploie la notion de « communication commerciale ». Par prudence, c
 
 ## Qui est concerné : la clinique ou le chirurgien ?
 
-Le décret vise les installations de chirurgie esthétique, c'est-à-dire les titulaires d'une autorisation ([L'Officiel des métiers](https://www.lofficieldesmetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/)). C'est l'autorisation de l'installation qui est en jeu en cas de communication interdite.
+Le décret vise les installations de chirurgie esthétique, c'est-à-dire les titulaires d'une autorisation ([L'Officiel des métiers](https://jurismetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/)). C'est l'autorisation de l'installation qui est en jeu en cas de communication interdite.
 
 Le chirurgien qui opère dans la clinique reste soumis à ses propres règles. Comme tout médecin, il peut informer le public de ses compétences, de son parcours et de ses conditions d'exercice. L'[article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056) lui interdit en revanche les témoignages de tiers, les comparaisons avec d'autres médecins et l'incitation à des actes inutiles.
 
@@ -73,7 +73,7 @@ Les avis Google posent une question proche. Ils existent sur votre fiche, en deh
 
 Le retrait de son autorisation. Une installation de chirurgie esthétique qui diffuse une communication commerciale interdite peut perdre l'autorisation qui lui permet de fonctionner ([Auché-Hedou Avocats](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/)). Pour une clinique, la sanction est lourde.
 
-Le même décret porte à sept ans la durée des autorisations délivrées ou renouvelées à partir du 26 septembre 2026 ([L'Officiel des métiers](https://www.lofficieldesmetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/)).
+Le même décret porte à sept ans la durée des autorisations délivrées ou renouvelées à partir du 26 septembre 2026 ([L'Officiel des métiers](https://jurismetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/)).
 
 Le chirurgien reste par ailleurs soumis à la déontologie médicale.
 
@@ -131,6 +131,6 @@ Non. Il vise les installations de chirurgie esthétique titulaires d'une autoris
 - [Chirurgie esthétique : publication du décret encadrant les communications commerciales](https://www.vigier-avocats.com/chirurgie-esthetique-publication-du-decret-encadrant-les-communications-commerciales/), Vigier Avocats
 - [Communications commerciales en faveur des installations de chirurgie esthétique](https://www.ah-avocats.fr/2026/09/25/communications-commerciales-en-faveur-des-installations-de-chirurgie-esthetique/), Auché-Hedou Avocats
 - [Chirurgie esthétique : les publicités incitatives pour les mineurs interdites](https://www.vidal.fr/actualites/38364-chirurgie-esthetique-les-publicites-incitatives-pour-les-mineurs-interdites.html), Vidal
-- [Chirurgie esthétique : encadrement de la pub et autorisations à 7 ans](https://www.lofficieldesmetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/), L'Officiel des métiers
+- [Chirurgie esthétique : encadrement de la pub et autorisations à 7 ans](https://jurismetiers.fr/chirurgie-esthetique-encadrement-de-la-pub-et-autorisations-a-7-ans/), L'Officiel des métiers
 - [Article R4127-19-1 du Code de la santé publique](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042750056), Légifrance
 - [Publicité en médecine et chirurgie esthétiques : quelles limites ?](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/publicite-en-medecine-et-chirurgie-esthetiques-pieges-a-eviter), MACSF

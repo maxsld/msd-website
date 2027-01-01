@@ -28,6 +28,16 @@
   "note": "Le site passe à son nouveau design le 1er janvier 2027. Les bilans rendus après cette date mélangent l’effet de l’action et celui du nouveau site.",
   "actions": [
     {
+      "date": "2027-01-01",
+      "titre": "Erreurs du rapport Ahrefs corrigées après la refonte",
+      "page": "tout le site",
+      "type": "page",
+      "statut": "non_mesurable",
+      "depart": "24 types de problèmes dans Ahrefs le 1er janvier",
+      "resultat": "",
+      "bilanLe": ""
+    },
+    {
       "date": "2026-12-28",
       "titre": "Article médecine esthétique mis à jour avec le décret du 12 novembre 2026",
       "page": "/blog/articles/site-internet-medecine-esthetique-ce-qui-est-autorise/",

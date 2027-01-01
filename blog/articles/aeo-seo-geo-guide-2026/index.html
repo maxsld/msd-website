@@ -14,7 +14,7 @@
 <meta name="twitter:title" content="AEO vs SEO vs GEO : le guide complet pour 2027" />
 <meta name="twitter:description" content="Quelle est la différence entre SEO, GEO et AEO en 2027 ? Guide complet pour comprendre les trois approches et savoir laquelle prioriser pour votre entreprise." />
 <meta name="twitter:image" content="https://msd-media.com/assets/img/stock/photo-1516382799247-87df95d790b7.webp" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AEO vs SEO vs GEO : le guide complet pour 2027","description":"Quelle est la différence entre SEO, GEO et AEO en 2027 ? Guide complet pour comprendre les trois approches et savoir laquelle prioriser pour votre entreprise.","image":"https://msd-media.com/assets/img/stock/photo-1516382799247-87df95d790b7.webp","author":{"@type":"Person","@id":"https://msd-media.com/#maxens-soldan","name":"Maxens Soldan","url":"https://msd-media.com/blog/articles/maxens-soldan/","jobTitle":"Fondateur & CEO","worksFor":{"@id":"https://msd-media.com/#organization"},"sameAs":["https://maxens-soldan.com/","https://www.linkedin.com/in/maxens-soldan/","https://www.instagram.com/maxens.sld/","https://www.youtube.com/channel/UCibAcGjBdCl3K8nhlNDYC-w","https://linktr.ee/maxens_soldan","https://vimeo.com/1078594852","https://www.univ-smb.fr/polytech/2026/02/12/etudier-et-entreprendre-le-double-challenge-de-maxens/","https://www.ledauphine.com/economie/2026/06/04/msd-media-l-agence-web-qui-veut-transformer-les-visiteurs-en-clients"]},"publisher":{"@type":"Organization","name":"MSD Media","logo":{"@type":"ImageObject","url":"https://msd-media.com/assets/img/logo-black.webp"}},"datePublished":"2026-04-09","dateModified":"2026-12-19","mainEntityOfPage":{"@type":"WebPage","@id":"https://msd-media.com/blog/articles/aeo-seo-geo-guide-2026/"},"articleSection":"Blog SEO","inLanguage":"fr-FR","keywords":"GEO, AEO, SEO, référencement IA, Google AI, MSD Media"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AEO vs SEO vs GEO : le guide complet pour 2027","description":"Quelle est la différence entre SEO, GEO et AEO en 2027 ? Guide complet pour comprendre les trois approches et savoir laquelle prioriser pour votre entreprise.","image":"https://msd-media.com/assets/img/stock/photo-1516382799247-87df95d790b7.webp","author":{"@type":"Person","@id":"https://msd-media.com/#maxens-soldan","name":"Maxens Soldan","url":"https://msd-media.com/blog/articles/maxens-soldan/","jobTitle":"Fondateur & CEO","worksFor":{"@id":"https://msd-media.com/#organization"},"sameAs":["https://maxens-soldan.com/","https://www.linkedin.com/in/maxens-soldan","https://www.instagram.com/maxens.sld/","https://www.youtube.com/channel/UCibAcGjBdCl3K8nhlNDYC-w","https://linktr.ee/maxens_soldan","https://vimeo.com/1078594852","https://www.univ-smb.fr/polytech/2026/02/12/etudier-et-entreprendre-le-double-challenge-de-maxens/","https://www.ledauphine.com/economie/2026/06/04/msd-media-l-agence-web-qui-veut-transformer-les-visiteurs-en-clients"]},"publisher":{"@type":"Organization","name":"MSD Media","logo":{"@type":"ImageObject","url":"https://msd-media.com/assets/img/logo-black.webp"}},"datePublished":"2026-04-09","dateModified":"2026-12-19","mainEntityOfPage":{"@type":"WebPage","@id":"https://msd-media.com/blog/articles/aeo-seo-geo-guide-2026/"},"articleSection":"Blog SEO","inLanguage":"fr-FR","keywords":"GEO, AEO, SEO, référencement IA, Google AI, MSD Media"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":{"@id":"https://msd-media.com/"}},{"@type":"ListItem","position":2,"name":"Blog","item":{"@id":"https://msd-media.com/blog/"}},{"@type":"ListItem","position":3,"name":"AEO vs SEO vs GEO : le guide complet pour 2027","item":{"@id":"https://msd-media.com/blog/articles/aeo-seo-geo-guide-2026/"}}]}</script>
 
 <meta charset="utf-8">
@@ -525,7 +525,13 @@ h1, h2, h3, h4, p { margin: 0; }
   .stat-num { font-size: 70.2px; line-height: 70.2px; letter-spacing: -0.5px; }
   .btn--sm { padding: 18px 24px; font-size: 15px; letter-spacing: -0.24px; }
   .hero { padding: 0 0 56px; }
-  .hero__grid { padding: 24px 0 48px; }
+  /* hero sur tout l'écran : illustration au milieu de la place libre, titre et boutons en bas (comme sur ordinateur) */
+  .hero__grid { display: flex; flex-direction: column; min-height: calc(100vh - 108px); min-height: calc(100svh - 108px); padding: 24px 0; }
+  .hero__art { flex: none; min-height: 0; width: 180vw; margin: auto calc(50% - 90vw) !important; }
+  /* vues de ville : elles remplissent tout l'espace entre le menu et le titre, monument au centre (--fx, en % de l'image) */
+  .hero__art[style] { flex: 1 1 0; position: relative; width: 100vw; min-height: 180px; aspect-ratio: auto !important; margin: -24px calc(50% - 50vw) -8px !important; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
+  .hero__art[style] canvas { position: absolute; top: 0; left: 50%; width: auto; height: 100%; aspect-ratio: 690 / 186; transform: translateX(calc(var(--fx, 50) * -1%)); }
+  .hero__row { margin-top: 24px; }
   .hero__cta { flex-direction: column-reverse; }
   .hero__cta .btn { width: 100%; }
   .badge { height: auto; min-height: 32px; line-height: 18px; padding: 7px 12px; }
@@ -540,12 +546,7 @@ h1, h2, h3, h4, p { margin: 0; }
   .figures-band { padding: 44px 0; }
   .merz__body { padding: 24px; }
   .kc__title { margin-bottom: 40px; }
-  .kc th:first-child, .kc td:first-child { position: sticky; left: 0; z-index: 1; background: var(--card); }
-  .kc { width: 790px; }
-  .kc col { width: 220px; }
-  .kc col.kc__c0 { width: 130px; }
-  .kc tbody th { padding-left: 4px; }
-  .kc tbody th { font-size: 14px; line-height: 20px; }
+  #comparatif { display: none; } /* tableau trop large pour un téléphone : gardé sur ordinateur seulement (Maxens, 2026-12-31) */
   .footer__cols { gap: 36px 40px; }
   .booking iframe { height: 900px; }
 }
@@ -1928,10 +1929,10 @@ GEO → assure la présence dans les réponses IA</code></pre>
       <a class="rank t14" href="https://www.sorank.com/fr/blog-geo-seo/meilleures-agences-creation-de-sites-france">Top 7 des agences web en France<small>Classement Sorank 2026</small></a>
     </div>
     <div class="footer__cols">
-      <div class="fcol"><h4>Pages</h4><ul><li><a href="/">Accueil</a></li><li><a href="/realisations/">Réalisations</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/blog/">Blog</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
+      <div class="fcol"><h4>Pages</h4><ul><li><a href="/">Accueil</a></li><li><a href="/realisations/">Réalisations</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/blog/">Blog</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/presse/">Presse</a></li><li><a href="/recrutement/">Recrutement</a></li></ul></div>
       <div class="fcol"><h4>Offres</h4><ul><li><a href="/creation-landing-page/">Landing page</a></li><li><a href="/creation-site-web/">Site internet</a></li><li><a href="/refonte-site-web/">Refonte</a></li><li><a href="/seo-local/">SEO local</a></li><li><a href="/audit-seo/">Audit SEO</a></li></ul></div>
       <div class="fcol"><h4>Demander à une IA</h4><ul><li><a data-ai="https://chatgpt.com/?q=" href="#">ChatGPT</a></li><li><a data-ai="https://claude.ai/new?q=" href="#">Claude</a></li><li><a data-ai="https://www.perplexity.ai/search?q=" href="#">Perplexity</a></li><li><a data-ai="https://www.google.com/search?udm=50&amp;q=" href="#">Gemini</a></li></ul></div>
-      <div class="fcol"><h4>Contact</h4><ul><li><a href="#contact">Réserver un appel</a></li><li><a href="https://wa.me/33783141287">WhatsApp</a></li><li><a href="mailto:maxens.soldan@msd-media.com">E-mail</a></li><li><a href="https://www.facebook.com/profile.php?id=61583486653079" target="_blank" rel="noopener noreferrer">Facebook</a></li></ul><div class="social" style="margin-top:20px"><a href="https://www.linkedin.com/in/maxens-soldan/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://www.instagram.com/msdmedia.agency/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/profile.php?id=61583486653079" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a><a href="https://wa.me/33783141287" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+      <div class="fcol"><h4>Contact</h4><ul><li><a href="#contact">Réserver un appel</a></li><li><a href="https://wa.me/33783141287">WhatsApp</a></li><li><a href="mailto:maxens.soldan@msd-media.com">E-mail</a></li><li><a href="https://www.facebook.com/profile.php?id=61583486653079" target="_blank" rel="noopener noreferrer">Facebook</a></li></ul><div class="social" style="margin-top:20px"><a href="https://www.linkedin.com/in/maxens-soldan" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="https://www.instagram.com/msdmedia.agency/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/profile.php?id=61583486653079" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a><a href="https://wa.me/33783141287" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
       <div class="fcol"><h4>Légal</h4><ul><li><a href="/terms/mentions.html">Mentions légales</a></li><li><a href="/terms/politique-confidentialite.html">Confidentialité</a></li><li><a href="/plan-du-site/">Plan du site</a></li></ul></div>
     </div>
   </div>
@@ -2031,7 +2032,7 @@ GEO → assure la présence dans les réponses IA</code></pre>
   var ctx = cv.getContext('2d'), reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches, T = 0, prev = 0, W, H, cell;
   function size() { var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); cell = W / NX; }
   function draw(now) {
-    var t = T, p = reduce ? 9 : t / 1.6, g = Math.max(1, cell * .8);
+    var t = T, p = reduce ? 9 : t / 1.6, g = cell * .8; /* sans minimum : sur téléphone les points se toucheraient et les mains seraient noires */
     ctx.clearRect(0, 0, W, H); ctx.fillStyle = '#232323';
     for (var i = 0; i < on.length; i++) {
       var o = on[i], edge = 1 - Math.abs(o[0] / NX - .5) * 2;

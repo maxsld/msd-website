@@ -28,7 +28,7 @@ const LEGACY_ALIASES = {};
 // sites à une seule entité (@id https://msd-media.com/#maxens-soldan).
 const AUTHOR_SAME_AS = [
   'https://maxens-soldan.com/',
-  'https://www.linkedin.com/in/maxens-soldan/',
+  'https://www.linkedin.com/in/maxens-soldan',
   'https://www.instagram.com/maxens.sld/',
   'https://www.youtube.com/channel/UCibAcGjBdCl3K8nhlNDYC-w',
   'https://linktr.ee/maxens_soldan',
@@ -1017,7 +1017,7 @@ function renderFullFooter(assetPrefix) {
       <!-- Bloc droit : contact + réseaux -->
       <div class="footer-contact">
         <div class="footer-social">
-          <a href="https://www.linkedin.com/in/maxens-soldan/" target="_blank" aria-label="Profil LinkedIn" rel="noopener noreferrer"><i
+          <a href="https://www.linkedin.com/in/maxens-soldan" target="_blank" aria-label="Profil LinkedIn" rel="noopener noreferrer"><i
               class="fa-brands fa-linkedin"></i></a>
           <a href="https://www.instagram.com/msdmedia.agency/" target="_blank" aria-label="Profil Instagram" rel="noopener noreferrer"><i
               class="fa-brands fa-instagram"></i></a>

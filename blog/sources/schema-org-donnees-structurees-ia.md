@@ -144,7 +144,7 @@ Associer une personne identifiée à vos contenus les rend plus crédibles. Le s
   "name": "Maxens Soldan",
   "jobTitle": "Fondateur & CEO",
   "worksFor": {"@type": "Organization", "name": "MSD Media"},
-  "sameAs": ["https://www.linkedin.com/in/maxens-soldan/"]
+  "sameAs": ["https://www.linkedin.com/in/maxens-soldan"]
 }
 ```
 

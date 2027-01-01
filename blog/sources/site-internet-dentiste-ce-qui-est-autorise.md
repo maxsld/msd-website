@@ -23,7 +23,7 @@ Un chirurgien-dentiste peut présenter sur son site ses compétences, ses actes,
 
 Oui, et sans autorisation préalable. L'article R4127-215-1 du Code de la santé publique, issu du décret de décembre 2020, permet au chirurgien-dentiste de « communiquer au public, par tout moyen, y compris sur un site internet » des informations utiles au libre choix du praticien : ses compétences et pratiques, son parcours, ses conditions d'exercice.
 
-Cette liberté a un cadre. La profession « ne doit pas être pratiquée comme un commerce » (article R4127-215), et la communication doit être loyale et honnête, sans témoignages de tiers, sans comparaison, sans inciter à des soins inutiles et sans induire le public en erreur. Les [recommandations de l'Ordre](https://ordre-chirurgiens-dentistes.fr/download/109355), régulièrement mises à jour et dont le juge peut tenir compte, détaillent ce que cela veut dire concrètement.
+Cette liberté a un cadre. La profession « ne doit pas être pratiquée comme un commerce » (article R4127-215), et la communication doit être loyale et honnête, sans témoignages de tiers, sans comparaison, sans inciter à des soins inutiles et sans induire le public en erreur. Les [recommandations de l'Ordre](https://www.ordre-chirurgiens-dentistes.fr/download/109355), régulièrement mises à jour et dont le juge peut tenir compte, détaillent ce que cela veut dire concrètement.
 
 ## Les tarifs : une obligation, pas une option
 
@@ -141,7 +141,7 @@ Non. L'article R4127-225 interdit toute publicité au profit d'un tiers ou d'une
 
 ## Sources
 
-- [Communication professionnelle des chirurgiens-dentistes : recommandations et explicitations, version du 19 juin 2026](https://ordre-chirurgiens-dentistes.fr/download/109355), Conseil national de l'Ordre des chirurgiens-dentistes
+- [Communication professionnelle des chirurgiens-dentistes : recommandations et explicitations, version du 19 juin 2026](https://www.ordre-chirurgiens-dentistes.fr/download/109355), Conseil national de l'Ordre des chirurgiens-dentistes
 - [Communication professionnelle des chirurgiens-dentistes](https://www.ordre-chirurgiens-dentistes.fr/pour-le-chirurgien-dentiste/communication-professionnelle-des-chirurgiens-dentistes/), Ordre national des chirurgiens-dentistes
-- [Code de déontologie des chirurgiens-dentistes](https://ordre-chirurgiens-dentistes.fr/download/56606), Ordre national des chirurgiens-dentistes
+- [Code de déontologie des chirurgiens-dentistes](https://www.ordre-chirurgiens-dentistes.fr/download/56606), Ordre national des chirurgiens-dentistes
 - [Fin de l'interdiction de la publicité pour les chirurgiens-dentistes](https://www.macsf.fr/responsabilite-professionnelle/relation-au-patient-et-deontologie/fin-interdiction-publicite-chirurgien-dentiste), MACSF

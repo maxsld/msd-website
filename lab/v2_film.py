@@ -59,7 +59,7 @@ def film_section(sid='film', lang='fr'):
         <h2 class="h2">{h2}</h2>
         <p class="t17 muted">{sub}</p>
       </div>
-      <div class="film" data-film data-lg="{V}-1080.mp4" data-sm="{V}-720.mp4" data-poster="{V}-affiche.webp">
+      <div class="film" data-film data-lg="{V}-v2-1080.mp4" data-sm="{V}-v2-720.mp4" data-poster="{V}-affiche.webp">
         <img class="film__poster" src="{V}-affiche-960.webp" srcset="{V}-affiche-960.webp 960w, {V}-affiche.webp 1920w" sizes="(max-width: 1240px) 100vw, 1200px" alt="{alt}" width="1920" height="1080" loading="lazy">
         <button class="film__play" type="button" aria-label="{aria}"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg><span>{cta}</span><span class="film__time">0:53</span></button>
       </div>
@@ -77,7 +77,8 @@ FILM_CSS = """
 .film__play:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
 .film__play svg { width: 13px; height: 13px; }
 .film__time { color: rgba(255, 255, 255, .55); }
-.film__video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
+.film__video { position: absolute; left: -1px; top: -1px; width: calc(100% + 2px); height: calc(100% + 2px); max-width: none; object-fit: cover; background: #efefef; }
+.film__video:fullscreen { object-fit: contain; background: #000; }
 .film.is-playing .film__poster { display: none; }
 .film.is-playing .film__play { z-index: 2; }
 .film.has-sound .film__play { display: none; }

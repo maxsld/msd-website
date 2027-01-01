@@ -697,7 +697,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .film__play:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
 .film__play svg { width: 13px; height: 13px; }
 .film__time { color: rgba(255, 255, 255, .55); }
-.film__video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
+.film__video { position: absolute; left: -1px; top: -1px; width: calc(100% + 2px); height: calc(100% + 2px); max-width: none; object-fit: cover; background: #efefef; }
+.film__video:fullscreen { object-fit: contain; background: #000; }
 .film.is-playing .film__poster { display: none; }
 .film.is-playing .film__play { z-index: 2; }
 .film.has-sound .film__play { display: none; }

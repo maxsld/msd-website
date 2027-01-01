@@ -874,7 +874,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .film__play:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
 .film__play svg { width: 13px; height: 13px; }
 .film__time { color: rgba(255, 255, 255, .55); }
-.film__video { position: absolute; inset: 0; width: 100%; height: 100%; background: #000; }
+.film__video { position: absolute; left: -1px; top: -1px; width: calc(100% + 2px); height: calc(100% + 2px); max-width: none; object-fit: cover; background: #efefef; }
+.film__video:fullscreen { object-fit: contain; background: #000; }
 .film.is-playing .film__poster { display: none; }
 .film.is-playing .film__play { z-index: 2; }
 .film.has-sound .film__play { display: none; }
@@ -1528,7 +1529,7 @@ body:has(.menu.is-open) .cookie-consent { display: none; } /* ne recouvre pas le
         <h2 class="h2">MSD Media en 53 secondes.</h2>
         <p class="t17 muted">Ce que nous faisons, pour qui, et ce qui vous revient à la livraison.</p>
       </div>
-      <div class="film" data-film data-lg="/assets/video/film-msd-media-2027-1080.mp4" data-sm="/assets/video/film-msd-media-2027-720.mp4" data-poster="/assets/video/film-msd-media-2027-affiche.webp">
+      <div class="film" data-film data-lg="/assets/video/film-msd-media-2027-v2-1080.mp4" data-sm="/assets/video/film-msd-media-2027-v2-720.mp4" data-poster="/assets/video/film-msd-media-2027-affiche.webp">
         <img class="film__poster" src="/assets/video/film-msd-media-2027-affiche-960.webp" srcset="/assets/video/film-msd-media-2027-affiche-960.webp 960w, /assets/video/film-msd-media-2027-affiche.webp 1920w" sizes="(max-width: 1240px) 100vw, 1200px" alt="Film MSD Media : design, textes, code et SEO" width="1920" height="1080" loading="lazy">
         <button class="film__play" type="button" aria-label="Lire le film MSD Media, 53 secondes, avec le son"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg><span>Voir avec le son</span><span class="film__time">0:53</span></button>
       </div>

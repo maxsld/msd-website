@@ -646,6 +646,7 @@ def p_apropos(sh):
         <p class="ahero__lead">{lead}</p>
         <div class="ahero__btns"><a class="btn btn--dark" href="#contact">Réserver un appel <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn--outline" href="#fondateur">Le fondateur</a></div>
         <div class="atrust">
+          <a href="https://lafrenchtechalpes.fr/annuaire/01a15924-cfef-7b8f-934e-6788da8a897b" target="_blank" rel="noopener"><img class="atrust__ft" src="/assets/img/logos/french-tech-full.webp" width="146" height="220" alt="French Tech Alpes">Membre French Tech</a>
           <a href="https://www.ledauphine.com/economie/2026/06/04/msd-media-l-agence-web-qui-veut-transformer-les-visiteurs-en-clients" target="_blank" rel="noopener">Vu dans <img class="atrust__dl" src="/assets/img/logos/le-dauphine-libere.svg" width="600" height="106" alt="Le Dauphiné Libéré"></a>
           <span><svg class="atrust__flag" viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002654"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ce1126"/></svg>Basé en France</span>
         </div>

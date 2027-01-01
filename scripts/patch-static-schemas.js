@@ -156,14 +156,8 @@ function localBusinessJsonLd(canonical, relPath) {
       'https://www.facebook.com/profile.php?id=61583486653079',
       'https://fr.trustpilot.com/review/msd-media.com',
       'https://share.google/xqjORxmtKbIlxybrm',
-      'https://www.sortlist.com/agency/msd-media',
-      'https://lafrenchtechalpes.fr/annuaire/01a15924-cfef-7b8f-934e-6788da8a897b'
+      'https://www.sortlist.com/agency/msd-media'
     ],
-    memberOf: {
-      '@type': 'Organization',
-      name: 'French Tech Alpes',
-      url: 'https://lafrenchtechalpes.fr/'
-    },
     mainEntityOfPage: canonical
   };
 }

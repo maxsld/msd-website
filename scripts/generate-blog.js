@@ -1081,13 +1081,6 @@ function renderFullFooter(assetPrefix) {
     </div>
     <!-- Partenaires & appartenances -->
     <div class="footer-partners">
-      <a class="footer-partner" href="https://lafrenchtechalpes.fr/annuaire/01a15924-cfef-7b8f-934e-6788da8a897b"
-         target="_blank" rel="noopener noreferrer">
-        <img class="footer-partner__logo footer-partner__logo--invert"
-             src="https://msd-media.com/assets/img/logos/french-tech-full.webp"
-             alt="La French Tech" width="146" height="220" loading="lazy" decoding="async">
-        <span>Membre French Tech Alpes</span>
-      </a>
       <a class="footer-partner" href="https://www.designrush.com/agency/profile/msd-media"
          target="_blank" rel="nofollow sponsored noopener noreferrer">
         <img class="footer-partner__logo"

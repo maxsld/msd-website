@@ -875,7 +875,7 @@ function renderSiteHeader() {
                 <a href="https://msd-media.com/tarifs/msd-care/" data-i18n="nav_offer_care">Maintenance MSD Care</a>
               </div>
               <div class="nav-megamenu__media">
-                <img width="960" height="640" src="https://msd-media.com/assets/img/agence-3xl-photo.webp" alt="Landing page d'Agence 3XL réalisée par MSD Media, sur ordinateur et téléphone" loading="lazy" decoding="async">
+                <img width="800" height="533" src="https://msd-media.com/assets/img/agence3xl-mockup.webp" alt="Landing page d'Agence 3XL réalisée par MSD Media" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
